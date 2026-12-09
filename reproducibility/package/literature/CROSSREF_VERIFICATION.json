@@ -1,0 +1,1121 @@
+{
+  "checked_utc": "2026-12-08T12:38:08.825196+00:00",
+  "records": [
+    {
+      "key": "delmoral2000moran",
+      "requested": "10.1016/S0304-4149(99)00094-0",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1016/s0304-4149(99)00094-0",
+        "title": [
+          "A Moran particle system approximation of Feynman–Kac formulae"
+        ],
+        "author": [
+          {
+            "given": "P.Del",
+            "family": "Moral",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "L.",
+            "family": "Miclo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Stochastic Processes and their Applications"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2000,
+              4
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2000,
+              4
+            ]
+          ]
+        },
+        "volume": "86",
+        "issue": "2",
+        "page": "193-216",
+        "article-number": null,
+        "URL": "https://doi.org/10.1016/s0304-4149(99)00094-0"
+      }
+    },
+    {
+      "key": "delmoral2009trees",
+      "requested": "10.1214/08-AAP565",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1214/08-aap565",
+        "title": [
+          "Tree based functional expansions for Feynman–Kac particle models"
+        ],
+        "author": [
+          {
+            "given": "Pierre",
+            "family": "Del Moral",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Frédéric",
+            "family": "Patras",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sylvain",
+            "family": "Rubenthaler",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "The Annals of Applied Probability"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2009,
+              4,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2009,
+              4,
+              1
+            ]
+          ]
+        },
+        "volume": "19",
+        "issue": "2",
+        "page": "778-825",
+        "article-number": null,
+        "URL": "https://doi.org/10.1214/08-aap565"
+      }
+    },
+    {
+      "key": "cerou2011nonasymptotic",
+      "requested": "10.1214/10-AIHP358",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1214/10-aihp358",
+        "title": [
+          "A nonasymptotic theorem for unnormalized Feynman–Kac particle models"
+        ],
+        "author": [
+          {
+            "given": "F.",
+            "family": "Cérou",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "P.",
+            "family": "Del Moral",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "A.",
+            "family": "Guyader",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Annales de l'Institut Henri Poincaré, Probabilités et Statistiques"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              8,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2011,
+              8,
+              1
+            ]
+          ]
+        },
+        "volume": "47",
+        "issue": "3",
+        "page": "629-649",
+        "article-number": null,
+        "URL": "https://doi.org/10.1214/10-aihp358"
+      }
+    },
+    {
+      "key": "rolland2015statistical",
+      "requested": "10.1016/j.jcp.2014.12.009",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1016/j.jcp.2014.12.009",
+        "title": [
+          "Statistical behaviour of adaptive multilevel splitting algorithms in simple models"
+        ],
+        "author": [
+          {
+            "given": "Joran",
+            "family": "Rolland",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Eric",
+            "family": "Simonnet",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Computational Physics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              2
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2015,
+              2
+            ]
+          ]
+        },
+        "volume": "283",
+        "issue": null,
+        "page": "541-558",
+        "article-number": null,
+        "URL": "https://doi.org/10.1016/j.jcp.2014.12.009"
+      }
+    },
+    {
+      "key": "brehier2015analysis",
+      "requested": "10.1051/ps/2014029",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1051/ps/2014029",
+        "title": [
+          "Analysis of adaptive multilevel splitting algorithms in an idealized case"
+        ],
+        "author": [
+          {
+            "given": "Charles-Edouard",
+            "family": "Bréhier",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Tony",
+            "family": "Lelièvre",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mathias",
+            "family": "Rousset",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "ESAIM: Probability and Statistics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "volume": "19",
+        "issue": null,
+        "page": "361-394",
+        "article-number": null,
+        "URL": "https://doi.org/10.1051/ps/2014029"
+      }
+    },
+    {
+      "key": "lee2018genealogy",
+      "requested": "10.1093/biomet/asy028",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1093/biomet/asy028",
+        "title": [
+          "Variance estimation in the particle filter"
+        ],
+        "author": [
+          {
+            "given": "A",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Mathematics, University of Bristol, University Walk, Bristol BS8 1TW, U.K"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "N",
+            "family": "Whiteley",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Mathematics, University of Bristol, University Walk, Bristol BS8 1TW, U.K"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Biometrika"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              6,
+              26
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2018,
+              9,
+              1
+            ]
+          ]
+        },
+        "volume": "105",
+        "issue": "3",
+        "page": "609-625",
+        "article-number": null,
+        "URL": "https://doi.org/10.1093/biomet/asy028"
+      }
+    },
+    {
+      "key": "cerou2019asymptotic",
+      "requested": "10.1137/18M1187477",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1137/18m1187477",
+        "title": [
+          "On the Asymptotic Normality of Adaptive Multilevel Splitting"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-8752-0492",
+            "authenticated-orcid": true,
+            "given": "Frédéric",
+            "family": "Cérou",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Bernard",
+            "family": "Delyon",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Arnaud",
+            "family": "Guyader",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mathias",
+            "family": "Rousset",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM/ASA Journal on Uncertainty Quantification"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              1
+            ]
+          ]
+        },
+        "volume": "7",
+        "issue": "1",
+        "page": "1-30",
+        "article-number": null,
+        "URL": "https://doi.org/10.1137/18m1187477"
+      }
+    },
+    {
+      "key": "aristoff2022ergodic",
+      "requested": "10.1017/jpr.2021.38",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1017/jpr.2021.38",
+        "title": [
+          "An ergodic theorem for the weighted ensemble method"
+        ],
+        "author": [
+          {
+            "given": "David",
+            "family": "Aristoff",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Applied Probability"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              18
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2022,
+              3
+            ]
+          ]
+        },
+        "volume": "59",
+        "issue": "1",
+        "page": "152-166",
+        "article-number": null,
+        "URL": "https://doi.org/10.1017/jpr.2021.38"
+      }
+    },
+    {
+      "key": "corujo2023spectrum",
+      "requested": "10.30757/ALEA.v20-18",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.30757/alea.v20-18",
+        "title": [
+          "On the spectrum and ergodicity of a neutral multi-allelic Moran model"
+        ],
+        "author": [
+          {
+            "given": "Josué",
+            "family": "Corujo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Latin American Journal of Probability and Mathematical Statistics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "volume": "20",
+        "issue": "1",
+        "page": "505",
+        "article-number": null,
+        "URL": "https://doi.org/10.30757/alea.v20-18"
+      }
+    },
+    {
+      "key": "brown2023weak",
+      "requested": "10.1016/j.spa.2023.04.016",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1016/j.spa.2023.04.016",
+        "title": [
+          "Weak convergence of non-neutral genealogies to Kingman’s coalescent"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-2411-6916",
+            "authenticated-orcid": false,
+            "given": "Suzie",
+            "family": "Brown",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7603-4205",
+            "authenticated-orcid": false,
+            "given": "Paul A.",
+            "family": "Jenkins",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3531-7628",
+            "authenticated-orcid": false,
+            "given": "Adam M.",
+            "family": "Johansen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2836-8777",
+            "authenticated-orcid": false,
+            "given": "Jere",
+            "family": "Koskela",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Stochastic Processes and their Applications"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              8
+            ]
+          ]
+        },
+        "volume": "162",
+        "issue": null,
+        "page": "76-105",
+        "article-number": null,
+        "URL": "https://doi.org/10.1016/j.spa.2023.04.016"
+      }
+    },
+    {
+      "key": "janati2024variance",
+      "requested": "10.3150/23-BEJ1586",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.3150/23-bej1586",
+        "title": [
+          "Variance estimation for sequential Monte Carlo algorithms: A backward sampling approach"
+        ],
+        "author": [
+          {
+            "given": "Yazid",
+            "family": "Janati El Idrissi",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "SAMOVAR, Télécom SudParis, Institut Polytechnique de Paris, 91120 Palaiseau, France"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sylvain",
+            "family": "Le Corff",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "LPSM, Sorbonne Université, UMR CNRS 8001, 4 Place Jussieu, 75005 Paris, France"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yohan",
+            "family": "Petetin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "SAMOVAR, Télécom SudParis, Institut Polytechnique de Paris, 91120 Palaiseau, France"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Bernoulli"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              1
+            ]
+          ]
+        },
+        "volume": "30",
+        "issue": "2",
+        "page": "911-935",
+        "article-number": null,
+        "URL": "https://doi.org/10.3150/23-bej1586"
+      }
+    },
+    {
+      "key": "ryu2026management",
+      "requested": "10.1063/5.0311015",
+      "http": 200,
+      "metadata": {
+        "DOI": "10.1063/5.0311015",
+        "title": [
+          "Reducing weighted ensemble variance with optimal trajectory management"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-5484-9905",
+            "authenticated-orcid": false,
+            "given": "Won Hee",
+            "family": "Ryu",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Biomedical Engineering, Oregon Health and Science University 1 , Portland, Oregon 97239,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2813-6554",
+            "authenticated-orcid": false,
+            "given": "John D.",
+            "family": "Russo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Biomedical Engineering, Oregon Health and Science University 1 , Portland, Oregon 97239,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0003-3099-0578",
+            "authenticated-orcid": false,
+            "given": "Mats S.",
+            "family": "Johnson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Mathematics, Colorado State University 2 , Fort Collins, Colorado 80523,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5202-0690",
+            "authenticated-orcid": false,
+            "given": "Jeremy T.",
+            "family": "Copperman",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Biomedical Engineering, Oregon Health and Science University 1 , Portland, Oregon 97239,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3134-9451",
+            "authenticated-orcid": false,
+            "given": "Jeffrey P.",
+            "family": "Thompson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "OpenEye, Cadence Molecular Sciences 3 , Santa Fe, New Mexico 87508,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0979-800X",
+            "authenticated-orcid": false,
+            "given": "David N.",
+            "family": "LeBard",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "OpenEye, Cadence Molecular Sciences 3 , Santa Fe, New Mexico 87508,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8286-6315",
+            "authenticated-orcid": false,
+            "given": "Robert J.",
+            "family": "Webber",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Mathematics, University of California San Diego 4 , La Jolla, California 92093,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2300-6806",
+            "authenticated-orcid": false,
+            "given": "Gideon",
+            "family": "Simpson",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Mathematics, Drexel University 5 , Philadelphia, Pennsylvania 19104,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0347-0812",
+            "authenticated-orcid": false,
+            "given": "David",
+            "family": "Aristoff",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Mathematics, Colorado State University 2 , Fort Collins, Colorado 80523,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7662-2031",
+            "authenticated-orcid": false,
+            "given": "Daniel M.",
+            "family": "Zuckerman",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Biomedical Engineering, Oregon Health and Science University 1 , Portland, Oregon 97239,",
+                "place": [
+                  "USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "The Journal of Chemical Physics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              3
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              7
+            ]
+          ]
+        },
+        "volume": "164",
+        "issue": "9",
+        "page": null,
+        "article-number": "094110",
+        "URL": "https://doi.org/10.1063/5.0311015"
+      }
+    },
+    {
+      "key": "brehier2016unbiasedness",
+      "requested": "10.1214/16-AAP1185",
+      "http": 200,
+      "checked_utc": "2026-12-08T12:46:27.518993+00:00",
+      "metadata": {
+        "DOI": "10.1214/16-aap1185",
+        "page": "3559-3601",
+        "title": [
+          "Unbiasedness of some generalized adaptive multilevel splitting algorithms"
+        ],
+        "volume": "26",
+        "author": [
+          {
+            "given": "Charles-Edouard",
+            "family": "Bréhier",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Maxime",
+            "family": "Gazeau",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ludovic",
+            "family": "Goudenège",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Tony",
+            "family": "Lelièvre",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mathias",
+            "family": "Rousset",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "The Annals of Applied Probability"
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              12,
+              1
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1214/16-aap1185"
+      }
+    }
+  ]
+}

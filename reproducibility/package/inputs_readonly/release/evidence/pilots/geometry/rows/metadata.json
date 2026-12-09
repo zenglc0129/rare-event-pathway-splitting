@@ -1,0 +1,236 @@
+{
+  "phase": "exploratory",
+  "started_utc": "2026-12-08T10:39:58.018095+00:00",
+  "parameter_D": 0.06,
+  "parameter_delta": 0.2,
+  "dt": 0.0005,
+  "x0": [
+    -0.55,
+    -0.2
+  ],
+  "levels": [
+    0.00014776389591332796,
+    0.0002955277918266559,
+    0.0005910555836533118,
+    0.0011821111673066236,
+    0.0023642223346132473,
+    0.004728444669226495,
+    0.00945688933845299,
+    0.01891377867690598,
+    0.03782755735381196,
+    0.07565511470762391,
+    0.15131022941524783,
+    0.30262045883049565,
+    0.6052409176609913,
+    1.0
+  ],
+  "estimated_shared_pde_load_and_object_setup_s": 0.018156999998609535,
+  "hashes": {
+    "pde": "6680ac1e5a71ddc56a644f3054a2415b60a54e1d23731a89d022f16124359088",
+    "calibration": "d988bde390101b29aa178400c554b9fa38b9631579f37bd81bd9f61eb7f28ffe",
+    "schedule": "208d91c188c417fa0b9a679663ef2a43187171c0231cdeb0e9acd2ef7e3515e0",
+    "runner": "76a2dbbd20f5e5dd8b9e48a1563a75ea420c262a6162a93183774cea4422fa72",
+    "adapter_module": "44ad12eedbe1259fedb0305d1055ebec6fd04fa2e43a4c3f43c0a16ff64c78ab"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.4.4",
+  "loaded_base_module": "erebus\\algorithms\\base.py",
+  "omp_threads": "1",
+  "schedule": [
+    {
+      "method": "unstratified",
+      "seed": 1260
+    },
+    {
+      "method": "random",
+      "seed": 1268
+    },
+    {
+      "method": "ambient",
+      "seed": 1276
+    },
+    {
+      "method": "tangent",
+      "seed": 1284
+    },
+    {
+      "method": "WE1D",
+      "seed": 1292
+    },
+    {
+      "method": "REVO",
+      "seed": 1300
+    },
+    {
+      "method": "random",
+      "seed": 1269
+    },
+    {
+      "method": "ambient",
+      "seed": 1277
+    },
+    {
+      "method": "tangent",
+      "seed": 1285
+    },
+    {
+      "method": "WE1D",
+      "seed": 1293
+    },
+    {
+      "method": "REVO",
+      "seed": 1301
+    },
+    {
+      "method": "unstratified",
+      "seed": 1261
+    },
+    {
+      "method": "ambient",
+      "seed": 1278
+    },
+    {
+      "method": "tangent",
+      "seed": 1286
+    },
+    {
+      "method": "WE1D",
+      "seed": 1294
+    },
+    {
+      "method": "REVO",
+      "seed": 1302
+    },
+    {
+      "method": "unstratified",
+      "seed": 1262
+    },
+    {
+      "method": "random",
+      "seed": 1270
+    },
+    {
+      "method": "tangent",
+      "seed": 1287
+    },
+    {
+      "method": "WE1D",
+      "seed": 1295
+    },
+    {
+      "method": "REVO",
+      "seed": 1303
+    },
+    {
+      "method": "unstratified",
+      "seed": 1263
+    },
+    {
+      "method": "random",
+      "seed": 1271
+    },
+    {
+      "method": "ambient",
+      "seed": 1279
+    },
+    {
+      "method": "WE1D",
+      "seed": 1296
+    },
+    {
+      "method": "REVO",
+      "seed": 1304
+    },
+    {
+      "method": "unstratified",
+      "seed": 1264
+    },
+    {
+      "method": "random",
+      "seed": 1272
+    },
+    {
+      "method": "ambient",
+      "seed": 1280
+    },
+    {
+      "method": "tangent",
+      "seed": 1288
+    },
+    {
+      "method": "REVO",
+      "seed": 1305
+    },
+    {
+      "method": "unstratified",
+      "seed": 1265
+    },
+    {
+      "method": "random",
+      "seed": 1273
+    },
+    {
+      "method": "ambient",
+      "seed": 1281
+    },
+    {
+      "method": "tangent",
+      "seed": 1289
+    },
+    {
+      "method": "WE1D",
+      "seed": 1297
+    },
+    {
+      "method": "unstratified",
+      "seed": 1266
+    },
+    {
+      "method": "random",
+      "seed": 1274
+    },
+    {
+      "method": "ambient",
+      "seed": 1282
+    },
+    {
+      "method": "tangent",
+      "seed": 1290
+    },
+    {
+      "method": "WE1D",
+      "seed": 1298
+    },
+    {
+      "method": "REVO",
+      "seed": 1306
+    },
+    {
+      "method": "random",
+      "seed": 1275
+    },
+    {
+      "method": "ambient",
+      "seed": 1283
+    },
+    {
+      "method": "tangent",
+      "seed": 1291
+    },
+    {
+      "method": "WE1D",
+      "seed": 1299
+    },
+    {
+      "method": "REVO",
+      "seed": 1307
+    },
+    {
+      "method": "unstratified",
+      "seed": 1267
+    }
+  ],
+  "per_row_deadline_control": "Also use an external process timeout; checks between rows.",
+  "max_seconds": 885.0
+}

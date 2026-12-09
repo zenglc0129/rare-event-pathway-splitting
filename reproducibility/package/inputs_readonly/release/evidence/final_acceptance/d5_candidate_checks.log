@@ -1,0 +1,17 @@
+start UTC 2026-12-08T11:30:58.540817+00:00
+Manifest 0317e74934a423d97ea6cd163e85b5035b706cb10b3b9a6ceec229cefc7bdb9d entries 1152 RC1 inputs 1036 changed ['claim_evidence_matrix.csv', 'main_jcp_revised.pdf', 'main_jcp_revised.tex', 'revision_report.md', 'sections/computational_supplement.tex', 'sections/numerical_methods.tex', 'sections/results.tex', 'sections/s4_supplement.tex', 'sections/s5_article.tex', 'supplement_jcp_revised.pdf', 'supplement_jcp_revised.tex', 'verify_release.py']
+results/ 664 unchanged
+src/ 19 unchanged
+experiments/ 13 unchanged
+configs/ 8 unchanged
+figures/ 2 unchanged
+k0, kmax at C=6 22.360679774997898 5 real threshold and test weights 99.8577424517997 99.91044326062922
+WE1D mean terminal-weight founder ESS 2.1281575466773996 remaining-positive 64
+REVO mean terminal-weight founder ESS 1.1439473315407456 remaining-positive 64
+historical eligible [('AMS_q', 976, 88, 0), ('CGS_q', 976, 321, 0), ('IOWS_q', 976, 256, 0), ('IOWS_qtilde', 976, 237, 0), ('CSS_Oracle', 976, 242, 0)]
+planar profiles, solved ordinates, max phi error, max mean-weight difference, max depth error 8 219 0.0 4.043987367197133e-14 8.881784197001252e-16
+PCA sampled-covariance denominators, four errors [0.37725175834839275, 0.2794882838314717, 0.4509770234413562, 0.6335016841369162]
+8D launch-based difference, 95% Newcombe, and separate conditional difference -6.67572021484375e-06 -1.4529446792835889e-05 -1.9319398895330838e-07 0.07706093189964155
+main_jcp_revised candidate eda32d2eb7afd414d7686944ad98e98e68ffa9a0616a8ed15390200f0687ca9d rebuild 4d1f5a546bd5e2081e195896d348a9a86fdafe0c1ad9436de1d747f0784a8624 text and RGB match on 19 pages; raster bytes 18636435
+supplement_jcp_revised candidate 87cd129f3f5fa27c8a66d5205e87d7586169d78a73eba6a6c9d708b4ce20b2fb rebuild 9507389334b2ef0fb831d5f18b45e338d675fb11e4f184507a0567a43bff7c57 text and RGB match on 20 pages; raster bytes 19617300
+PASS end UTC 2026-12-08T11:31:04.841964+00:00

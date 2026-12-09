@@ -1,0 +1,10 @@
+main_jcp_revised pages 19 byte_equal False diff_pixels 0 text_equal True embedded_fonts False warnings ['Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)', 'Package hyperref Warning: Token not allowed in a PDF string (Unicode):', 'Package hyperref Warning: Token not allowed in a PDF string (Unicode):', 'Package hyperref Warning: Token not allowed in a PDF string (Unicode):', 'Package hyperref Warning: Token not allowed in a PDF string (Unicode):', 'Underfull \\hbox (badness 10000) in paragraph at lines 76--76', 'Underfull \\hbox (badness 10000) in paragraph at lines 76--76', 'Underfull \\hbox (badness 10000) in paragraph at lines 79--79', 'Underfull \\hbox (badness 1231) in paragraph at lines 62--66']
+supplement_jcp_revised pages 20 byte_equal False diff_pixels 0 text_equal True embedded_fonts True warnings ['Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)']
+Traceback (most recent call last):
+  File "Z:\PRL\prl1\jcp_revision\work\A4\d5_pdf_comparison.py", line 69, in <module>
+    assert all(p["text_equal"] and p["different_pixels"]==0 and p["embedded_fonts"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+reference pages 1 byte_equal False diff_pixels 0 text_equal True embedded_fonts False warnings []
+confirmed_evidence pages 1 byte_equal True diff_pixels 0 text_equal True embedded_fonts True warnings []
+exit=1

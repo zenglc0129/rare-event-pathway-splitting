@@ -1,0 +1,9 @@
+2026-12-08T08:39:10.806903+00:00 Z:\PRL\prl1\jcp_revision\.runtime\Scripts\python.exe ['reproduce_fast.py'] timeout_seconds=900
+=== PROJECT EREBUS: Fast Verification Suite (Models 0-3) ===
+[Model 0] PASS | max|q_FD-q_mp|=1.24e-05, q(-0.3)=0.07225, SDE=0.07135 (CI95=[0.06786,0.07500]) | 5.10s
+[Model 1] PASS | p_exact=0.07763, w+_exact=0.5195 | DMC:0.0797(miss+=0.0%), FLS:0.0776(miss+=0.0%), CGS:0.0770(miss+=0.0%), AMS:0.0766(miss+=0.0%), WE1D:0.0789(miss+=4.5%), REVO_WE:0.0721(miss+=0.0%), IOWS:0.0772(miss+=0.0%), CSS_Oracle:0.0777(miss+=0.0%) | 19.01s
+[Model 2] PASS | D=0.10 cons=2.11e-15, Lam+=3.160 | D=0.075 p_true=2.891e-04, w+=0.111, AMS=3.052e-04, IOWS=3.121e-04, CSS=3.298e-04 | 20.76s
+[Model 3] PASS | SO8_err=4.4e-16 | 2D_Lam+=(Early:3.566, Late:2.159, maxPhi=1.000000) | 8D_DMC=7.4667e-03, AMS=8.0241e-03, IOWS=7.2122e-03, CSS=8.3248e-03 | 37.40s
+=== ALL CHECKS PASSED in 82.28s (< 240.0s limit) ===
+
+2026-12-08T08:40:41.061098+00:00 exit=0 wall_s=90.25

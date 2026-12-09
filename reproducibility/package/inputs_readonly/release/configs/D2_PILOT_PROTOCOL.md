@@ -1,0 +1,7 @@
+# Timing and instrumentation pilot
+
+Measure all four E1 directions and the original finite-horizon WE and REVO controls for eight exploratory seeds each. The accompanying pilot_schedule.csv fixes independent starting seeds 1260–1307 and rotates method order across blocks. All arms use the archived calibration and the identical 801 grid. Use one CPU thread, no CUDA, a fresh Model2 adapter per row, and a common archive loading step timed separately. Emit one file per run and preserve errors. Allow fifteen minutes for this pilot including import and compilation.
+
+Use only run cost, instrumentation completeness, failure/timeout status and determinism checks to choose the confirmatory budget. Preserve numerical outcomes without using them to select arm, seed, sample size, grouping or contrast. Target 64 per E1 arm if the four-arm time including a conservative overhead margin fits the seven-hour window. Include a separately registered finite-horizon E3 comparison only if it fits the three-hour E3 window. Confirmation uses the seed mapping frozen by the chief scientist at G2.
+
+Before release, compare tangent versus the production run_iows on a fresh adapter and identical RNG seed for raw unnormalised estimates and force evaluations; validate the variance identity on a known two-stratum panel; validate truncation versus explicit-horizon residuals with cap one; validate PRD scope via the shared classifier. Exact IDs, counts and flags are compared as integers. FP64 comparisons use the D1 tolerance 128 times eps times max(1, abs(expected)).

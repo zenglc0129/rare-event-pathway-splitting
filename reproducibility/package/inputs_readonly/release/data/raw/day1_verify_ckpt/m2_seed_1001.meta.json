@@ -1,0 +1,18 @@
+{
+  "seed": 1001,
+  "wall_time_sec": 2.4143,
+  "n_traj": 150000,
+  "n_hit_A": 149767,
+  "n_hit_B": 233,
+  "n_hit_B_plus": 56,
+  "n_hit_B_minus": 177,
+  "n_truncated": 0,
+  "p_hat": 0.0015533333333333334,
+  "p_plus_hat": 0.0003733333333333333,
+  "p_minus_hat": 0.00118,
+  "w_plus_hat": 0.24034334763948498,
+  "mean_steps": 666.797,
+  "total_sde_steps": 100019550,
+  "total_force_evals": 100019550,
+  "arrays_file": null
+}

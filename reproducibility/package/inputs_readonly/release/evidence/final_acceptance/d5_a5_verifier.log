@@ -1,0 +1,12 @@
+Verified manifest files and exact coverage 1152
+regressions exit 0 seconds 15.14
+neutral_genealogy exit 0 seconds 1.828
+iows_mechanics exit 0 seconds 8.297
+exact_joint exit 0 seconds 1.813
+budget_bounds exit 0 seconds 1.609
+prd_controls exit 0 seconds 0.219
+local_geometry exit 0 seconds 1.687
+geometry_arms exit 0 seconds 2.86
+grid exit 0 seconds 0.172
+direct_paths exit 0 seconds 2.875
+Four regenerated tables agree with the frozen results.

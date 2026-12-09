@@ -1,0 +1,17 @@
+{
+  "seed": 1617,
+  "wall_time_sec": 1.1848,
+  "n_traj": 80000,
+  "n_hit_A": 79986,
+  "n_hit_B": 14,
+  "n_hit_B_plus": 4,
+  "n_hit_B_minus": 10,
+  "n_hit_B_plus_last": 4,
+  "n_hit_B_minus_last": 10,
+  "n_truncated": 0,
+  "recrossing_fraction": 0.8571428571428571,
+  "channel_flip_fraction": 0.0,
+  "total_sde_steps": 47740190,
+  "total_force_evals": 47740190,
+  "arrays_file": null
+}

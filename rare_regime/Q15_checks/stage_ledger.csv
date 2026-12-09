@@ -1,0 +1,3 @@
+task,event,utc,status
+Q15,start,2026-12-09T01:09:13.547224+00:00,first inspection after G1
+Q15,end,2026-12-09T01:14:51.973648+00:00,"PASS independent reference, bounds, costs, same-seed portable replay"

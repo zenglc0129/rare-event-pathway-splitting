@@ -1,0 +1,42 @@
+{
+  "Fig1": {
+    "size": [
+      4488,
+      2598
+    ],
+    "changed_pixel_bounds_left_top_right_bottom": [
+      1679,
+      2222,
+      2575,
+      2292
+    ],
+    "relative_bounds_top_left_origin": [
+      0.37410873440285203,
+      0.8552732871439569,
+      0.5737522281639929,
+      0.8822170900692841
+    ],
+    "prior_sha256": "e802d38364e3d60311b05d9bf9e83b980f7b9b5685a0a6793d0bcf711d5f73d9",
+    "current_sha256": "dd3863893acc42295164b225907eac9607c8eebacdaa3cce1af0b670df0d9635"
+  },
+  "Fig3": {
+    "size": [
+      4488,
+      1724
+    ],
+    "changed_pixel_bounds_left_top_right_bottom": [
+      491,
+      1137,
+      1119,
+      1278
+    ],
+    "relative_bounds_top_left_origin": [
+      0.10940285204991088,
+      0.6595127610208816,
+      0.24933155080213903,
+      0.7412993039443155
+    ],
+    "prior_sha256": "de0e72bd57a7267057afb2f3fb57a83f5345fcdd8b843faa610e25fbdef238a5",
+    "current_sha256": "73b2eaf0b5bcbb2b306ca6adbf2e265c990ef0e9983a027bc583074d7564033f"
+  }
+}

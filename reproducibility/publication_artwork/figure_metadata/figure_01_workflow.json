@@ -1,0 +1,26 @@
+{
+  "kind": "Explanatory schematic with reference curve in panel b",
+  "panel_b_dataset": "reproducibility/package/theory/T05_verified_reference/profiles.csv",
+  "source_sha256": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b",
+  "selection": {
+    "p": 0.125,
+    "f": 0.25,
+    "eta": 0
+  },
+  "ordinates": 151,
+  "schematic_panels": [
+    "a",
+    "c",
+    "d",
+    "f"
+  ],
+  "panel_e": {
+    "methods": "Types of independently checked calculation",
+    "observed_decisions": "reproducibility/package/analysis/T11_tables/decisions.csv",
+    "source_sha256": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa",
+    "variance_equivalent": 4,
+    "budget_unresolved": 2
+  },
+  "tool": "OpenAI Codex 0.174.0-alpha.17, layout and Python drawing code",
+  "plotting": "Matplotlib 3.11.0"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "arm": "late",
+  "seed": 57025,
+  "scheduled": 16384,
+  "hit_A": 16384,
+  "hit_B": 0,
+  "hit_B_plus": 0,
+  "hit_B_minus": 0,
+  "hit_B_plus_last": 0,
+  "recurrent_hits_B": 0,
+  "censored": 0,
+  "incomplete": 0,
+  "force_evals": 7730427,
+  "elapsed_s": 3.125,
+  "finished_utc": "2026-12-08T10:56:13.641856+00:00",
+  "pathfile": "late_57025.npz",
+  "path_sha256": "b68197ae57af7fb2bc29d64dd2376078ee3e987c821f569815c543a9ec570792"
+}

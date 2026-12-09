@@ -1,0 +1,20 @@
+{
+  "task": "Q03",
+  "start": "2026-12-09T00:53:13.207060+00:00",
+  "end": "2026-12-09T00:53:37.822636+00:00",
+  "returncode": 0,
+  "command": [
+    "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+    "-B",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime\\prepare.py",
+    "--package",
+    "Z:\\PRL\\prl1\\JCP_FINAL_REVISION\\reproducibility\\package",
+    "--output",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime"
+  ],
+  "cwd": "Z:\\PRL\\prl1\\final_qc\\rare_regime",
+  "peak_tree_rss": 224022528,
+  "minimum_host_available": 13493260288,
+  "reason": "",
+  "log": "prepare.log"
+}

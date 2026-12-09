@@ -1,0 +1,117 @@
+{
+  "decision": "GRID_TREND_ONLY",
+  "issues": [],
+  "contrasts": [
+    {
+      "grid": 241,
+      "levels": 24,
+      "late_minus_early_depth": 0.012185556230182915,
+      "delta_p": -0.00011793233386345734,
+      "delta_w_plus": 0.013427023727209941,
+      "delta_lambda": 1.122219554833214,
+      "first_interval_widths_over_L": [
+        0.03757207340942316,
+        0.02949494426002043
+      ],
+      "first_level_over_launch": [
+        1.4,
+        1.4
+      ]
+    },
+    {
+      "grid": 401,
+      "levels": 24,
+      "late_minus_early_depth": 0.012975823301489553,
+      "delta_p": -0.00012006544128255665,
+      "delta_w_plus": 0.013187195693098286,
+      "delta_lambda": 1.1122714423973337,
+      "first_interval_widths_over_L": [
+        0.03765607054902614,
+        0.029602602569128292
+      ],
+      "first_level_over_launch": [
+        1.4,
+        1.3999999999999997
+      ]
+    },
+    {
+      "grid": 601,
+      "levels": 24,
+      "late_minus_early_depth": 0.012665602658932351,
+      "delta_p": -0.00012109958356364916,
+      "delta_w_plus": 0.012869787081126433,
+      "delta_lambda": 1.0999509573252424,
+      "first_interval_widths_over_L": [
+        0.03769521909145711,
+        0.029645760472303717
+      ],
+      "first_level_over_launch": [
+        1.4,
+        1.3999999999999997
+      ]
+    },
+    {
+      "grid": 601,
+      "levels": 48,
+      "late_minus_early_depth": 0.013962199691976096,
+      "delta_p": -0.00012109958356364916,
+      "delta_w_plus": 0.012869787081126433,
+      "delta_lambda": 1.1109090254241503,
+      "first_interval_widths_over_L": [
+        0.03769521909145711,
+        0.029645760472303717
+      ],
+      "first_level_over_launch": [
+        1.4,
+        1.3999999999999997
+      ]
+    }
+  ],
+  "relative_changes_401_to_601_then_24_to_48_by_arm": {
+    "-0.85": [
+      0.0059618208298006506,
+      0.0039456449995117155
+    ],
+    "-0.12": [
+      0.0065382264993331315,
+      0.0006240810255368799
+    ]
+  },
+  "conditional_rectangle_contrast": [
+    -0.007788219983839495,
+    0.03571261936779152
+  ],
+  "peclet_above_one_by_grid_arm": [
+    [
+      -0.85,
+      241,
+      3.8580143462375136
+    ],
+    [
+      -0.12,
+      241,
+      3.8580143540181546
+    ],
+    [
+      -0.85,
+      401,
+      2.314808607742497
+    ],
+    [
+      -0.12,
+      401,
+      2.3148086124108813
+    ],
+    [
+      -0.85,
+      601,
+      1.5432057384950169
+    ],
+    [
+      -0.12,
+      601,
+      1.543205741607273
+    ]
+  ],
+  "scope": "Discrete 2D model and registered resolutions. No continuum error certificate or matched-rarity assumption."
+}

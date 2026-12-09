@@ -1,0 +1,18 @@
+{
+  "task": "Q15",
+  "start": "2026-12-09T01:11:35.610280+00:00",
+  "end": "2026-12-09T01:11:42.223840+00:00",
+  "returncode": 0,
+  "command": [
+    "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+    "-B",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime\\Q15_audit.py",
+    "--output",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime/Q15_checks"
+  ],
+  "cwd": "Z:\\PRL\\prl1\\final_qc\\rare_regime",
+  "peak_tree_rss": 98078720,
+  "minimum_host_available": 14005993472,
+  "reason": "",
+  "log": "Q15_audit.log"
+}

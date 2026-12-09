@@ -1,0 +1,10 @@
+regressions exit 0 seconds 14.812
+neutral_genealogy exit 0 seconds 1.703
+iows_mechanics exit 0 seconds 8.157
+exact_joint exit 0 seconds 2.0
+prd_controls exit 0 seconds 0.203
+local_geometry exit 0 seconds 1.64
+geometry_arms exit 0 seconds 3.25
+grid exit 0 seconds 0.188
+direct_paths exit 0 seconds 2.719
+Four regenerated tables agree with the frozen results.

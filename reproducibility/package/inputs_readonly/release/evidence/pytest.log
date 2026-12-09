@@ -1,0 +1,18 @@
+2026-12-08T08:40:41.063105+00:00 Z:\PRL\prl1\jcp_revision\.runtime\Scripts\python.exe ['-m', 'pytest', '-p', 'no:cacheprovider', '-q', 'tests', 'analysis/test_stat_metrics.py'] timeout_seconds=1400
+....................                                                     [100%]
+============================== warnings summary ===============================
+C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_day2_algorithms.py::test_model2_score_functions_and_prd
+  Z:\PRL\prl1\src\erebus\diagnostics\prd.py:159: RuntimeWarning: invalid value encountered in divide
+    m_eff_boot = np.where(s2 > 0.0, (s1 * s1) / s2, 0.0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+20 passed, 2 warnings in 772.91s (0:12:52)
+
+2026-12-08T08:53:36.602044+00:00 exit=0 wall_s=775.55

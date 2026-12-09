@@ -1,0 +1,14 @@
+{
+  "tested": 64,
+  "order_replay": true,
+  "parallel_replay": true,
+  "resume_across_complete_runs": true,
+  "clone_keeps_first_label": true,
+  "distinct_future_realizations": true,
+  "strip_characteristic_z": {
+    "1.0": 0.7958851136333663,
+    "3.0": 1.2547737576720175,
+    "7.0": 1.733238072299853
+  },
+  "note": "Timing first rows include JIT load. Separate motion X, Y and mark RNG streams for grid AMS."
+}

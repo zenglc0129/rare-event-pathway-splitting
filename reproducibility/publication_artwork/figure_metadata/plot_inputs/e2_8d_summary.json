@@ -1,0 +1,146 @@
+{
+  "phase": "confirmatory",
+  "arms": {
+    "early": {
+      "planned_paths": 1048576,
+      "present_batches": 64,
+      "batches": 64,
+      "A": 1048514,
+      "B": 62,
+      "B_plus": 9,
+      "censored": 0,
+      "unknown_due_to_interruption": 0,
+      "force_evals": 441990583,
+      "batch_wall_sum_s": 177.4469999999892,
+      "mean_batch_s": 2.7726093749998313,
+      "max_batch_s": 5.389999999999418,
+      "p_T": {
+        "events": 62,
+        "denominator": 1048576,
+        "point": 5.91278076171875e-05,
+        "cp95": [
+          4.533324212572317e-05,
+          7.57985490223088e-05
+        ]
+      },
+      "p_plus_T": {
+        "events": 9,
+        "denominator": 1048576,
+        "point": 8.58306884765625e-06,
+        "cp95": [
+          3.924732895328671e-06,
+          1.6293275439556364e-05
+        ]
+      },
+      "w_plus_T": {
+        "events": 9,
+        "denominator": 62,
+        "point": 0.14516129032258066,
+        "cp95": [
+          0.06858861262346104,
+          0.2577568627291409
+        ]
+      },
+      "censor_probability": {
+        "events": 0,
+        "denominator": 1048576,
+        "point": 0.0,
+        "cp95": [
+          0.0,
+          3.5179834035890408e-06
+        ]
+      },
+      "eventual_p_sensitivity95": [
+        4.533324212572317e-05,
+        7.57985490223088e-05
+      ],
+      "eventual_p_plus_sensitivity95": [
+        3.924732895328671e-06,
+        1.6293275439556364e-05
+      ]
+    },
+    "late": {
+      "planned_paths": 1048576,
+      "present_batches": 64,
+      "batches": 64,
+      "A": 1048567,
+      "B": 9,
+      "B_plus": 2,
+      "censored": 0,
+      "unknown_due_to_interruption": 0,
+      "force_evals": 496973718,
+      "batch_wall_sum_s": 205.2489999999998,
+      "mean_batch_s": 3.207015624999997,
+      "max_batch_s": 3.312000000001717,
+      "p_T": {
+        "events": 9,
+        "denominator": 1048576,
+        "point": 8.58306884765625e-06,
+        "cp95": [
+          3.924732895328671e-06,
+          1.6293275439556364e-05
+        ]
+      },
+      "p_plus_T": {
+        "events": 2,
+        "denominator": 1048576,
+        "point": 1.9073486328125e-06,
+        "cp95": [
+          2.309888516088465e-07,
+          6.889981907499257e-06
+        ]
+      },
+      "w_plus_T": {
+        "events": 2,
+        "denominator": 9,
+        "point": 0.2222222222222222,
+        "cp95": [
+          0.0281449734778982,
+          0.600093573716312
+        ]
+      },
+      "censor_probability": {
+        "events": 0,
+        "denominator": 1048576,
+        "point": 0.0,
+        "cp95": [
+          0.0,
+          3.5179834035890408e-06
+        ]
+      },
+      "eventual_p_sensitivity95": [
+        3.924732895328671e-06,
+        1.6293275439556364e-05
+      ],
+      "eventual_p_plus_sensitivity95": [
+        2.309888516088465e-07,
+        6.889981907499257e-06
+      ]
+    }
+  },
+  "contrasts": {
+    "p_T": {
+      "late_minus_early": -5.054473876953125e-05,
+      "newcombe95": [
+        -6.769640983820731e-05,
+        -3.542030411694331e-05
+      ]
+    },
+    "p_plus_T": {
+      "late_minus_early": -6.67572021484375e-06,
+      "newcombe95": [
+        -1.4529446792835892e-05,
+        -1.931939889533067e-07
+      ]
+    },
+    "w_plus_T": {
+      "late_minus_early": 0.07706093189964155,
+      "newcombe95": [
+        -0.11530083315534087,
+        0.4090533723963664
+      ]
+    }
+  },
+  "target": "8D Euler-Maruyama model with dt=.0005; restricted first crossing at x=0",
+  "intervals": "two-sided exact binomial by arm; independent Newcombe differences; secondary intervals nominal"
+}

@@ -1,0 +1,15 @@
+Raw numerical evidence source: E:\Temp\erebus-d5-en_5s_f9\candidate
+E1/E3 method | n | plus miss | p=0 | mean force | mean s | conditional TV | positive residuals | mean residual
+unstratified 64 7 0 3610364.58 0.249 0.0220565 0 0.0
+random 64 3 0 3602767.0 0.252 0.018232 0 0.0
+ambient 64 1 0 3616390.88 0.257 0.0160025 0 0.0
+tangent 64 2 0 3598226.55 0.26 0.017608 0 0.0
+WE1D 64 53 0 3856261.98 0.647 None 64 1.382900247291244e-09
+REVO 64 43 0 3698197.45 1.646 None 64 8.195479942683548e-11
+E1 primary {'direction': 'tangent minus unstratified', 'risk_difference': -0.078125, 'newcombe95': [-0.18027638977859112, 0.01568451638184365], 'tangent': [2, 64], 'unstratified': [7, 64]}
+E1/E3 checks OK
+E2 early A/B/B+/cap/force 1048514 62 9 0 441990583 share {'events': 9, 'denominator': 62, 'point': 0.14516129032258066, 'cp95': [0.06858861262346104, 0.2577568627291409]}
+E2 late A/B/B+/cap/force 1048567 9 2 0 496973718 share {'events': 2, 'denominator': 9, 'point': 0.2222222222222222, 'cp95': [0.0281449734778982, 0.600093573716312]}
+E2 late minus early {'p_T': {'late_minus_early': -5.054473876953125e-05, 'newcombe95': [-6.769640983820731e-05, -3.542030411694331e-05]}, 'p_plus_T': {'late_minus_early': -6.67572021484375e-06, 'newcombe95': [-1.4529446792835892e-05, -1.931939889533067e-07]}, 'w_plus_T': {'late_minus_early': 0.07706093189964155, 'newcombe95': [-0.11530083315534087, 0.4090533723963664]}}
+E2 path checks OK
+exit=0

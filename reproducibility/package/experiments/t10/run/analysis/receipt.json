@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-12-08T12:55:46.190871+00:00",
+  "elapsed_s": 14.717744800000219,
+  "peak_rss_bytes": 157167616,
+  "method": "independent whole-ensemble percentile bootstrap",
+  "sealed_protocol_sha256": "d626a3b16200bd7b33f341dcdd3a4db7ef35a1d723ef8b3be1ec0ac8bdaf34e9",
+  "verified_grid_blocks": 216,
+  "rows_ams": 2304,
+  "rows_direct": 540,
+  "outputs": {
+    "ams_rows.csv": "5eb16abbdd7735db82e1328ab872fa0c5418a17e986093925cd10f365077ccc0",
+    "costs.csv": "23a4868c7a88bdda72e10221524d89e41d1aba6749f5571e00c93f6dbdce3d95",
+    "cost_rmse.csv": "aef3fcd0aa919f74a61b79e5188ff681f11a73533040fcdbba527fe583bdfa12",
+    "cost_rmse.pdf": "47471f7756f13bb755d6f25eeb7a7f63c0513dc43b5f56f82c7309c71573ff14",
+    "cost_rmse.png": "77d720836274226acd1dbb571f85ba206275ebbcce815d8e1d338d824310adcb",
+    "rmse_ratios.csv": "fb1e8267a3daf69533840545868b2ac3374613f68c0092ff544172487e5055f0"
+  }
+}

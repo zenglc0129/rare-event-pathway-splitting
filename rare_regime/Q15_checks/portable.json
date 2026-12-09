@@ -1,0 +1,42 @@
+{
+  "source": "rare_regime",
+  "relocated_root": "Z:\\PRL\\prl1\\final_qc\\rare_regime\\Q15_checks\\relocated",
+  "archived_and_replayed_ensembles": 6144,
+  "new_statistical_replicates": 0,
+  "nonhardware_fields": 22,
+  "compared_work_rows": 8,
+  "scientific_table_sha256": {
+    "summary.csv": "5543a8a80d149b3c71d9139b8f897a0e52444a48d447d3a65a60c252462e4961",
+    "figure_variance.csv": "44867587edcd1358bea0d2666bb95a792ac516b5bc4625630a4de90f6ff29724",
+    "figure_budget.csv": "c0b916ebb0204eb2040bc328e628655290d92b22b1fc4810ce86cb935bfb48ca"
+  },
+  "default_relative_package_used": true,
+  "new_empty_compiler_cache": true,
+  "shared_pinned_python": "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+  "executions": [
+    {
+      "stage": "Q04",
+      "script": "run_formal",
+      "seconds": 83.4413280000008,
+      "returncode": 0,
+      "stdout": "Q04 run_formal 0 156585984\n",
+      "stderr": ""
+    },
+    {
+      "stage": "Q09",
+      "script": "analyze",
+      "seconds": 42.868432999996,
+      "returncode": 0,
+      "stdout": "Q09 analyze 0 118390784\n",
+      "stderr": ""
+    },
+    {
+      "stage": "Q09",
+      "script": "freeze_results",
+      "seconds": 1.3828187999897636,
+      "returncode": 0,
+      "stdout": "Q09 freeze_results 0 35819520\n",
+      "stderr": ""
+    }
+  ]
+}

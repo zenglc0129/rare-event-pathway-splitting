@@ -1,0 +1,31 @@
+{
+  "task": "Q15",
+  "status": "PASS",
+  "start": "2026-12-09T01:09:13.547224+00:00",
+  "end": "2026-12-09T01:14:51.973648+00:00",
+  "wall_seconds": 338.426424,
+  "corrections": 0,
+  "previous_frozen_sha256": "4830861c9f8d59ec61679e3f13484e70355dfc779a2ac4741f91fd253c65b711",
+  "unchanged_Q09_inputs": 12,
+  "independent_budget_rows": 16,
+  "integer_singletons": 2,
+  "integer_brackets": 14,
+  "portable_runs": 6144,
+  "new_samples": 0,
+  "hashes": {
+    "Q15_audit.py": "e7eaf8b9f78fa425f96f5b6459d4859b3d4fc029f688f6074737e9c456c38e96",
+    "Q15_portable.py": "b200333c2c90b240d69e0cbefa0380cc3081790664c45d57997e8aff73a66199",
+    "Q15_finish.py": "102043363de460c6b00e92568dac16816729ebe840823eab8c0185813c800514",
+    "Q15_report.md": "d00b5c07445f5aab113451442be78625c60525831d105d8c909bb923655de1f6",
+    "Q15_checks/budget_checks.csv": "713d06b1ebeff2d00d69978a066f915efcc962afd408e89ffc18bd26f37df478",
+    "Q15_checks/moment_checks.csv": "45d454fb282e5ad852c57239f405cf5a6a4e3d7d3f5582024b7e7be295ae5e10",
+    "Q15_checks/profile_checks.csv": "edfb3fd454fe776e0db2a002cf7c2a0827689ac7cea7ec39679a3c8327a94d79",
+    "Q15_checks/stage_ledger.csv": "71d4162c60c4e6eeb29102276f28097e94c5438ddd64d300f9ffe8d49f986fef",
+    "Q15_checks/checks.json": "234e214d6a22f807d2264dc22e437a2ab039f7a5c65507fe7517a5f9c0c9077a",
+    "Q15_checks/portable.json": "033d325e58b230d05962f055dfc68324b7d43a8adb5284cda75271628c71dbf9",
+    "Q15_checks/logs/Q15_audit.json": "cd92094ca7f96ba13d9d4fe366759f45e3f519e205e5009615c04af05cafd6a7",
+    "Q15_checks/logs/Q15_audit.log": "256083ba98105ce57d20e0ad0ff406ee4693a234bb2bee962e4102276c557621",
+    "Q15_checks/logs/Q15_portable.json": "70f5f53735cc588bcbd6d6ed24dc99c3ea7d325abcdeb1177b281c8180b61418",
+    "Q15_checks/logs/Q15_portable.log": "50f31482dc97d5950c41689d556269eddef6a23dd7ce5c53be1175d06ee8dfc4"
+  }
+}

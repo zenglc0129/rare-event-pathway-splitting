@@ -1,0 +1,4 @@
+neutral: 161 groups; eligible mass 0.999833730426547; joint eligible and miss 0.026214594447402; conditional miss 0.0262189538616769; groups above neutral root-count comparator 0
+scalar_trace: 28 groups; eligible mass 0.000109628774225712; joint eligible and miss 7.38538801670074e-07; conditional miss 0.00673672406616092; groups above neutral root-count comparator 20
+six half-mass roots: 1/16777216 probability, miss=1, comparator exp(-3)
+all result rows and group denominators independently checked

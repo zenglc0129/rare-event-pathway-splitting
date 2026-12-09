@@ -1,0 +1,80 @@
+[
+  {
+    "phase": "prepare",
+    "width": 1,
+    "peak_tree_rss_bytes": 725377024,
+    "available_before": 5992435712,
+    "end_to_end_s": 11.328000000001339,
+    "setup_s": 11.328000000001339,
+    "process_exit_codes": [
+      0
+    ]
+  },
+  {
+    "phase": "sample",
+    "width": 1,
+    "peak_tree_rss_bytes": 662740992,
+    "available_before": 5991333888,
+    "end_to_end_s": 20.8440000000046,
+    "setup_s": 7.687000000005355,
+    "process_exit_codes": [
+      0
+    ],
+    "timed_dispatch_to_exit_s": 13.156999999999243,
+    "wall_max_worker_s": 12.286194400003296,
+    "steps": 92903240,
+    "force": 92903240,
+    "cpu_s": 12.140625,
+    "runs_per_s": 4.864330774492945,
+    "steps_per_s": 7061126.396595375,
+    "median_single_run_s": 0.19655149999744026,
+    "max_single_run_s": 0.5403321000048891,
+    "warm_replay_all_exact": true
+  },
+  {
+    "phase": "sample",
+    "width": 2,
+    "peak_tree_rss_bytes": 1304256512,
+    "available_before": 6078140416,
+    "end_to_end_s": 23.360000000000582,
+    "setup_s": 15.76600000000326,
+    "process_exit_codes": [
+      0,
+      0
+    ],
+    "timed_dispatch_to_exit_s": 7.5939999999973224,
+    "wall_max_worker_s": 6.4777436000003945,
+    "steps": 92903240,
+    "force": 92903240,
+    "cpu_s": 12.53125,
+    "runs_per_s": 8.4277060837533,
+    "steps_per_s": 12233768.76481864,
+    "median_single_run_s": 0.21263879999969504,
+    "max_single_run_s": 0.354530500000692,
+    "warm_replay_all_exact": true
+  },
+  {
+    "phase": "sample",
+    "width": 4,
+    "peak_tree_rss_bytes": 2585653248,
+    "available_before": 6145597440,
+    "end_to_end_s": 37.43800000000192,
+    "setup_s": 31.625,
+    "process_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "timed_dispatch_to_exit_s": 5.813000000001921,
+    "wall_max_worker_s": 4.809416700001748,
+    "steps": 92903240,
+    "force": 92903240,
+    "cpu_s": 12.53125,
+    "runs_per_s": 11.009805608116094,
+    "steps_per_s": 15981978.324439928,
+    "median_single_run_s": 0.24819860000206972,
+    "max_single_run_s": 0.530981799995061,
+    "warm_replay_all_exact": true
+  }
+]

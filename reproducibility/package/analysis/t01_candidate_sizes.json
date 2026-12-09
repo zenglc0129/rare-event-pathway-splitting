@@ -1,0 +1,66 @@
+{
+  "status": "T01 planning candidates only",
+  "tiers": {
+    "low": {
+      "level_main_cells": 6,
+      "budget_cells_max": 2,
+      "level_runs_per_cell": 384,
+      "level_total_max": 3072,
+      "step_cells": 12,
+      "step_runs_per_cell": 256,
+      "step_total": 3072,
+      "total_max": 6144
+    },
+    "medium": {
+      "level_main_cells": 12,
+      "budget_cells_max": 2,
+      "level_runs_per_cell": 768,
+      "level_total_max": 10752,
+      "step_cells": 12,
+      "step_runs_per_cell": 512,
+      "step_total": 6144,
+      "total_max": 16896
+    },
+    "high": {
+      "level_main_cells": 24,
+      "budget_cells_max": 2,
+      "level_runs_per_cell": 1024,
+      "level_total_max": 26624,
+      "step_cells": 18,
+      "step_runs_per_cell": 768,
+      "step_total": 13824,
+      "total_max": 40448
+    }
+  },
+  "variance_ratio_planning_log_halfwidths_6_claim_bonferroni": {
+    "256": {
+      "3": 0.23365,
+      "6": 0.369,
+      "12": 0.54708
+    },
+    "384": {
+      "3": 0.19065,
+      "6": 0.30121,
+      "12": 0.44663
+    },
+    "512": {
+      "3": 0.16505,
+      "6": 0.26082,
+      "12": 0.38677
+    },
+    "768": {
+      "3": 0.13472,
+      "6": 0.21293,
+      "12": 0.31578
+    },
+    "1024": {
+      "3": 0.11665,
+      "6": 0.18439,
+      "12": 0.27347
+    }
+  },
+  "normal_two_sided_z": 2.638257273476751,
+  "normal_one_sided_z": 2.3939797998185104,
+  "configured_legacy_overlap": [],
+  "legacy_inputs": "two historical registries and 384-row E1/E3 schedule only"
+}

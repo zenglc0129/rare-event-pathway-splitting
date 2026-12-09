@@ -1,0 +1,11 @@
+start_utc=2026-12-08T12:45:09.0602086+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/reference_edge_checks.py
+150 sharp cases (terminal, near endpoints, launch), largest scaled quadrature error 2.0674429643307082e-13
+f eta w physical-integral abs-error endpoint-profile 0.25 0.0 0.5 0.0 [0.0, 1.0]
+f eta w physical-integral abs-error endpoint-profile 0.25 0.18 0.03540144230140324 6.938893903907228e-18 [0.0, 1.0]
+f eta w physical-integral abs-error endpoint-profile 0.25 1.0 1.6559540447690645e-07 1.3234889800848443e-22 [0.0, 1.0]
+f eta w physical-integral abs-error endpoint-profile 0.75 0.0 0.5 5.551115123125783e-17 [0.0, 1.0]
+f eta w physical-integral abs-error endpoint-profile 0.75 0.18 0.2720045724776241 5.551115123125783e-17 [0.0, 1.0]
+f eta w physical-integral abs-error endpoint-profile 0.75 1.0 0.004694824968205779 1.734723475976807e-18 [0.0, 1.0]
+budget 35/70 on opposite certified sides of squared target; primary raw variances consistent
+exit=0 end_utc=2026-12-08T12:45:11.2746832+00:00

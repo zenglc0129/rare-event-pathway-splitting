@@ -1,0 +1,16 @@
+{
+  "budget_rows": 16,
+  "single_integer_rows": 2,
+  "profile_values": 4360,
+  "max_profile_error": 2.7929608482739343e-09,
+  "max_norm_error": 6.661338147750939e-16,
+  "max_Lambda_order_shift": 1.0312009024460167e-09,
+  "max_relative_variance_difference": 2.4676871657192123e-10,
+  "moment_rows": 32,
+  "invalid_budget_inputs_rejected": 5,
+  "minimum_particle_floor": 2,
+  "cost_cells": 8,
+  "summaries": 48,
+  "physical_rows": 6144,
+  "frozen_fingerprint": "4830861c9f8d59ec61679e3f13484e70355dfc779a2ac4741f91fd253c65b711"
+}

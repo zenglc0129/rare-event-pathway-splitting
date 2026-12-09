@@ -1,0 +1,50 @@
+{
+  "301": {
+    "p": 7.278697521897055e-05,
+    "p_plus": 2.1661831615849685e-06,
+    "w_plus": 0.029760587729717798,
+    "method": "independent left-domain solve using reflection symmetry"
+  },
+  "601": {
+    "p": 7.379528284374604e-05,
+    "p_plus": 2.244445651222637e-06,
+    "w_plus": 0.030414486735893684,
+    "log_length": 9.51421574650712,
+    "lambda_forward": 3.043144817131995,
+    "generator_residual_q": 1.1368683772161603e-11,
+    "generator_residual_p_plus": 2.7284841053187847e-12,
+    "generator_residual_p_minus": 3.069544618483633e-12,
+    "boundary_A": 0.0,
+    "boundary_B": 0.0,
+    "channel_disk": 0.0,
+    "channel_seam": 0.0,
+    "seam_q_half": 2.2531976284767552e-13,
+    "field_conservation": 2.1649348980190553e-15,
+    "profile_levels": 32,
+    "stored_lambda": 3.0431448171303215,
+    "profile_start": null,
+    "stored_profile_integral": 3.0431448171303215,
+    "max_abs_ordinate_difference": 4.5179832097730355e-13
+  },
+  "801": {
+    "p": 7.388194795666398e-05,
+    "p_plus": 2.254195160427022e-06,
+    "w_plus": 0.030510770530160325,
+    "log_length": 9.513042036485643,
+    "lambda_forward": 3.035628778522021,
+    "generator_residual_q": 3.5925040720030665e-11,
+    "generator_residual_p_plus": 6.139089236967266e-12,
+    "generator_residual_p_minus": 6.59383658785373e-12,
+    "boundary_A": 0.0,
+    "boundary_B": 0.0,
+    "channel_disk": 0.0,
+    "channel_seam": 0.0,
+    "seam_q_half": 7.616129948928574e-14,
+    "field_conservation": 3.3861802251067274e-15,
+    "profile_levels": 32,
+    "stored_lambda": 3.0356287785203557,
+    "profile_start": 0.00010035418827943051
+  },
+  "seconds": 5.5107371999984025,
+  "peak_bytes": 268296192
+}

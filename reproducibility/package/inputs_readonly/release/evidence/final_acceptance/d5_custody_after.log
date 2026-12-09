@@ -1,0 +1,20 @@
+{
+  "time_utc": "2026-12-08T11:28:20.774890+00:00",
+  "source": {
+    "path": "Z:\\PRL\\prl1\\jcp_revision\\release",
+    "manifest": "0317e74934a423d97ea6cd163e85b5035b706cb10b3b9a6ceec229cefc7bdb9d",
+    "expected": 1152,
+    "verified": 1152,
+    "unlisted": 0,
+    "missing": 0
+  },
+  "copy": {
+    "path": "E:\\Temp\\erebus-d5-en_5s_f9\\candidate",
+    "manifest": "0317e74934a423d97ea6cd163e85b5035b706cb10b3b9a6ceec229cefc7bdb9d",
+    "expected": 1152,
+    "verified": 1152,
+    "unlisted": 0,
+    "missing": 0
+  }
+}
+exit=0 end=2026-12-08T11:28:24.2464265Z

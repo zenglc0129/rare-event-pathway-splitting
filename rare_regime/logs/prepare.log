@@ -1,0 +1,1 @@
+{"nominal_physical_runs": 6144, "expected_seconds": 4.508774422109127, "full_pilot_gate": true, "selected": "full", "bootstrap_seed": 57999, "bootstrap_draws": 20000, "peak_rss": 221937664, "elapsed_s": 23.723601000005146, "created": "2026-12-09T00:53:37.410402+00:00"}

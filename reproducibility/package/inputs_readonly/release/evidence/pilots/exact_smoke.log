@@ -1,0 +1,8 @@
+start_utc=2026-12-08T10:46:56.2627253+00:00
+python=C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+command=python -B jcp_revision/work/A2/e4_exact.py --config jcp_revision/work/A2/e4_config.json --output jcp_revision/work/A2/.compile/e4_smoke --smoke
+neutral: 4 grouped terminal mass vectors
+scalar_trace: 6 grouped terminal mass vectors
+mode=smoke; wall_seconds=0.011778
+exit=0
+end_utc=2026-12-08T10:46:56.5339949+00:00

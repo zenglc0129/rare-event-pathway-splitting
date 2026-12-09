@@ -1,0 +1,47 @@
+{
+  "p": 0.125,
+  "dt": 0.001,
+  "c": 0.21022410381342863,
+  "targets": {
+    "P": 0.1383264310767461,
+    "W": 0.5,
+    "J": 0.06916321553837305
+  },
+  "expected_steps": 128.38771654275897,
+  "core_probability_512": 0.13832643107815143,
+  "budgets": {
+    "16": {
+      "ams_ensembles": 768,
+      "ams_mean_steps": 8431.033854166666,
+      "launches": 66,
+      "expected_direct_steps": 8473.589291822092
+    },
+    "64": {
+      "ams_ensembles": 768,
+      "ams_mean_steps": 33751.259114583336,
+      "launches": 263,
+      "expected_direct_steps": 33765.96945074561
+    },
+    "256": {
+      "ams_ensembles": 768,
+      "ams_mean_steps": 134950.11328125,
+      "launches": 1051,
+      "expected_direct_steps": 134935.49008643968
+    }
+  },
+  "ensembles_per_direct_cell": 180,
+  "direct_seed_range": [
+    98448,
+    98987
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 98999,
+  "bootstrap_stream_order": [
+    "AMS16",
+    "DMC16",
+    "AMS64",
+    "DMC64",
+    "AMS256",
+    "DMC256"
+  ]
+}

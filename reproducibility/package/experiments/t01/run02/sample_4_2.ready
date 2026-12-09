@@ -1,0 +1,21 @@
+{
+  "warmup": {
+    "seed": 1913,
+    "n": 32,
+    "wall_s": 0.53301189999911,
+    "adapter_s": 0.000742199998057913,
+    "algorithm_s": 0.5317340999972657,
+    "cpu_s": 0.46875,
+    "force": 680165,
+    "steps": 680165,
+    "ams_iterations": 305,
+    "p_hat": 5.6411688204157296e-05,
+    "p_plus_hat": 3.525730512759831e-06,
+    "zero_success": false,
+    "miss_positive": false,
+    "reached_iteration_cap": false
+  },
+  "imports_s": 7.009072199994989,
+  "ref_load_s": 0.004008100004284643,
+  "pid": 60748
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-09T00:55:20.882958+00:00",
+  "inputs": {
+    "seed_registry.csv": "da1fa22ba299f19492a579d6b9b8bb8be6c4d7b50fb40c3615a1268d48eddfae",
+    "resources_and_seeds.json": "eb20974b48c0942e36744d25dc668abca73abcd276ebea5c1c73e20eb72526fd",
+    "design.json": "0d6dc333558ba1f0bbb1912e853d8bf36d192d2807fe470db917c5f6d767ebe3",
+    "reference_profiles.csv": "ec04c8a0458b71e466d4084b343c5e11d69ddea405612984cd89f29b414c6da3",
+    "reference_checks.csv": "d7f494e523e6e66c872a2596f7146b89b87d6cb0add062d9af918d042e14bf9e",
+    "budget_table.csv": "0236267a4a23e0f4297d3340a33ad19987dca379a34c0eed68858cfd0cf6a61b",
+    "predictions.csv": "06ce12ce64f3bbaf2e9e52ec033f09eca9fd64cb99953609af8a70a32454a5e0",
+    "pilot.csv": "34fbe720124339689290f5eff66b5fc78cbe7b9eed9631b4a0c6550d12a79675"
+  },
+  "sources": {
+    "shared.py": "98a1ce40f2a0b6ff318075b812ae1ec03cc944151626874932506ac8d6a02630",
+    "bounded.py": "ce2a7b7fdece449e7d70859b221ad7806d69ac8b90928899827afacc3bbda185",
+    "prepare.py": "86cd4842347d43de2343e27f82d04962974c0c994aa61dfb251d3ef9d6c8925d",
+    "reference.py": "4488cfd20db30997b505c369729c7c23a722322f1964f2b8d7307f9fa96ce68a",
+    "register.py": "d78db1a73f4caccce940a980f2fa3db7080c72deee225734b7e56f2852743064",
+    "run_formal.py": "4d9f3c609db30e4c338d482ba25397dfbfdaa0d57b90e1c06bdff3dc55a4b61c",
+    "analyze.py": "cd6f54d8cc1fa9e0d9c624b9e7ea9bd85441c82060c8e54071707734386495de",
+    "rare_regime_protocol.md": "85be039b60f995f0b10a4b93a008ec3a60348822acd8ac16cd01aa8e2a5b689b"
+  },
+  "sampler_sha256": "08c93744e4761095d2ec866919aaf6939b04c3fd71fcd787d3721183c519fe59"
+}

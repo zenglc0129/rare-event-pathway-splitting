@@ -1,0 +1,12 @@
+{
+  "task": "T01/AGENT-3",
+  "utc_first_observed": "2026-12-08T12:22:34.8037255Z",
+  "utc_completed": "2026-12-08T12:32:06.997386+00:00",
+  "output": "run02",
+  "failed_attempt": "run01",
+  "actual_sampling_rows": 192,
+  "distinct_sampling_seeds": 64,
+  "confirmed_old_and_copied_python_files_equal": 19,
+  "formal_experiments": 0,
+  "retries": 1
+}

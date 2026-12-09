@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "project": "PROJECT EREBUS",
+  "frozen_by": "AGENT-4",
+  "frozen_date_utc": "2026-12-04",
+  "status": "FROZEN_FOR_CONFIRMATORY_EXECUTION",
+  "seed_isolation_policy": {
+    "description": "Strict non-overlapping seed blocks preventing exploratory hyperparameter tuning leakage into confirmatory or auditor evaluations.",
+    "blocks": {
+      "exploratory": {
+        "min_seed": 1000,
+        "max_seed": 1999,
+        "count": 1000,
+        "allowed_usage": "Algorithm debugging, compute benchmarking, grid/dt convergence checks, exploratory hyperparameter tuning (min 8 seeds per pilot).",
+        "status": "ACTIVE_EXPLORATORY"
+      },
+      "confirmatory_model1": {
+        "min_seed": 10000,
+        "max_seed": 19999,
+        "count": 10000,
+        "allowed_usage": "Frozen confirmatory experiments on Model 1 (absorbing dual-channel Markov chains; >= 1000-5000 independent replicates per condition).",
+        "allocated_subblocks": {
+          "regime_sweep_primary": {"start": 10000, "end": 14999, "description": "Up to 5000 independent replicates for primary Model 1 confirmatory sweep"},
+          "switching_and_ams_comparison": {"start": 15000, "end": 19999, "description": "Up to 5000 independent replicates for switching T(gamma) and AMS/GW/IOWS comparison"}
+        },
+        "status": "FROZEN_DO_NOT_TUNE_ON"
+      },
+      "confirmatory_model2": {
+        "min_seed": 20000,
+        "max_seed": 29999,
+        "count": 10000,
+        "allowed_usage": "Frozen confirmatory experiments on Model 2 (2D dual-channel overdamped Langevin system; >= 32-64 independent replicates per condition/algorithm).",
+        "allocated_subblocks": {
+          "condition_stride": 100,
+          "replicates_per_condition_target": 64,
+          "replicates_per_condition_min": 32,
+          "description": "Condition c in 0..99 uses seeds [20000 + 100*c, 20000 + 100*c + R - 1] with R in [32, 64]."
+        },
+        "status": "FROZEN_DO_NOT_TUNE_ON"
+      },
+      "confirmatory_model3": {
+        "min_seed": 30000,
+        "max_seed": 39999,
+        "count": 10000,
+        "allowed_usage": "Frozen confirmatory experiments on Model 3 (independent continuous stochastic dynamics validation; >= 32-64 independent replicates per condition).",
+        "allocated_subblocks": {
+          "condition_stride": 100,
+          "replicates_per_condition_target": 64,
+          "replicates_per_condition_min": 32,
+          "description": "Condition c in 0..99 uses seeds [30000 + 100*c, 30000 + 100*c + R - 1] with R in [32, 64]."
+        },
+        "status": "FROZEN_DO_NOT_TUNE_ON"
+      },
+      "ablation_and_prd": {
+        "min_seed": 40000,
+        "max_seed": 49999,
+        "count": 10000,
+        "allowed_usage": "Frozen confirmatory ablations (hyperparameter sensitivity, dt/grid robustness, PRD calibration, IOWS clamping ablation).",
+        "allocated_subblocks": {
+          "prd_calibration": {"start": 40000, "end": 44999},
+          "iows_and_ablation_sweeps": {"start": 45000, "end": 49999}
+        },
+        "status": "FROZEN_DO_NOT_TUNE_ON"
+      },
+      "auditor_heldout_reserved": {
+        "min_seed": 900000,
+        "max_seed": 999999,
+        "count": 100000,
+        "allowed_usage": "STRICTLY RESERVED FOR AGENT-5 INDEPENDENT AUDIT. Never access, generate, or read by AGENT-0..AGENT-4.",
+        "status": "RESERVED_AGENT_5_ONLY"
+      }
+    }
+  },
+  "statistical_hyperparameters": {
+    "significance_level_alpha": 0.05,
+    "confidence_level": 0.95,
+    "z_95": 1.959963984540054,
+    "bootstrap": {
+      "B": 2000,
+      "resampling_unit": "independent_run_or_root_lineage_cluster",
+      "terminal_trajectory_resampling_allowed": false,
+      "ci_type": "percentile_and_bca_when_valid",
+      "rng_algorithm": "PCG64_SeedSequence",
+      "analysis_bootstrap_seed": 1999
+    },
+    "binomial_ci_rules": {
+      "rare_channel_miss_freq": {
+        "method": "exact_clopper_pearson",
+        "formula_lower": "0 if k == 0 else Beta.ppf(alpha/2, k, n - k + 1)",
+        "formula_upper": "1 if k == n else Beta.ppf(1 - alpha/2, k + 1, n - k)",
+        "rule": "Mandatory for all channel_miss_freq estimates and any binomial count with min(k, n-k) < 15 or n*p*(1-p) < 10."
+      },
+      "general_proportions": {
+        "method": "wilson_score",
+        "secondary_check": "exact_clopper_pearson",
+        "rule": "Used for moderate-count transition and conditional weight proportions (p, p_j, w_j, ci_coverage_95)."
+      }
+    },
+    "sample_size_requirements": {
+      "exploratory_pilot_min_seeds": 8,
+      "model1_confirmatory_reps": {
+        "min": 1000,
+        "recommended": 2000,
+        "high_precision": 5000
+      },
+      "model2_confirmatory_reps_per_condition": {
+        "min": 32,
+        "target": 64
+      },
+      "model3_confirmatory_reps_per_condition": {
+        "min": 32,
+        "target": 64
+      }
+    },
+    "target_force_eval_budget_tiers": {
+      "model1_markov_transitions_per_rep": [1000, 5000, 20000, 100000],
+      "model2_langevin_force_evals_per_rep": {
+        "tier_1_tight": 1000000,
+        "tier_2_separation_regime": 5000000,
+        "tier_3_moderate": 20000000,
+        "tier_4_high": 100000000,
+        "notes": "At Model 2 baseline (D=0.10, delta=0.10, dt=0.0005, x0=(-0.55,-0.10)), mean DMC trajectory length is ~680 steps; equal-cost comparisons match total_force_evals across Direct MC, Fixed-level Splitting, Committor-guided Splitting, AMS, WE, and IOWS."
+      },
+      "model3_force_evals_per_rep": {
+        "tier_1_tight": 1000000,
+        "tier_2_separation_regime": 5000000,
+        "tier_3_moderate": 20000000,
+        "tier_4_high": 100000000
+      }
+    }
+  },
+  "compute_and_precision_policies": {
+    "omp_num_threads": 8,
+    "mkl_num_threads": 8,
+    "ram_soft_cap_gb": 24.0,
+    "vram_soft_cap_gb": 6.5,
+    "max_concurrent_gpu_jobs": 1,
+    "precision_rule": "All PDE ground-truth solvers, Markov fundamental matrices, statistical analyses, and final confirmatory verification runs require CPU FP64 (or verified FP64 GPU subject to CRN equivalence audit)."
+  }
+}

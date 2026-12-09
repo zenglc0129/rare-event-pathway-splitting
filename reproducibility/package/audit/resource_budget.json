@@ -1,0 +1,52 @@
+{
+  "gate": "G0 pass",
+  "tiers": {
+    "low": {
+      "max_runs": 6144,
+      "conservative_online_core_hours": 0.14951423987746237,
+      "startup_s": 120,
+      "analysis_and_checks_s": 5400,
+      "safety_margin": 0.25,
+      "wall_hours_no_parallel_credit": 2.1035594665134947
+    },
+    "medium": {
+      "max_runs": 16896,
+      "conservative_online_core_hours": 0.41116415966302156,
+      "startup_s": 120,
+      "analysis_and_checks_s": 5400,
+      "safety_margin": 0.25,
+      "wall_hours_no_parallel_credit": 2.4306218662454437
+    },
+    "high": {
+      "max_runs": 40448,
+      "conservative_online_core_hours": 0.984302079193294,
+      "startup_s": 120,
+      "analysis_and_checks_s": 5400,
+      "safety_margin": 0.25,
+      "wall_hours_no_parallel_credit": 3.1470442656582844
+    }
+  },
+  "resource_envelope": "high subject to preregistration",
+  "operating_system": {
+    "Caption": "Microsoft Windows 10 \u4e13\u4e1a\u7248",
+    "Version": "10.0.19045",
+    "OSArchitecture": "64 \u4f4d",
+    "TotalVisibleMemorySize": 33163272,
+    "FreePhysicalMemory": 14899540,
+    "TotalVirtualMemorySize": 55183368,
+    "FreeVirtualMemory": 26981672
+  },
+  "cpu_workers": 2,
+  "max_workers_tested": 4,
+  "threads_per_worker": 1,
+  "combined_rss_limit_GiB": 3.0,
+  "free_RAM_fraction_max": 0.7,
+  "low_free_pause_GiB": 3.0,
+  "disk_budget_GiB": 5,
+  "minimum_free_disk_fraction": 0.2,
+  "compute_GPU_jobs": 0,
+  "cloud_CU": 0,
+  "checkpoint": "sealed blocks of <=64 independent run IDs, initially two workers",
+  "estimated_core_seconds_per_scientific_run_upper": 0.08760599992820062,
+  "assumptions": "At most factor 12 times worst warm sample at N=64. Re-estimate extreme cells in T05, before production. 5400 seconds reserved for analysis/validation within this compute estimate; manuscript and independent review have separate windows."
+}

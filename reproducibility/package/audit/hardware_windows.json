@@ -1,0 +1,179 @@
+{
+  "time": "2026-12-08T20:25:47.4716464+08:00",
+  "processors": [
+    {
+      "Name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+      "Architecture": 9,
+      "NumberOfCores": 20,
+      "NumberOfLogicalProcessors": 40,
+      "CurrentClockSpeed": 2500,
+      "MaxClockSpeed": 2500,
+      "LoadPercentage": 31
+    },
+    {
+      "Name": "Intel(R) Xeon(R) Gold 6133 CPU @ 2.50GHz",
+      "Architecture": 9,
+      "NumberOfCores": 20,
+      "NumberOfLogicalProcessors": 40,
+      "CurrentClockSpeed": 2500,
+      "MaxClockSpeed": 2500,
+      "LoadPercentage": 100
+    }
+  ],
+  "os": {
+    "Caption": "Microsoft Windows 10 专业版",
+    "Version": "10.0.19045",
+    "OSArchitecture": "64 位",
+    "TotalVisibleMemorySize": 33163272,
+    "FreePhysicalMemory": 14899540,
+    "TotalVirtualMemorySize": 55183368,
+    "FreeVirtualMemory": 26981672
+  },
+  "machine": {
+    "NumberOfProcessors": 2,
+    "NumberOfLogicalProcessors": 80,
+    "HypervisorPresent": true
+  },
+  "pagefile": [
+    {
+      "AllocatedBaseSize": 21504,
+      "CurrentUsage": 640,
+      "PeakUsage": 808
+    }
+  ],
+  "workspace": {
+    "Name": "Z",
+    "Used": 187154894848,
+    "Free": 764650119168
+  },
+  "power": [
+    "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)"
+  ],
+  "sleep_policy": [
+    "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+    "  GUID 别名: SCHEME_BALANCED",
+    "  子组 GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (睡眠)",
+    "    GUID 别名: SUB_SLEEP",
+    "    电源设置 GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (在此时间后睡眠)",
+    "      GUID 别名: STANDBYIDLE",
+    "      最小可能的设置: 0x00000000",
+    "      最大可能的设置: 0xffffffff",
+    "      可能的设置增量: 0x00000001",
+    "      可能的设置单位: 秒",
+    "    当前交流电源设置索引: 0x00000000",
+    "    当前直流电源设置索引: 0x00000384",
+    ""
+  ],
+  "visible_cpu_temperature": [
+    "unavailable: 不支持 "
+  ],
+  "gpu": [
+    "name, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%], temperature.gpu, pstate, clocks.current.sm [MHz]",
+    "NVIDIA GeForce RTX 3090, 581.15, 24576 MiB, 23307 MiB, 5 %, 30, P0, 1695 MHz"
+  ],
+  "programs": [
+    {
+      "name": "python",
+      "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+    },
+    {
+      "name": "gcc",
+      "path": null
+    },
+    {
+      "name": "g++",
+      "path": null
+    },
+    {
+      "name": "cl",
+      "path": null
+    },
+    {
+      "name": "clang",
+      "path": null
+    },
+    {
+      "name": "nvcc",
+      "path": null
+    },
+    {
+      "name": "nvidia-smi",
+      "path": "C:\\Windows\\system32\\nvidia-smi.exe"
+    },
+    {
+      "name": "pandoc",
+      "path": null
+    },
+    {
+      "name": "tectonic",
+      "path": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic\\tectonic.exe"
+    },
+    {
+      "name": "pdftoppm",
+      "path": "C:\\Users\\Administrator\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin\\pdftoppm.exe"
+    },
+    {
+      "name": "winword",
+      "path": null
+    },
+    {
+      "name": "soffice",
+      "path": null
+    },
+    {
+      "name": "git",
+      "path": "E:\\Git\\cmd\\git.exe"
+    }
+  ],
+  "office_paths": [
+    {
+      "path": "C:/Program Files/Microsoft Office/root/Office16/WINWORD.EXE",
+      "present": false
+    },
+    {
+      "path": "C:/Program Files/LibreOffice/program/soffice.exe",
+      "present": true
+    },
+    {
+      "path": "D:/gpu-lab/.venv/Scripts/python.exe",
+      "present": false
+    },
+    {
+      "path": "D:/tools/tectonic/tectonic.exe",
+      "present": false
+    }
+  ],
+  "aggregate_processes": 428,
+  "active_tools": [
+    {
+      "ProcessName": "python",
+      "CPU": 1.359375,
+      "WorkingSet64": 876544
+    },
+    {
+      "ProcessName": "python",
+      "CPU": 0.0,
+      "WorkingSet64": 53248
+    },
+    {
+      "ProcessName": "python",
+      "CPU": 0.0,
+      "WorkingSet64": 3547136
+    },
+    {
+      "ProcessName": "python",
+      "CPU": 1.796875,
+      "WorkingSet64": 58126336
+    },
+    {
+      "ProcessName": "python",
+      "CPU": 0.015625,
+      "WorkingSet64": 3989504
+    },
+    {
+      "ProcessName": "python",
+      "CPU": 1.578125,
+      "WorkingSet64": 236728320
+    }
+  ]
+}

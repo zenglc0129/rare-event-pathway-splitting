@@ -1,0 +1,8 @@
+G2-SHA256SUMS 48 verified manifest hash c259f84193921e59fe5d5fe72a6db6dfba2fd5abb6338f75e5bf83f5ee0e1fe0
+G3-results-SHA256SUMS 664 verified manifest hash e5b739582b507d7227a68638f418551f3d9c724bf150c8d97b49124262bc1c0f
+src 19 Python files parse
+experiments 12 Python files parse
+release core import src\erebus\algorithms\base.py src\erebus\models\model3_highdim_noneq.py
+vector figure Rect(0.0, 0.0, 512.6400146484375, 255.60000610351562) 91 drawing paths, embedded fonts 3 raster images 0 SHA256 c58935fc1b7cb1afeafae9369926be466dfaa714c9f3ad34897abff949f1f7d8
+2026-12-08T11:07:43.689585+00:00
+exit=0

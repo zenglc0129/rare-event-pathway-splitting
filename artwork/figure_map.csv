@@ -1,0 +1,10 @@
+document,number,stem,pdf,word_png,tiff,source_width_mm,source_height_mm,word_width_in,word_height_in,png_sha256
+Manuscript,1,Fig1,figures/Fig1.pdf,figures/Fig1.png,figures/Fig1.tif,190.0,110.0,6.65,3.85,e77d2aea6813e0407326a2f35402ed1092c1834aad541aa3e5c748a0f2c6fffb
+Manuscript,2,Fig2,figures/Fig2.pdf,figures/Fig2.png,figures/Fig2.tif,190.0,70.0,6.1,2.2474,6f23bf29fd47de12ed7f0bc8bde94e15843388383965a8d059d29046042c3d8e
+Manuscript,3,Fig3,figures/Fig3.pdf,figures/Fig3.png,figures/Fig3.tif,190.0,73.0,6.1,2.3437,73b2eaf0b5bcbb2b306ca6adbf2e265c990ef0e9983a027bc583074d7564033f
+Manuscript,4,Fig4,figures/Fig4.pdf,figures/Fig4.png,figures/Fig4.tif,190.0,128.0,6.1,4.1095,9adad4ff636b6fd2f0b27dc5c671c0d53d38de1aea22e89b9800f27048a08520
+Manuscript,5,Fig5,figures/Fig5.pdf,figures/Fig5.png,figures/Fig5.tif,190.0,70.0,6.1,2.2474,3e206011ea057cd1c73d9a2495bb2263539bc73097a1c4a2b663dcb182c63382
+Manuscript,6,Fig6,figures/Fig6.pdf,figures/Fig6.png,figures/Fig6.tif,190.0,111.0,6.1,3.5637,4b5b652ade76d210d048b144be4cea01c173d71be490032b15393b200755d19c
+Supplementary Material,S1,FigS1,figures/FigS1.pdf,figures/FigS1.png,figures/FigS1.tif,190.0,87.0,6.1,2.7932,110fec37cb3be04c8778243ff846fc899df8761de839b1305f373bad5bf6ba55
+Supplementary Material,S2,FigS2,figures/FigS2.pdf,figures/FigS2.png,figures/FigS2.tif,190.0,94.0,6.1,3.0179,82ec345689479654c8396dd9ec2fbc6c4040472b04fc3453e7cc3d8c51510992
+Supplementary Material,S3,FigS3,figures/FigS3.pdf,figures/FigS3.png,figures/FigS3.tif,190.0,83.0,6.1,2.6647,2618436dce2ad7b3c2f01b5cce4070679dc04deb41fe2cf71a4fc21a7504e697

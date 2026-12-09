@@ -1,0 +1,11 @@
+{
+  "started": "2026-12-09T00:55:38.764219+00:00",
+  "finished": "2026-12-09T00:55:47.594901+00:00",
+  "rows": 6144,
+  "resumed": 0,
+  "failed": 0,
+  "raw_sha256": "2995eb7408240f746f4f2beac8734528ab5d369ef5d3da0bb314f9a626d73660",
+  "run_elapsed_s": 8.837657500000205,
+  "peak_rss_bytes": 127950848,
+  "seal_sha256": "a962af7d224c676160693a5c61e3e11ff06f8983c7057b6f17db6c568ab593ff"
+}

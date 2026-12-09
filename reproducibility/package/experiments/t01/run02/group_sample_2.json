@@ -1,0 +1,22 @@
+{
+  "phase": "sample",
+  "width": 2,
+  "peak_tree_rss_bytes": 1304256512,
+  "available_before": 6078140416,
+  "end_to_end_s": 23.360000000000582,
+  "setup_s": 15.76600000000326,
+  "process_exit_codes": [
+    0,
+    0
+  ],
+  "timed_dispatch_to_exit_s": 7.5939999999973224,
+  "wall_max_worker_s": 6.4777436000003945,
+  "steps": 92903240,
+  "force": 92903240,
+  "cpu_s": 12.53125,
+  "runs_per_s": 8.4277060837533,
+  "steps_per_s": 12233768.76481864,
+  "median_single_run_s": 0.21263879999969504,
+  "max_single_run_s": 0.354530500000692,
+  "warm_replay_all_exact": true
+}

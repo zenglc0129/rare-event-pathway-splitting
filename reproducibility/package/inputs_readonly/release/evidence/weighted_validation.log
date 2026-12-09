@@ -1,0 +1,10 @@
+E1/E3 method | n | plus miss | p=0 | mean force | mean s | conditional TV | positive residuals | mean residual
+unstratified 64 7 0 3610364.58 0.249 0.0220565 0 0.0
+random 64 3 0 3602767.0 0.252 0.018232 0 0.0
+ambient 64 1 0 3616390.88 0.257 0.0160025 0 0.0
+tangent 64 2 0 3598226.55 0.26 0.017608 0 0.0
+WE1D 64 53 0 3856261.98 0.647 None 64 1.382900247291244e-09
+REVO 64 43 0 3698197.45 1.646 None 64 8.195479942683548e-11
+E1 primary {'direction': 'tangent minus unstratified', 'risk_difference': -0.078125, 'newcombe95': [-0.18027638977859112, 0.01568451638184365], 'tangent': [2, 64], 'unstratified': [7, 64]}
+E1/E3 checks OK
+exit=0

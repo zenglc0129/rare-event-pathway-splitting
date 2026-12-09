@@ -1,0 +1,7 @@
+task,event,utc,status
+Q03,start,2026-12-09T00:48:13.5870559+00:00,first resource and plan inspection
+Q03,end,2026-12-09T00:55:20.962509+00:00,PASS registration and independent reference
+Q04,start,2026-12-09T00:55:37.005079+00:00,bounded process entry
+Q04,end,2026-12-09T00:55:47.602900+00:00,"registered raw samples committed, failures retained"
+Q09,start,2026-12-09T00:55:48.228792+00:00,bounded process entry
+Q09,end,2026-12-09T00:58:05.361034+00:00,"PASS fixed sample, summary and plot arrays frozen"

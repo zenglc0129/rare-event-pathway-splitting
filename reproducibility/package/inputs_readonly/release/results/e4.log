@@ -1,0 +1,5 @@
+{"start": "2026-12-08T10:53:46.917185+00:00", "command": ["Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe", "-B", "-u", "Z:\\PRL\\prl1\\jcp_revision\\release\\experiments\\e4_exact.py", "--config", "Z:\\PRL\\prl1\\jcp_revision\\release\\configs\\e4_config.json", "--output", "Z:\\PRL\\prl1\\jcp_revision\\release\\results\\e4"], "cap": 60}
+neutral: 161 grouped terminal mass vectors
+scalar_trace: 28 grouped terminal mass vectors
+mode=frozen; wall_seconds=0.018043
+{"end": "2026-12-08T10:53:47.136704+00:00", "exit": 0, "elapsed_s": 0.21900000000096043}

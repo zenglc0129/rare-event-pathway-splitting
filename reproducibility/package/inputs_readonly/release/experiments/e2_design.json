@@ -1,0 +1,53 @@
+{
+  "status": "frozen at G2",
+  "estimand": "fixed-boundary first-crossing channel share and normalized commitment depth in the uncoupled two-dimensional reduction",
+  "x_bif": [
+    -0.85,
+    -0.12
+  ],
+  "D": 0.06,
+  "delta": 0.2,
+  "eta": 0.08,
+  "gamma_bath": 0,
+  "disk_centers": [
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "radii": [
+    0.2,
+    0.2
+  ],
+  "launch": [
+    -0.55,
+    0.0
+  ],
+  "grids_and_level_counts": {
+    "241": [
+      24
+    ],
+    "401": [
+      24
+    ],
+    "601": [
+      24,
+      48
+    ]
+  },
+  "primary": "late minus early normalized commitment depth at 601 x 601 with 48 levels",
+  "resolution_checks": [
+    "direction of late minus early change at each grid and at both final quadratures",
+    "absolute and relative changes from 401 to 601 at 24 levels; 24 to 48 at 601",
+    "inspect each Phi profile, moment preservation, min/max and spatial residual without discarding adverse grids"
+  ],
+  "quantitative_reporting": "If 401-to-601 or 24-to-48 relative changes in either depth exceed 10%, present estimates with all resolutions and only a directional inference when the sign agrees. Different p or w across treatment arms precludes a matched-rarity claim.",
+  "time_cap_s": 16000,
+  "randomness": "deterministic CPU FP64 finite differences; no seeds",
+  "stop": "Six spatial grid/arm bundles; record every invocation and per-level solve; no re-tuning.",
+  "8d": "Ancillary frozen direct-path test defined in configs/confirmatory_protocol.md; no full-space commitment depth."
+}

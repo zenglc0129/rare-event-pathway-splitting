@@ -1,0 +1,22 @@
+{
+  "configs/protocol.md": "5714f9996afe61716251db59702ce3c13a030a9189d49771f4c0800175716ff5",
+  "configs/schedule.csv": "73968b3ef79504c473a964276f502ea3d9e2ab22ddc14e6a671be226b8fcfcd2",
+  "analysis/statistical.md": "f38497d27638c2f0deac45c861a047076e10900a16a6533a1481d4cd4988bc97",
+  "analysis/discrete_reference.csv": "7cd8d1eb86d827a3124c8c1b0a5ae50af729b1a87b1735376946b820e89cc2cc",
+  "analysis/t05_seed_audit.json": "63efc9eb672ef36ac7579f9e5d794c13d8ac2b1036beac8f1d1bc5475cc290c9",
+  "theory/strip_reference.py": "9a4637e5843473cee89c988d7e4e9f29ce6cc19e8719a84db9e5b15657c2fd06",
+  "theory/budget_predictions.csv": "a90f1d074bab8f3b3d4c129a1b58ebeaaabe1e70341ba65a226493f06666f118",
+  "theory/budget_reference.py": "aaf0ffdb94dd68a1d3a63ad78060e29e33e5e9c7fdc931eede2ae0e0cf16d40b",
+  "work/diffusion.py": "08c93744e4761095d2ec866919aaf6939b04c3fd71fcd787d3721183c519fe59",
+  "work/run_production.py": "7591f284d56996f976712492a0466e48e0194ad1de08b874038c1d799cc2af7f",
+  "work/prepare_schedule.py": "1aaa643042c301c2fd8b65ac0020d0ffda67a219a2badd7143e18ca219c358db",
+  "work/discrete_reference.py": "e70f0f3aab6455383a77159c6df594ec05d4fd614e3a613d07cdac8585148055",
+  "work/test_engines.py": "1d5c5f9a4dc5c7cb9ec60079df80d140f946be7700c7a10a991c8641aa358875",
+  "experiments/t05/engine_checks.json": "dd2483d9198149bbadb1d69064ef6f1ab38cc0df8389193415ee7464baf5e4f5",
+  "experiments/t05/extreme_cell_timings.csv": "66446a680c6e132c959c5272390433f6f4290c7383629406039d713b05d5a596",
+  "theory/T05_verified_reference/accuracy.csv": "58d5bbfe172f857491e7fc7a6d129c38ce4d66762962790df1327e58ef03fc06",
+  "theory/T05_verified_reference/budgets.csv": "a9d261df4aa07aa5d9ade7359023067a5c498a98fb93366687d242d0108eb6d2",
+  "theory/T05_verified_reference/manifest.json": "d2cef858681bc9858b4205a37a1fb44df88b13f827394c617adeb1c2d0d795dc",
+  "theory/T05_verified_reference/predictions.csv": "84960a8d0ed4f2f95d26894db5642a4fec6b42d85badc11694471254ed6d846a",
+  "theory/T05_verified_reference/profiles.csv": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b"
+}

@@ -1,0 +1,20 @@
+{
+  "task": "Q09",
+  "start": "2026-12-09T00:58:04.945944+00:00",
+  "end": "2026-12-09T00:58:05.551974+00:00",
+  "returncode": 0,
+  "command": [
+    "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+    "-B",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime\\freeze_results.py",
+    "--package",
+    "Z:\\PRL\\prl1\\JCP_FINAL_REVISION\\reproducibility\\package",
+    "--output",
+    "Z:\\PRL\\prl1\\final_qc\\rare_regime"
+  ],
+  "cwd": "Z:\\PRL\\prl1\\final_qc\\rare_regime",
+  "peak_tree_rss": 24109056,
+  "minimum_host_available": 14175657984,
+  "reason": "",
+  "log": "freeze_results.log"
+}

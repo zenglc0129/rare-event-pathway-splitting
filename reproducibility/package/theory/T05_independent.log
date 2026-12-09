@@ -1,0 +1,13 @@
+start_utc=2026-12-08T12:40:44.0851404+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/independent_strip_check.py
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.03125, 0.25, 0.0, np.float64(2.375877272697835e-14), np.float64(1.2542744620702706e-13))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.03125, 0.5, 0.0, np.float64(3.774758283725532e-14), np.float64(4.188316360398403e-14))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.03125, 0.75, 0.0, np.float64(2.7755575615628914e-15), np.float64(1.5411283360577954e-14))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.125, 0.25, 0.0, np.float64(9.43689570931383e-15), np.float64(2.0944357359553578e-13))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.125, 0.25, 0.18, np.float64(5.417888360170764e-14), None)
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.125, 0.5, 0.0, np.float64(1.432187701766452e-14), np.float64(9.961476088449217e-14))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.125, 0.75, 0.0, np.float64(4.7684078907650473e-14), np.float64(5.190292640122607e-14))
+p, f, eta, max RV discrepancy, interior Fourier discrepancy: (0.125, 0.75, 0.18, np.float64(3.637090628672013e-13), None)
+all 42 standard and two budget rows fall inside their saved bounds
+exit=0
+end_utc=2026-12-08T12:40:46.4111030+00:00

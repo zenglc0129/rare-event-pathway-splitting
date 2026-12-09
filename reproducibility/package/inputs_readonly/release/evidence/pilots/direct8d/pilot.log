@@ -1,0 +1,18 @@
+2026-12-08T10:49:26.734386+00:00 ['Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe', '-B', '-u', 'jcp_revision\\work\\A4\\e2_highdim\\controlled_dmc.py', '--phase', 'exploratory', '--paths-per-seed', '2048', '--batches-per-arm', '8', '--max-seconds', '885', '--output', 'jcp_revision\\work\\A4\\e2_highdim\\pilot_rows']
+early_1660 completed force 864495 elapsed 0.797
+late_1668 completed force 960443 elapsed 0.406
+late_1669 completed force 993533 elapsed 0.406
+early_1661 completed force 880843 elapsed 0.344
+early_1662 completed force 868283 elapsed 0.359
+late_1670 completed force 945004 elapsed 0.391
+late_1671 completed force 959757 elapsed 0.407
+early_1663 completed force 844301 elapsed 0.344
+early_1664 completed force 882459 elapsed 0.343
+late_1672 completed force 973043 elapsed 0.406
+late_1673 completed force 978305 elapsed 0.406
+early_1665 completed force 882958 elapsed 0.36
+early_1666 completed force 858324 elapsed 0.328
+late_1674 completed force 981899 elapsed 0.407
+late_1675 completed force 964596 elapsed 0.406
+early_1667 completed force 853824 elapsed 0.344
+exit 0 2026-12-08T10:49:40.294692+00:00

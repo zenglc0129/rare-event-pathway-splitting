@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-12-08T12:54:58.879097+00:00",
+  "local_sha256": {
+    "common.py": "637d5b677484aef8540f2a8ea048054959df4e816d61bdeeec038402a139ad71",
+    "freeze.py": "08f4533dfc2acad80e71aa3fd5ad39c76a10f59fc963002647e6d30718ea701f",
+    "simulate.py": "ea21bfb6f008827f70b4abc2d431f8cbbed5cfb7a6b5009c61b72c4a2be7e107",
+    "analyze.py": "973c65a15ee675bd2330c84d27537ff581003bc85983b336f502156a78bbf1f2",
+    "protocol.md": "41427cf7a809f0dc750d5013f22284f5b89c96b6c46add747adc1fe43c5c1ca1",
+    "design.json": "3f9ca42da63f4ee6868c3b01b2d1cc22ecd054263c2c0c4f452d8bc283e765ad",
+    "schedule.csv": "d3f8507aa958ab7de08b3075486f3a683ca438ea7ccdb06855f80eed008f7890",
+    "fredholm.csv": "b4adc5467d67a72196a3e20e3e393a5bb515f78ff6f2e46ac04c91f933ccc979"
+  },
+  "core_sha256": {
+    "configs/schedule.csv": "73968b3ef79504c473a964276f502ea3d9e2ab22ddc14e6a671be226b8fcfcd2",
+    "analysis/T11_tables/cells.csv": "5ec0a1339d1aaf13601a7e8ed48f3b8295b43d66120e0c9ca24de883f77fa2cd",
+    "analysis/T11_tables/receipt.json": "9bedbc54700fafbafc843aa5723ba3e4e48306051192fd0f02992c9ef58fb3f4",
+    "analysis/discrete_reference.csv": "7cd8d1eb86d827a3124c8c1b0a5ae50af729b1a87b1735376946b820e89cc2cc"
+  },
+  "peak_rss_bytes": 103006208
+}

@@ -1,0 +1,5 @@
+2026-12-08T08:39:05.014399+00:00 Z:\PRL\prl1\jcp_revision\.runtime\Scripts\python.exe ['-c', 'import sys,numpy,scipy,numba,torch,pytest; print(sys.version,numpy.__version__,scipy.__version__,numba.__version__,torch.__version__,pytest.__version__,flush=True); print(torch.cuda.is_available(),flush=True)'] timeout_seconds=60
+3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] 2.4.4 1.17.1 0.68.1 2.11.0+cu130 9.2.0
+False
+
+2026-12-08T08:39:10.803787+00:00 exit=0 wall_s=5.80

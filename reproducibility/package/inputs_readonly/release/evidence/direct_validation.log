@@ -1,0 +1,5 @@
+E2 early A/B/B+/cap/force 1048514 62 9 0 441990583 share {'events': 9, 'denominator': 62, 'point': 0.14516129032258066, 'cp95': [0.06858861262346104, 0.2577568627291409]}
+E2 late A/B/B+/cap/force 1048567 9 2 0 496973718 share {'events': 2, 'denominator': 9, 'point': 0.2222222222222222, 'cp95': [0.0281449734778982, 0.600093573716312]}
+E2 late minus early {'p_T': {'late_minus_early': -5.054473876953125e-05, 'newcombe95': [-6.769640983820731e-05, -3.542030411694331e-05]}, 'p_plus_T': {'late_minus_early': -6.67572021484375e-06, 'newcombe95': [-1.4529446792835892e-05, -1.931939889533067e-07]}, 'w_plus_T': {'late_minus_early': 0.07706093189964155, 'newcombe95': [-0.11530083315534087, 0.4090533723963664]}}
+E2 path checks OK
+exit=0

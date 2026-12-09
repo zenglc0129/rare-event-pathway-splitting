@@ -1,0 +1,18 @@
+# Fixed-weight strip data
+
+All probabilities, depth coordinates and variances are dimensionless. An independent observation is an ensemble, identified by its integer seed. The sign and threshold labels on one physical ensemble are paired. Each row in the wide raw file contributes to both label analyses. Summing physical work or the count of P estimates across the two labels would double-count them.
+
+| File | Units, keys and use |
+|---|---|
+| `seed_registry.csv` | One registered physical ensemble per row. `rep` is zero-based within a cell, `cell_index` identifies a p/f/N combination, `run_id` and `seed` are unique. |
+| `raw_runs.csv` | One observed physical ensemble per row. `p_hat` measures total success. `w_sign` and `w_rare` are the terminal fractions for the sign and upper 3% marks. The two `j_` columns are the corresponding joint probabilities. `miss_` indicates no positively marked success. `kills` counts Poisson copying events. `harmonic_draws` counts exact conditional first-passage displacements. `wall_s` is elapsed time for the run including RNG initialization. `peak_rss_bytes` is the process high-water working set through that row. |
+| `reference_profiles.csv` | Physical parameters p, section f, target w, section location c and first-crossing threshold h. `s` is logarithmic depth from launch and `s_over_L` is its fraction of total depth. `phi` is the independently integrated commitment-profile ordinate. Bounds `phi_lo,phi_hi` use monotone probability panels. |
+| `predictions.csv` | One row per p/f/w/N. The three `rv_` quantities divide the population variance by the squared true mean of P, W or J. Bounds propagate profile uncertainty. `B_lambda` and `B_tilt` contain the finite-N diagonal term 1/N. The latter kernel uses the tilted pair rate. `mean_kills` is NL. |
+| `summary.csv` | One row per p/f/w/N/quantity. `with_n` counts finite values. `rv_lo,rv_hi` and RMSE/mean/bias endpoints are pointwise whole-ensemble percentile intervals. `ratio` is empirical variance divided by the central predicted variance. Ratio limits widen the bootstrap interval with the independent reference bounds. `miss_rate` for W and J counts channel misses among completed ensembles, including genuine extinction. For P it is zero total success. `miss_lo,miss_hi` are two-sided exact binomial 95% limits. |
+| `budget_table.csv` | Two theoretical relative-RMSE targets. `N_p` is the exact total-success count. `N_w_central` inverts the central quadrature. The true minimum lies between `N_w_lower,N_w_upper` under the stated numerical bounds. Only equal endpoints identify one integer. `N_w_asymptotic` rounds the leading large-N term. `N_w_sufficient` rounds its rigorous upper bound with the enclosed Lambda. The `scenario` columns describe deterministic uncertainty in w and Lambda. |
+| `work_ledger.csv` | Eight rows, one per physical cell. `mean_` and `total_` columns count copying events, harmonic displacements and elapsed run seconds. Bootstrap intervals are intervals for mean costs. No Euler steps or force evaluations enter this sampler. |
+| `figure_variance.csv` | Plot-ready W and J relative variances, intervals, empirical/theoretical ratios and endpoints for both tested N values. |
+| `figure_budget.csv` | Plot-ready central Nw/Np and its integer-bracket endpoints at each geometry/weight/tolerance. |
+| `pilot.csv`, `logs/`, `stage_ledger.csv` | Excluded exploratory pilot, UTC commands and stage boundaries, clock and resource receipts. |
+
+Two numerical methods evaluate the fixed-weight model. The reference code does not read simulated outcomes. No direct Monte Carlo, physical-time clock, grid or competing-algorithm data are included in this extension.

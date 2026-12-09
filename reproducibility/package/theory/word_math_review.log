@@ -1,0 +1,23 @@
+
+ main 01_Main_Manuscript.docx sha256 9e7e72cb2ef889b261eb036804ab7778670a8912c544788ce56fc6595fc3b949
+raw inline / display: 215 14 ; conversion input inline / display: 215 14 ; native math: 229 ; native display parents: 14
+raw missing/added/source-fallback counts: 0 0 0
+prepared missing/added/source-fallback counts: 0 0 0
+transformed-source order exactly matches document XML: True
+independently identified terminal numbers ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13']
+native OMML structures: {'acc': 13, 'f': 14, 'nary': 10, 'rad': 1, 'sSub': 78, 'sSubSup': 7, 'sSup': 64}
+literal alignment markers in mathematical text: []
+reactive-marginal to averaged-pair transition and finite-state table rows present
+
+ supplement 02_Supplementary_Material.docx sha256 362ed510904ab2f6ec3534d02fdfad57b286276532eb1f0b6744b73fd6f4a965
+raw inline / display: 737 41 ; conversion input inline / display: 737 41 ; native math: 778 ; native display parents: 41
+raw missing/added/source-fallback counts: 0 0 0
+prepared missing/added/source-fallback counts: 2 2 0
+ DIFFERENCE prepared 477 709 \begin{gathered} p^2 W_{\mathrm{within}}=(1-w)^2\pi_jr_j(1-r_j) +w^2\sum_{i\ne j}\pi_i r_i(1-r_i),\\ p^2 W_{\mathrm{between}}=(1-w)^2\pi_jr_j^2 +w^2\sum_{i\ne j}\pi_i r_i^2 . \end{gathered}
+ DIFFERENCE prepared 725 1000 \begin{gathered} \operatorname{Var}(P_{\mathrm{next}}\mid\mathcal F) ={}\sum_{(a,b)} w_aw_b(f_a-f_b)^2\\ +\mathbb E\!\left[\sum_g\operatorname{Var}\!\left( \sum_{i\in g}K_i\tilde w_i\tilde f_i/\kappa_i \,\middle|\,\mathc
+transformed-source order exactly matches document XML: False
+structural reorder blocks [('replace', 477, 478, 477, 478), ('replace', 725, 726, 725, 726)]
+independently identified terminal numbers ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9', 'S10']
+native OMML structures: {'acc': 26, 'eqArr': 2, 'f': 36, 'limLow': 2, 'm': 1, 'nary': 31, 'rad': 25, 'sSub': 490, 'sSubSup': 46, 'sSup': 220}
+literal alignment markers in mathematical text: ['&', '&', '&', '&', '&']
+S5 case matrix: [['Θ(1),', 'γ>1,'], ['Θ(logL),', 'γ=1,'], ['Θ(L1−γ),', '0<γ<1.']] ; conditional variance, uncentered covariance and rare-integrand fraction verified

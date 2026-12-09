@@ -1,0 +1,22 @@
+{
+  "task": "D4-A5",
+  "start_utc": "2026-12-08T11:07:58.3609233Z",
+  "completed_utc": "2026-12-08T11:21:34.810568+00:00",
+  "recommendation": "MINOR REVISION",
+  "gate": "RC1 suitable for single repair; final GO reserved",
+  "findings": [
+    "D4-01",
+    "D4-02",
+    "D4-03",
+    "D4-04",
+    "D4-05"
+  ],
+  "sha256": {
+    "D4_FULL_DEEP_REVIEW_EN.md": "a22b27e91251554971967016da4aa8f39e509b8043195ab32e70d8e100dfd5e6",
+    "D4_FULL_DEEP_REVIEW_ZH.md": "aefa17ad7d7a441499997e3997de873068ae0c69cb51d9ae3a228cd7b8be5341",
+    "D4_RC1_INPUT_SHA256SUMS.txt": "39a27e39322f03b096d6a2b0f57f8df6805578c3320a56c0b2fb6760a443ffaa",
+    "d4_scope_checks.log": "9336e83836d646ae1b487d0b7749dad1dbb5adf1ea5c0ecaa10ae56d7de4cceb",
+    "d4_verifier_retry.log": "6eca93a53d7e87a23fa31ee17bd0bca8bd2ef42b8c16697d47cea02630279dd3",
+    "d4_independent_verifier.log": "a4185c935d61c6e421f7be0286c98adf46a4312e854cc8849296822d9fc4eec2"
+  }
+}

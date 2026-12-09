@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-09T00:58:05.324133+00:00",
+  "physical_ensembles": 6144,
+  "labelled_cell_count": 16,
+  "missing_fraction": 0,
+  "failed": 0,
+  "science_files": {
+    "reference_profiles.csv": "ec04c8a0458b71e466d4084b343c5e11d69ddea405612984cd89f29b414c6da3",
+    "predictions.csv": "06ce12ce64f3bbaf2e9e52ec033f09eca9fd64cb99953609af8a70a32454a5e0",
+    "budget_table.csv": "0236267a4a23e0f4297d3340a33ad19987dca379a34c0eed68858cfd0cf6a61b",
+    "summary.csv": "5543a8a80d149b3c71d9139b8f897a0e52444a48d447d3a65a60c252462e4961",
+    "work_ledger.csv": "1e3376e2d19d9bbcf09337246cb8c29ca2270b3820bfb1ed9c6728c8894ec766",
+    "figure_variance.csv": "44867587edcd1358bea0d2666bb95a792ac516b5bc4625630a4de90f6ff29724",
+    "figure_budget.csv": "c0b916ebb0204eb2040bc328e628655290d92b22b1fc4810ce86cb935bfb48ca",
+    "raw_runs.csv": "2995eb7408240f746f4f2beac8734528ab5d369ef5d3da0bb314f9a626d73660",
+    "seed_registry.csv": "da1fa22ba299f19492a579d6b9b8bb8be6c4d7b50fb40c3615a1268d48eddfae",
+    "simulation_receipt.json": "2cd48e8e8887b9912c36497ca69fe85d29e324a037f9efdda9e219b696b1924e",
+    "reference_checks.csv": "d7f494e523e6e66c872a2596f7146b89b87d6cb0add062d9af918d042e14bf9e",
+    "preregistration_sha256.json": "a962af7d224c676160693a5c61e3e11ff06f8983c7057b6f17db6c568ab593ff"
+  },
+  "figure_tables": [
+    "reference_profiles.csv",
+    "predictions.csv",
+    "budget_table.csv",
+    "summary.csv",
+    "work_ledger.csv",
+    "figure_variance.csv",
+    "figure_budget.csv"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "time": 1796732747.9132636,
+  "interpreter": "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "machine": "AMD64",
+  "cpu_load_percent_one_second": 21.5,
+  "memory": {
+    "total": 33959190528,
+    "available": 15275495424,
+    "percent": 55.0,
+    "used": 18683695104,
+    "free": 15275495424
+  },
+  "swap": {
+    "total": 22548578304,
+    "used": 671387648,
+    "free": 21877190656,
+    "percent": 3.0,
+    "sin": 0,
+    "sout": 0
+  },
+  "workspace": {
+    "total": 951805014016,
+    "used": 187154894848,
+    "free": 764650119168,
+    "percent": 19.7
+  },
+  "process_affinity_count": 40,
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "pytest": "9.2.0",
+    "torch": "2.11.0+cu130",
+    "matplotlib": "3.11.0",
+    "psutil": "7.2.2",
+    "pandas": "3.1.2",
+    "python-docx": "1.2.0",
+    "PyMuPDF": "2.2",
+    "pypandoc": null,
+    "threadpoolctl": "3.6.0"
+  },
+  "numpy_cpu_features": [
+    "MMX",
+    "SSE",
+    "SSE2",
+    "SSE3",
+    "SSSE3",
+    "SSE41",
+    "POPCNT",
+    "SSE42",
+    "X86_V2",
+    "AVX",
+    "F16C",
+    "FMA3",
+    "AVX2",
+    "LAHF",
+    "CX16",
+    "MOVBE",
+    "BMI",
+    "BMI2",
+    "LZCNT",
+    "X86_V3",
+    "AVX512F",
+    "AVX512CD",
+    "AVX512VL",
+    "AVX512BW",
+    "AVX512DQ",
+    "AVX512_SKX",
+    "X86_V4"
+  ],
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "disk_16_MiB": {
+    "write_fsync_seconds": 0.04675890000362415,
+    "cached_read_seconds": 0.015867599999182858
+  },
+  "torch_cuda": {
+    "available": true,
+    "built_cuda": "13.0",
+    "built_rocm": null,
+    "seconds": 0.10685450000164565,
+    "size": 1024,
+    "repeats": 16,
+    "sustained_gflops": 321.55630663632166,
+    "max_abs_error": 0.0,
+    "peak_allocated_bytes": 50462720,
+    "dtype": "float64"
+  },
+  "process_peak_bytes": 708186112
+}

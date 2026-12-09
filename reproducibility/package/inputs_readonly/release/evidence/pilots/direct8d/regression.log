@@ -1,0 +1,5 @@
+start 2026-12-08T10:51:24.211296+00:00 loaded Z:\PRL\prl1\jcp_revision\release\src\erebus\models\model3_highdim_noneq.py
+same early batch: 864495 force calls; 2048 A; 0 B; 0 censored
+both arms retain 32/32 capped live paths when max_steps=1
+end 2026-12-08T10:51:25.002078+00:00
+exit=0

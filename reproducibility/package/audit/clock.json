@@ -1,0 +1,9 @@
+{
+  "t0": "2026-12-08T20:18:55.0000000+08:00",
+  "source": "active goal creation, conservative start before first hardware query",
+  "sample_wall": "2026-12-08T20:22:01.0764637+08:00",
+  "qpc": 364120596268,
+  "frequency": 10000000,
+  "freeze": "2026-12-13T08:18:55.0000000+08:00",
+  "deadline": "2026-12-13T20:18:55.0000000+08:00"
+}

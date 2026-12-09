@@ -1,0 +1,197 @@
+{
+  "start_utc": "2026-12-08T12:27:32.984519+00:00",
+  "end_utc": "2026-12-08T12:29:06.328912+00:00",
+  "logical_cpu_ids": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "rss_hard_budget_bytes": 3221225472,
+  "events": [
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "prepare",
+        "--width",
+        "1",
+        "--rank",
+        "0",
+        "--cpu",
+        "0"
+      ],
+      "phase": "prepare",
+      "width": 1,
+      "rank": 0,
+      "start_utc": "2026-12-08T12:27:33.058103+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "1",
+        "--rank",
+        "0",
+        "--cpu",
+        "0"
+      ],
+      "phase": "sample",
+      "width": 1,
+      "rank": 0,
+      "start_utc": "2026-12-08T12:27:44.438230+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "2",
+        "--rank",
+        "0",
+        "--cpu",
+        "0"
+      ],
+      "phase": "sample",
+      "width": 2,
+      "rank": 0,
+      "start_utc": "2026-12-08T12:28:05.354789+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "2",
+        "--rank",
+        "1",
+        "--cpu",
+        "2"
+      ],
+      "phase": "sample",
+      "width": 2,
+      "rank": 1,
+      "start_utc": "2026-12-08T12:28:12.948389+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "4",
+        "--rank",
+        "0",
+        "--cpu",
+        "0"
+      ],
+      "phase": "sample",
+      "width": 4,
+      "rank": 0,
+      "start_utc": "2026-12-08T12:28:28.801868+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "4",
+        "--rank",
+        "1",
+        "--cpu",
+        "2"
+      ],
+      "phase": "sample",
+      "width": 4,
+      "rank": 1,
+      "start_utc": "2026-12-08T12:28:37.115481+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "4",
+        "--rank",
+        "2",
+        "--cpu",
+        "4"
+      ],
+      "phase": "sample",
+      "width": 4,
+      "rank": 2,
+      "start_utc": "2026-12-08T12:28:45.287298+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run02",
+        "--phase",
+        "sample",
+        "--width",
+        "4",
+        "--rank",
+        "3",
+        "--cpu",
+        "6"
+      ],
+      "phase": "sample",
+      "width": 4,
+      "rank": 3,
+      "start_utc": "2026-12-08T12:28:53.234119+00:00",
+      "exit_code": 0
+    }
+  ]
+}

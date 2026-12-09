@@ -1,0 +1,12 @@
+start_utc=2026-12-08T12:36:19.5399428+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/strip_reference.py --output JCP_REVISION_20261208_2018/theory/T05_verified_reference
+0.125 0.25 0.0 w 0.5 Np,Nw 35 70 strict bounds True order_shift 9.092726571680032e-14
+0.125 0.25 0.18 w 0.03540144230140324 Np,Nw 35 1916 strict bounds False order_shift 4.700240197053063e-12
+0.125 0.5 0.0 w 0.5 Np,Nw 35 58 strict bounds True order_shift 6.250555628639631e-14
+0.125 0.75 0.0 w 0.5 Np,Nw 35 43 strict bounds True order_shift 1.5565326805244695e-13
+0.125 0.75 0.18 w 0.2720045724776241 Np,Nw 35 114 strict bounds False order_shift 1.1083356454832938e-11
+0.03125 0.25 0.0 w 0.5 Np,Nw 58 105 strict bounds True order_shift 1.3322676295501878e-14
+0.03125 0.5 0.0 w 0.5 Np,Nw 58 81 strict bounds True order_shift 1.1646239528317892e-13
+0.03125 0.75 0.0 w 0.49999999999999994 Np,Nw 58 55 strict bounds True order_shift 2.6018076582090544e-13
+exit=0
+end_utc=2026-12-08T12:36:53.0505329+00:00

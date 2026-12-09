@@ -1,0 +1,272 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-08T10:55:28.276648+00:00",
+  "finished_utc": "2026-12-08T10:55:28.529223+00:00",
+  "method": "unstratified",
+  "seed": 50032,
+  "phase": "confirmatory",
+  "replicate_wall_s": 0.25307669999892823,
+  "adapter_setup_s": 0.0004746999984490685,
+  "simulation_wall_s": 0.25185899999996764,
+  "force_evals": 3936364,
+  "costs": {
+    "force_evals": 3936364,
+    "score_evals": 3934604,
+    "gradient_evals": 0,
+    "advances": 14,
+    "propagation_s": 0.24061149999761255,
+    "gradient_s": 0.0,
+    "pca_svd_calls": 0,
+    "projection_s": 0.0,
+    "allocation_s": 0.0034197000022686552,
+    "reference_diagnostic_s": 0.0073937000015575904,
+    "systematic_groups": 13
+  },
+  "reference": {
+    "p": 7.388194795666398e-05,
+    "p_plus": 2.254195160427022e-06,
+    "w_plus": 0.030510770530160325
+  },
+  "p_hat": 4.0945794384285106e-05,
+  "p_plus_hat": 3.319662914548932e-06,
+  "w_plus_hat": 0.08107457589888671,
+  "zero_total": false,
+  "miss_plus": false,
+  "m_eff": 15.74640423567855,
+  "m_surv": 24,
+  "starting_walkers": 226,
+  "final_reactive_paths": 144,
+  "total_absorbed_A_weight": 1.0003293937567148,
+  "remaining_weight": 0.0,
+  "truncated_weight": 0.0,
+  "truncated_paths": 0,
+  "physical_horizon": null,
+  "estimated_quantity": "eventual first passage with recorded stage censoring",
+  "prd_applicable": false,
+  "prd_status": "outside_scope",
+  "descriptive_threshold": 0.19024865796130105,
+  "descriptive_eligible": false,
+  "panels": [
+    {
+      "alive": 105,
+      "occupied": 1,
+      "stratum_sizes": [
+        105
+      ],
+      "weight": 0.4646017699115044,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.0006115730077665009,
+      "weighted_between_variance": 4.814824860968088e-35,
+      "r_strata": 7.872853771869527e-32,
+      "level": 0.00014776389591332796,
+      "child_mass": 0.4646017699115044,
+      "child_count": 226
+    },
+    {
+      "alive": 102,
+      "occupied": 1,
+      "stratum_sizes": [
+        102
+      ],
+      "weight": 0.20968752447333386,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.0014789025666762448,
+      "weighted_between_variance": 4.814824860968091e-35,
+      "r_strata": 3.2556741528883506e-32,
+      "level": 0.0002955277918266559,
+      "child_mass": 0.21019027233913043,
+      "child_count": 226
+    },
+    {
+      "alive": 106,
+      "occupied": 1,
+      "stratum_sizes": [
+        106
+      ],
+      "weight": 0.09737174380070054,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.002551942026852443,
+      "weighted_between_variance": 1.2037062152420227e-35,
+      "r_strata": 4.71682429528648e-33,
+      "level": 0.0005910555836533118,
+      "child_mass": 0.09727164862479948,
+      "child_count": 226
+    },
+    {
+      "alive": 109,
+      "occupied": 1,
+      "stratum_sizes": [
+        109
+      ],
+      "weight": 0.046484205666510944,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.00654846841695482,
+      "weighted_between_variance": 0.0,
+      "r_strata": 0.0,
+      "level": 0.0011821111673066236,
+      "child_mass": 0.046456885463692074,
+      "child_count": 226
+    },
+    {
+      "alive": 101,
+      "occupied": 1,
+      "stratum_sizes": [
+        101
+      ],
+      "weight": 0.020812704735831036,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.012101328387968062,
+      "weighted_between_variance": 4.814824860968091e-35,
+      "r_strata": 3.9787572955670775e-33,
+      "level": 0.0023642223346132473,
+      "child_mass": 0.02080213272999828,
+      "child_count": 226
+    },
+    {
+      "alive": 103,
+      "occupied": 1,
+      "stratum_sizes": [
+        103
+      ],
+      "weight": 0.009470493425376363,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.018948000462832373,
+      "weighted_between_variance": 4.333342374871279e-34,
+      "r_strata": 2.2869655209115004e-32,
+      "level": 0.004728444669226495,
+      "child_mass": 0.009477309620116066,
+      "child_count": 226
+    },
+    {
+      "alive": 101,
+      "occupied": 1,
+      "stratum_sizes": [
+        101
+      ],
+      "weight": 0.004204482774709837,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.02946093033046108,
+      "weighted_between_variance": 7.70371977754894e-34,
+      "r_strata": 2.6148935865693595e-32,
+      "level": 0.00945688933845299,
+      "child_mass": 0.0042040307760457,
+      "child_count": 226
+    },
+    {
+      "alive": 115,
+      "occupied": 1,
+      "stratum_sizes": [
+        115
+      ],
+      "weight": 0.0021314523442515954,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.03693423862122236,
+      "weighted_between_variance": 1.9259299443872363e-34,
+      "r_strata": 5.2144839484537245e-33,
+      "level": 0.01891377867690598,
+      "child_mass": 0.0021315713696438343,
+      "child_count": 226
+    },
+    {
+      "alive": 104,
+      "occupied": 1,
+      "stratum_sizes": [
+        104
+      ],
+      "weight": 0.0009846420605968491,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.0341992560384481,
+      "weighted_between_variance": 1.9259299443872356e-34,
+      "r_strata": 5.631496609815231e-33,
+      "level": 0.03782755735381196,
+      "child_mass": 0.0009851323240606343,
+      "child_count": 226
+    },
+    {
+      "alive": 112,
+      "occupied": 1,
+      "stratum_sizes": [
+        112
+      ],
+      "weight": 0.0004928368635985479,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.03961903539707619,
+      "weighted_between_variance": 1.9259299443872363e-34,
+      "r_strata": 4.8611227534564515e-33,
+      "level": 0.07565511470762391,
+      "child_mass": 0.0004913122590892705,
+      "child_count": 226
+    },
+    {
+      "alive": 105,
+      "occupied": 1,
+      "stratum_sizes": [
+        105
+      ],
+      "weight": 0.0002250399346899835,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.05052679021315327,
+      "weighted_between_variance": 0.0,
+      "r_strata": 0.0,
+      "level": 0.15131022941524783,
+      "child_mass": 0.0002251066524768273,
+      "child_count": 226
+    },
+    {
+      "alive": 116,
+      "occupied": 1,
+      "stratum_sizes": [
+        116
+      ],
+      "weight": 0.000116406684295786,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 0,
+      "weighted_total_variance": 0.07288731532100072,
+      "weighted_between_variance": 7.703719777548942e-34,
+      "r_strata": 1.0569355921014833e-32,
+      "level": 0.30262045883049565,
+      "child_mass": 0.00011640184588671537,
+      "child_count": 226
+    },
+    {
+      "alive": 124,
+      "occupied": 1,
+      "stratum_sizes": [
+        124
+      ],
+      "weight": 6.36298213750188e-05,
+      "out_of_grid": 0,
+      "invalid_reference": 0,
+      "n_inherited": 124,
+      "weighted_total_variance": 0.07681082165975181,
+      "weighted_between_variance": 1.9259299443872354e-34,
+      "r_strata": 2.5073679759845685e-33,
+      "level": 0.6052409176609913,
+      "child_mass": 6.369813143056175e-05,
+      "child_count": 226
+    }
+  ]
+}

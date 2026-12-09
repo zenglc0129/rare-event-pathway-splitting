@@ -1,0 +1,21 @@
+{
+  "erebus/__init__.py": "5d5908e44593cdfb758ec11df7894545962efb8ab1f246f3dbbffb469d0349e2",
+  "erebus/algorithms/__init__.py": "5f240f86924c49ac7b7e1bcc523a186b7bf1db40f7be259424702eea4cbcf0d2",
+  "erebus/algorithms/ams.py": "802928e4f69b059b193b9b6fe846a745d084743f74eafdc22b4b9a6731806d66",
+  "erebus/algorithms/base.py": "44ad12eedbe1259fedb0305d1055ebec6fd04fa2e43a4c3f43c0a16ff64c78ab",
+  "erebus/algorithms/channel_stratified_oracle.py": "22efc4ba47270b043efc7a74147753c74f8aee1d36a30ca1f7364794e806745b",
+  "erebus/algorithms/direct_mc.py": "353792f60de2c09ac95561f176b6d6ff07e1c9765731357ac6f56e2d1d67437e",
+  "erebus/algorithms/fixed_level_splitting.py": "b7c3984401abc2c06893db05735b8431dd4d853a8caea0d35f8c8172fd4d2f6c",
+  "erebus/algorithms/proposed_iows.py": "b6ee67fc35aa8d45965c988589030d25257e3ddd223b94361ff736c588f01679",
+  "erebus/algorithms/revo_diversity.py": "72064d04039580b65b44141351f94ab843d7e48f008a2f35ed917d02c6862c3d",
+  "erebus/algorithms/weighted_ensemble.py": "248e284d63d8f9b3583f69857a3a06ff30d3082ca9afa1d6bb29f9099331c802",
+  "erebus/diagnostics/__init__.py": "bc1e88b5a54b3a206c50749f0102ef69076a8b21c925b88d889638da59a061cc",
+  "erebus/diagnostics/prd.py": "a406e32c65545820fb17f0a4b4f96b127e0c6f41729ecb7c761cf43a9efba0d1",
+  "erebus/models/__init__.py": "249c691fd5c274167ea2a733abf90156827edc791f21c273058378b344af28d3",
+  "erebus/models/model0_double_well.py": "ca14d3d6dca19b317317ecc8e4ffa5fc296cb8411a87ff08c1e9aa806f03bf74",
+  "erebus/models/model1_markov_chain.py": "ce1e5874ad7e8dfb19ce8cd43a6e08df2bd86c3ac80b9be59eddaad176a6247c",
+  "erebus/models/model2_langevin2d.py": "8859c6a0438718a1b0007fe8c289c968dfcfb319c75f0742e62e54f90ae98ebd",
+  "erebus/models/model3_highdim_noneq.py": "fa49f0fcb8c18dcb325218cfc3e8a835ce3a41d42b92e9e190a5f77a186a90bc",
+  "erebus/utils/__init__.py": "71f2415df899fd18cacfbea65ea6ac9299e41a6cf6f410ff46723dd14f1a36af",
+  "erebus/utils/logging_manifest.py": "d0afe1d3ba8a2659877d77fb783a8eaf909ce0ef5c5b765969de9825f863edc8"
+}

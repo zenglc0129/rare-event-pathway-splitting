@@ -1,0 +1,11 @@
+2026-12-08T11:16:39.6291184Z
+fixed budget: unconstrained 22.360679774997898 upper bound 5 objectives [0.002650730453971546, 0.0019920159998408926, 0.0017742081415138891, 0.0016666269321377984, 0.0016031363823420727]
+Kish: exact critical 99.8577424517997 99 unit weights plus 0.7 99.91044326062922 risk bound 0.049921011244778664
+historical AMS_q 88 976 0
+historical CGS_q 321 976 0
+historical IOWS_q 256 976 0
+historical IOWS_qtilde 237 976 0
+historical CSS_Oracle 242 976 0
+PDF main_jcp_revised 703e8cfbd60ad3a228b86796cb1f44e76d37e426c4a56697b7c8c4d674e7d8c6 resolved citation keys 11
+PDF supplement_jcp_revised 1c325f682b975ec7542bd7ac9599a2cc067e9496ea68138bc570fea8aa7a6233 resolved citation keys 2
+unchanged G3 result files 664

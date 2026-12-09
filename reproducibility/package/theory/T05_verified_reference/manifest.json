@@ -1,0 +1,25 @@
+{
+  "method": "Harmonic measure quadrature, analytic downstream, separate monotone bounds",
+  "primary_eta": 0,
+  "secondary_eta": 0.18,
+  "relative_RMSE_target": 0.25,
+  "seeds": [],
+  "probability_grid": [
+    0.125,
+    0.03125
+  ],
+  "depth_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "levels": "s=log(x/p)",
+  "bound_caveat": "Real-arithmetic Riemann enclosures plus 1e-10 ordinate roundoff margin; not directed rounding.",
+  "script_sha256": "9a4637e5843473cee89c988d7e4e9f29ce6cc19e8719a84db9e5b15657c2fd06",
+  "files": {
+    "accuracy.csv": "58d5bbfe172f857491e7fc7a6d129c38ce4d66762962790df1327e58ef03fc06",
+    "budgets.csv": "a9d261df4aa07aa5d9ade7359023067a5c498a98fb93366687d242d0108eb6d2",
+    "predictions.csv": "84960a8d0ed4f2f95d26894db5642a4fec6b42d85badc11694471254ed6d846a",
+    "profiles.csv": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-08T12:40:41.090192+00:00",
+  "files_sealed": 20,
+  "size": 40448,
+  "maximum_warm_seconds": 0.02775169999949867,
+  "seeds": "all unique; historical seed fields checked",
+  "sha256": "2cf9aec0280620bd9503cf5cc4fc6c2f5d7c32551fb62ddb1d3844b78edc57bb",
+  "scope": "high tier; zero production files at seal"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "JCP Author Review"
+  short_description: "Audit computational physics papers and revisions"
+  default_prompt: "Use $jcp-author-review to assess my Journal of Computational Physics manuscript and identify the most consequential technical revisions."

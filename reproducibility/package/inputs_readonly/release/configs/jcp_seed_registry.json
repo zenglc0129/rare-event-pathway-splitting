@@ -1,0 +1,33 @@
+{
+  "historical_raw_json_files": 265,
+  "historical_seed_fields_distinct": 3697,
+  "historical_registry": "configs/seed_and_stat_registry.json; project allocations 10000-49999",
+  "candidate_overlap": [],
+  "methods": [
+    "unstratified",
+    "random",
+    "ambient",
+    "tangent",
+    "WE1D",
+    "REVO"
+  ],
+  "replicates_per_method": 64,
+  "schedule": "e1_e3_schedule.csv",
+  "design": "independent streams, cyclic interleaving",
+  "optional_8d_reserved_blocks": [
+    [
+      56000,
+      56063
+    ],
+    [
+      57000,
+      57063
+    ]
+  ],
+  "bootstrap_seed": 99990,
+  "bootstrap_draws": 2000,
+  "auditor_range_excluded": [
+    900000,
+    999999
+  ]
+}

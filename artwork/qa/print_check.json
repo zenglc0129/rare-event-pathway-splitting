@@ -1,0 +1,271 @@
+{
+  "Fig1": {
+    "vector_paths": 57,
+    "raster_images": 0,
+    "fonts": [
+      "EEJHTF+STIXGeneral-Regular",
+      "GUKCPH+LiberationSans-Italic",
+      "HGPHKV+LiberationSans-Bold",
+      "ZRFLBB+LiberationSans"
+    ],
+    "minimum_effective_glyph_pt": 6.612,
+    "body_glyph_pt_at_word_width": 7.779,
+    "all_text_within_page": true,
+    "word_width_in": 6.65,
+    "word_height_in": 3.85,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          2598
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          4330
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "Fig2": {
+    "vector_paths": 214,
+    "raster_images": 0,
+    "fonts": [
+      "BZWZEN+LiberationSans-Bold",
+      "FLFNQB+LiberationSans",
+      "HBBIBS+LiberationSans-Italic"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 2.2474,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          1653
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          2755
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "Fig3": {
+    "vector_paths": 114,
+    "raster_images": 0,
+    "fonts": [
+      "BZWZEN+LiberationSans-Bold",
+      "DSXMNS+LiberationSans",
+      "JLMELK+LiberationSans-Italic"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 2.3437,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          1724
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          2874
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "Fig4": {
+    "vector_paths": 268,
+    "raster_images": 0,
+    "fonts": [
+      "EHDSJJ+LiberationSans-Bold",
+      "GWTLQO+LiberationSans-Italic",
+      "HHLZFB+LiberationSans"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 4.1095,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          3023
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          5039
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "Fig5": {
+    "vector_paths": 130,
+    "raster_images": 0,
+    "fonts": [
+      "BWZXYO+LiberationSans",
+      "BZWZEN+LiberationSans-Bold"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 2.2474,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          1653
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          2755
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "Fig6": {
+    "vector_paths": 58,
+    "raster_images": 0,
+    "fonts": [
+      "BAGYTM+LiberationSans-Italic",
+      "GUMGWQ+LiberationSans",
+      "OSJPCR+LiberationSans-Bold"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 3.5637,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          2622
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          4370
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "FigS1": {
+    "vector_paths": 1111,
+    "raster_images": 2,
+    "fonts": [
+      "BZWZEN+LiberationSans-Bold",
+      "DTLATV+LiberationSans-Italic",
+      "EEKOYW+LiberationSans"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 2.7932,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          2055
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          3740,
+          1712
+        ],
+        "dpi": 500
+      }
+    }
+  },
+  "FigS2": {
+    "vector_paths": 108,
+    "raster_images": 0,
+    "fonts": [
+      "BZWZEN+LiberationSans-Bold",
+      "FOKBSY+LiberationSans"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 3.0179,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          2220
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          3700
+        ],
+        "dpi": 1000
+      }
+    }
+  },
+  "FigS3": {
+    "vector_paths": 94,
+    "raster_images": 0,
+    "fonts": [
+      "CJTTVH+LiberationSans-Bold",
+      "CQYDXY+LiberationSans",
+      "JVXEQB+LiberationSans-Italic"
+    ],
+    "minimum_effective_glyph_pt": 6.065,
+    "body_glyph_pt_at_word_width": 7.135,
+    "all_text_within_page": true,
+    "word_width_in": 6.1,
+    "word_height_in": 2.6647,
+    "bitmaps": {
+      "png": {
+        "pixels": [
+          4488,
+          1960
+        ],
+        "dpi": 600
+      },
+      "tif": {
+        "pixels": [
+          7480,
+          3267
+        ],
+        "dpi": 1000
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:79: Underfull \hbox (badness 10000) in paragraph at lines 79--79
+note: Running BibTeX on main_jcp_revised.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:79: Underfull \hbox (badness 10000) in paragraph at lines 79--79
+warning: main_jcp_revised.bbl:66: Underfull \hbox (badness 1231) in paragraph at lines 62--66
+note: Rerunning TeX because "main_jcp_revised.aux" changed ...
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:76: Underfull \hbox (badness 10000) in paragraph at lines 76--76
+warning: sections/s4_article:79: Underfull \hbox (badness 10000) in paragraph at lines 79--79
+warning: main_jcp_revised.bbl:66: Underfull \hbox (badness 1231) in paragraph at lines 62--66
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `main_jcp_revised.log` (12.6572265625 KiB)
+note: Writing `main_jcp_revised.aux` (10.9091796875 KiB)
+note: Writing `main_jcp_revised.blg` (212 B)
+note: Writing `main_jcp_revised.out` (4.1015625 KiB)
+note: Writing `main_jcp_revised.bbl` (4.634765625 KiB)
+note: Writing `main_jcp_revised.pdf` (267.8095703125 KiB)
+note: Not writing `main_jcp_revised.spl`: it would be empty.

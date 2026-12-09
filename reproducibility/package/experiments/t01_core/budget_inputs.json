@@ -1,0 +1,74 @@
+[
+  {
+    "workers": 1,
+    "layer": "level",
+    "n": 64,
+    "dt": 0.0,
+    "runs": 32,
+    "elapsed": 5.531053700004122,
+    "warm_mean": 0.00022657419462883546,
+    "warm_max": 0.000355799995304551,
+    "sum_work": 4043,
+    "peak_worker_bytes": 148426752
+  },
+  {
+    "workers": 1,
+    "layer": "grid",
+    "n": 64,
+    "dt": 0.001,
+    "runs": 32,
+    "elapsed": 7.904068700001517,
+    "warm_mean": 0.0019205774189040607,
+    "warm_max": 0.0021683000013581477,
+    "sum_work": 1057736,
+    "peak_worker_bytes": 203587584
+  },
+  {
+    "workers": 1,
+    "layer": "grid",
+    "n": 64,
+    "dt": 0.00025,
+    "runs": 32,
+    "elapsed": 0.1983156999995117,
+    "warm_mean": 0.006114858064393047,
+    "warm_max": 0.007300499994016718,
+    "sum_work": 4088983,
+    "peak_worker_bytes": 203587584
+  },
+  {
+    "workers": 2,
+    "layer": "level",
+    "n": 64,
+    "dt": 0.0,
+    "runs": 32,
+    "elapsed": 2.6226040000037756,
+    "warm_mean": 0.00021953333319591669,
+    "warm_max": 0.0005108000041218475,
+    "sum_work": 4043,
+    "peak_worker_bytes": 111673344
+  },
+  {
+    "workers": 2,
+    "layer": "grid",
+    "n": 64,
+    "dt": 0.001,
+    "runs": 32,
+    "elapsed": 0.16442680000182008,
+    "warm_mean": 0.0026755933327270516,
+    "warm_max": 0.006696899996313732,
+    "sum_work": 1057736,
+    "peak_worker_bytes": 114475008
+  },
+  {
+    "workers": 2,
+    "layer": "grid",
+    "n": 64,
+    "dt": 0.00025,
+    "runs": 32,
+    "elapsed": 0.127360000005865,
+    "warm_mean": 0.007462306666275254,
+    "warm_max": 0.01930500000162283,
+    "sum_work": 4088983,
+    "peak_worker_bytes": 114774016
+  }
+]

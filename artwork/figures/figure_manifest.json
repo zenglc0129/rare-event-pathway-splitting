@@ -1,0 +1,145 @@
+{
+  "matplotlib": "3.11.0",
+  "numpy": "2.4.4",
+  "font_family": "Liberation Sans",
+  "scripts_sha256": {
+    "make_figures.py": "071992bc15e0053c483d14220ca7a32fcbdea6007628252f78b0166b111909bd",
+    "new_figures.py": "cdbdaa6d432a1f25f130048413306343821eb851da5d3d78210d080310650198",
+    "plot_numeric.py": "35b87089b9e6180688209c6a8ce8d758632290c89366ef63cdcefec1d196eb90",
+    "style.py": "a9b3b6de71509443a7e0030d0cf4389baf8e8f94618885064c223b93f8749e65",
+    "workflow.py": "12594b3c4e15be14082f20215c0f3a9f59da1cc68609b5ea9cdeb1cedc2642a5"
+  },
+  "figures": {
+    "Fig1": {
+      "width_mm": 190.0,
+      "height_mm": 110.0,
+      "word_width_in": 6.65,
+      "inputs": {
+        "profiles.csv": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b",
+        "decisions.csv": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa"
+      },
+      "outputs_sha256": {
+        "pdf": "f3d55deedd6ca7f15ad8055970897672b6baa720df89e3168acb506904cbba81",
+        "png": "e77d2aea6813e0407326a2f35402ed1092c1834aad541aa3e5c748a0f2c6fffb",
+        "tif": "08ea9f9d5b3387250f8d5e870d574f9046e22d52c0b0810e8800e3b76a3586a7"
+      }
+    },
+    "Fig2": {
+      "width_mm": 190.0,
+      "height_mm": 70.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "profiles.csv": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b",
+        "estimators.csv": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118"
+      },
+      "outputs_sha256": {
+        "pdf": "e0fa8d58e409a6f44afb9828ae1d9f18ce648d1f5a83720bb7579db87dee8d23",
+        "png": "6f23bf29fd47de12ed7f0bc8bde94e15843388383965a8d059d29046042c3d8e",
+        "tif": "fd42eb61843ac70d40ad7000b93f23527b3b0296e610ba62eec1100885ac1c76"
+      }
+    },
+    "Fig3": {
+      "width_mm": 190.0,
+      "height_mm": 73.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "estimators.csv": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118",
+        "decisions.csv": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa",
+        "discrete_reference.csv": "3666b29542056678c1db56c95be395f8d5af8e08b6fd006d7ed87e323023129c"
+      },
+      "panel_b_spacing": {
+        "gap_to_y_tick_labels_pt": 5.0,
+        "gap_to_panel_a_spine_pt": 38.81,
+        "y_label_count": 1,
+        "stray_Me_count": 0
+      },
+      "outputs_sha256": {
+        "pdf": "312477ca487a348dd1758e5342d1bc21ee4148cf3aa8f6d1448ad19a25d384bf",
+        "png": "73b2eaf0b5bcbb2b306ca6adbf2e265c990ef0e9983a027bc583074d7564033f",
+        "tif": "8b3423a2e5469273be81b2f2699b4e017276c73fbba086ccde3860dc2bbeffb5"
+      }
+    },
+    "Fig4": {
+      "width_mm": 190.0,
+      "height_mm": 128.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "reference_profiles.csv": "ec04c8a0458b71e466d4084b343c5e11d69ddea405612984cd89f29b414c6da3",
+        "figure_variance.csv": "44867587edcd1358bea0d2666bb95a792ac516b5bc4625630a4de90f6ff29724",
+        "figure_budget.csv": "c0b916ebb0204eb2040bc328e628655290d92b22b1fc4810ce86cb935bfb48ca"
+      },
+      "outputs_sha256": {
+        "pdf": "716b884183b6198b3791558bfed79b17cdd705932f7116073b18d7a8f39aeee0",
+        "png": "9adad4ff636b6fd2f0b27dc5c671c0d53d38de1aea22e89b9800f27048a08520",
+        "tif": "221da709ac662492cef6b67b917bf8fc5ea6b48fce163f1e908a6960bdff9159"
+      }
+    },
+    "Fig5": {
+      "width_mm": 190.0,
+      "height_mm": 70.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "cost_rmse.csv": "7d50ebab8c21df3cb304d050d624a79e6f92a5384348f60738293d3ffcc38bd7",
+        "costs.csv": "7075e1bbb97c475772412dd007039ac6c65381367a5b28707946859138f4c383"
+      },
+      "outputs_sha256": {
+        "pdf": "1a01d88dda287d8970798eebee5d09a55b61445d15f3ab6e6742ecfc1991f1ba",
+        "png": "3e206011ea057cd1c73d9a2495bb2263539bc73097a1c4a2b663dcb182c63382",
+        "tif": "025a3b2624b0c3a45ca413f18a7b6a0a5302be6a65742e6e36ffef494646f1de"
+      }
+    },
+    "Fig6": {
+      "width_mm": 190.0,
+      "height_mm": 111.0,
+      "word_width_in": 6.1,
+      "inputs": {},
+      "outputs_sha256": {
+        "pdf": "36fd89f726f48628ba0fc2336dfb57fc4bec16b6027cde3ec6f74ab9e8bc80d8",
+        "png": "4b5b652ade76d210d048b144be4cea01c173d71be490032b15393b200755d19c",
+        "tif": "e0ab5961f46fe9fb1311ce79e84273e8672c6e5c408d9038313771e8cc8bb846"
+      }
+    },
+    "FigS1": {
+      "width_mm": 190.0,
+      "height_mm": 87.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "reference_fields.npz": "d97fb433c8c36b4a47c620ba8180b2534fdb1814e3ad1b7621a82d81e74139da"
+      },
+      "outputs_sha256": {
+        "pdf": "1361d7f815864c52de1aa975893caf545e3a8ce1ce799461957770aecb6e9c42",
+        "png": "110fec37cb3be04c8778243ff846fc899df8761de839b1305f373bad5bf6ba55",
+        "tif": "e851d33e8cc4bb62a0623875447000d8e358f4dbcbc148b26c9ac8b93c99ecb2"
+      }
+    },
+    "FigS2": {
+      "width_mm": 190.0,
+      "height_mm": 94.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "levels.csv": "9b627021a5bf60664bfb992b96b22dd96a44ca010e067fe07556dfc0596a2b03",
+        "arm_summary.json": "6527862c6bc16c0ce609686eb7a6863e8d1e5b82126f8892441f18e01a05a4ca",
+        "e2_8d_summary.json": "d6ae074ca438093ba3a6178a10cfdc8085f44694ef2a35d011701a06461129bf"
+      },
+      "outputs_sha256": {
+        "pdf": "298aa540535010d38f74feed0deeee62027c0f10dde8a80d29920a4956eaf6ed",
+        "png": "82ec345689479654c8396dd9ec2fbc6c4040472b04fc3453e7cc3d8c51510992",
+        "tif": "ddc5475848937357e40621cd266aeefba02514bba044081f49707df17b69adc3"
+      }
+    },
+    "FigS3": {
+      "width_mm": 190.0,
+      "height_mm": 83.0,
+      "word_width_in": 6.1,
+      "inputs": {
+        "budget_table.csv": "0236267a4a23e0f4297d3340a33ad19987dca379a34c0eed68858cfd0cf6a61b",
+        "reference_checks.csv": "d7f494e523e6e66c872a2596f7146b89b87d6cb0add062d9af918d042e14bf9e"
+      },
+      "outputs_sha256": {
+        "pdf": "84bcc51de42c88ceb9e40207a29828d1416a236a96082769f437494a43daa784",
+        "png": "2618436dce2ad7b3c2f01b5cce4070679dc04deb41fe2cf71a4fc21a7504e697",
+        "tif": "a47f07e7fcf9040a5160e2f6952e23845636be0bb1552988ba9eb106249b961e"
+      }
+    }
+  }
+}

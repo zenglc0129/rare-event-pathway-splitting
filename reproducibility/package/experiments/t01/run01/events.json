@@ -1,0 +1,36 @@
+{
+  "start_utc": "2026-12-08T12:26:05.018029+00:00",
+  "end_utc": "2026-12-08T12:26:17.253704+00:00",
+  "logical_cpu_ids": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "rss_hard_budget_bytes": 3221225472,
+  "events": [
+    {
+      "command": [
+        "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\pilot_worker.py",
+        "--out",
+        "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\experiments\\t01\\run01",
+        "--phase",
+        "prepare",
+        "--width",
+        "1",
+        "--rank",
+        "0",
+        "--cpu",
+        "0"
+      ],
+      "phase": "prepare",
+      "width": 1,
+      "rank": 0,
+      "start_utc": "2026-12-08T12:26:05.078796+00:00",
+      "exit_code": 1
+    }
+  ]
+}

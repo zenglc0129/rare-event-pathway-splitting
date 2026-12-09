@@ -1,0 +1,10 @@
+start_utc=2026-12-08T12:39:29.7983244+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/core_audit.py
+Table S1 independently reconstructed: [('terminal', 0.7777777777777777, 2.1331246946287323), ('step', 1.860100255896238, 3.2591636900888608), ('gradual', 1.4890149561276793, 2.8730629148491964)]
+maximum state vs theorem discrepancies 1.7763568394002505e-15 9.50350909079134e-14
+step and zero-depth boundaries; N=2; Poisson mixing; rounded 17931 / 27813 verified
+raw squared-probability covariance -0.007582029712225311 centered squared-error covariance 0.0019136108851964513
+six roots: all-half mass 1/16777216 conditional miss 1; eligible 117713/1073741824 joint 793/1073741824 miss|eligible 793/117713
+local finite-start transform at z=3: 0.6066579418745455 BVP 0.6066579418569451 relative large-z prefactor 2.902927938698237
+exit=0
+end_utc=2026-12-08T12:39:31.9674370+00:00

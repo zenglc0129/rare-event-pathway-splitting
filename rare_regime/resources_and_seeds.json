@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-09T00:53:14.824290+00:00",
+  "python": "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+  "versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "psutil": "7.2.2",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0"
+  },
+  "cpu": [
+    0
+  ],
+  "ram": 33959190528,
+  "available": 14665871360,
+  "free_disk": 761541009408,
+  "available_candidates": 7488,
+  "historical_distinct": {
+    "older": 3697,
+    "release": 3697
+  },
+  "prior_core_sha": "73968b3ef79504c473a964276f502ea3d9e2ab22ddc14e6a671be226b8fcfcd2",
+  "prior_direct_sha": "d3f8507aa958ab7de08b3075486f3a683ca438ea7ccdb06855f80eed008f7890",
+  "bootstrap_seed": 57999,
+  "seed_min": 50064,
+  "seed_max": 56591,
+  "no_overlap": true
+}

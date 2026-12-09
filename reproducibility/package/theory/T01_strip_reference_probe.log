@@ -1,0 +1,12 @@
+start_utc=2026-12-08T12:28:16.2092324+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/strip_reference_probe.py
+FP64, OMP/OPENBLAS/MKL threads=1
+image vs spectral BES(3) clock CDF: 12 overlap checks <4e-14
+a=0.1250 phi=0.000000000000 endpoint (analytic)
+a=0.1875 phi=0.064122599770 quad_err_est=5.6e-14 fourier=0.064122599770 order_shift=-5.6e-15 fourier_tail_bound=3.7e-14
+a=0.2500 phi=0.150265842045 quad_err_est=1.3e-14 fourier=0.150265842045 order_shift=-9.1e-15 fourier_tail_bound=4e-14
+a=0.3750 phi=0.400667478408 quad_err_est=3.7e-12 fourier=0.400667478409 order_shift=-4.9e-14 fourier_tail_bound=5.8e-14
+a=0.5000 phi=1.000000000000 endpoint (analytic)
+No production experiment or timing benchmark was performed.
+exit=0
+end_utc=2026-12-08T12:28:18.3532987+00:00

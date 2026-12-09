@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-12-08T12:57:19.410900+00:00",
+  "replayed_ensembles": 540,
+  "replayed_paths": 248400,
+  "replayed_steps": 31841966,
+  "replay_s": 6.107064900003024,
+  "all_exit_and_channel_counts_match": true,
+  "ams_ensembles": 2304,
+  "verified_core_seeds": 40448,
+  "verified_rmse_rows": 18,
+  "verified_ratio_rows": 9,
+  "verified_cost_rows": 6,
+  "bootstrap_replicates": 20000,
+  "peak_rss_bytes": 80523264,
+  "elapsed_s": 9.701557800006412,
+  "analysis_receipt_sha256": "0325b0cea1f95d27191be583163c9f5461f9ab0335befbef46d5152d88221780"
+}

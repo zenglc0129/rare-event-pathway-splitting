@@ -1,0 +1,17 @@
+{
+  "version": "G2-candidate-1",
+  "delta": "1/20",
+  "neutral": {
+    "roots": 160,
+    "terminal_survival": "3/4",
+    "conditional_pathway_fraction": "3/100"
+  },
+  "scalar_trace": {
+    "roots": 6,
+    "launch_level": "1/4",
+    "branch_level": "3/4",
+    "conditional_pathway_fraction": "1/2",
+    "target_offspring": 1,
+    "other_offspring": 2
+  }
+}

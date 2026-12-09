@@ -1,0 +1,28 @@
+{
+  "start_utc": "2026-12-08T12:55:15.114470+00:00",
+  "end_utc": "2026-12-08T12:55:17.122052+00:00",
+  "python": "Z:\\PRL\\prl1\\jcp_revision\\.runtime\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "versions": {
+    "numpy": "2.4.4",
+    "numba": "0.68.1",
+    "psutil": "7.2.2"
+  },
+  "affinity": [
+    0
+  ],
+  "peak_rss_bytes": 127541248,
+  "windows_commit_limit_bytes": 943718400,
+  "precompile_preparation_s": 1.1323006000020541,
+  "compile_s": 1.459784300001047,
+  "loop_and_persistence_s": 0.6272056000016164,
+  "script_elapsed_s": 3.219311100001505,
+  "counts": {
+    "ok": 540,
+    "undefined_W": 0,
+    "failed": 0
+  },
+  "rows": 540,
+  "seal_sha256": "d626a3b16200bd7b33f341dcdd3a4db7ef35a1d723ef8b3be1ec0ac8bdaf34e9",
+  "rows_sha256": "67aabf35fdf7bb7a728cc4765aafc19b478d3a75d67ec623153da023d54904c6"
+}

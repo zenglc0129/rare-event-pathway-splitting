@@ -1,0 +1,1580 @@
+{
+  "phase": "confirmatory",
+  "started_utc": "2026-12-08T10:53:38.389140+00:00",
+  "parameter_D": 0.06,
+  "parameter_delta": 0.2,
+  "dt": 0.0005,
+  "x0": [
+    -0.55,
+    -0.2
+  ],
+  "levels": [
+    0.00014776389591332796,
+    0.0002955277918266559,
+    0.0005910555836533118,
+    0.0011821111673066236,
+    0.0023642223346132473,
+    0.004728444669226495,
+    0.00945688933845299,
+    0.01891377867690598,
+    0.03782755735381196,
+    0.07565511470762391,
+    0.15131022941524783,
+    0.30262045883049565,
+    0.6052409176609913,
+    1.0
+  ],
+  "estimated_shared_pde_load_and_object_setup_s": 0.017458499998610932,
+  "hashes": {
+    "pde": "6680ac1e5a71ddc56a644f3054a2415b60a54e1d23731a89d022f16124359088",
+    "calibration": "d988bde390101b29aa178400c554b9fa38b9631579f37bd81bd9f61eb7f28ffe",
+    "schedule": "bd9e91cf9bd56dcb9d0b89165959a909667495904e299f9b77ba9d0bf3372997",
+    "runner": "76a2dbbd20f5e5dd8b9e48a1563a75ea420c262a6162a93183774cea4422fa72",
+    "adapter_module": "44ad12eedbe1259fedb0305d1055ebec6fd04fa2e43a4c3f43c0a16ff64c78ab"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.4.4",
+  "loaded_base_module": "erebus\\algorithms\\base.py",
+  "omp_threads": "1",
+  "schedule": [
+    {
+      "method": "unstratified",
+      "seed": 50000
+    },
+    {
+      "method": "random",
+      "seed": 50100
+    },
+    {
+      "method": "ambient",
+      "seed": 50200
+    },
+    {
+      "method": "tangent",
+      "seed": 50300
+    },
+    {
+      "method": "WE1D",
+      "seed": 50400
+    },
+    {
+      "method": "REVO",
+      "seed": 50500
+    },
+    {
+      "method": "random",
+      "seed": 50101
+    },
+    {
+      "method": "ambient",
+      "seed": 50201
+    },
+    {
+      "method": "tangent",
+      "seed": 50301
+    },
+    {
+      "method": "WE1D",
+      "seed": 50401
+    },
+    {
+      "method": "REVO",
+      "seed": 50501
+    },
+    {
+      "method": "unstratified",
+      "seed": 50001
+    },
+    {
+      "method": "ambient",
+      "seed": 50202
+    },
+    {
+      "method": "tangent",
+      "seed": 50302
+    },
+    {
+      "method": "WE1D",
+      "seed": 50402
+    },
+    {
+      "method": "REVO",
+      "seed": 50502
+    },
+    {
+      "method": "unstratified",
+      "seed": 50002
+    },
+    {
+      "method": "random",
+      "seed": 50102
+    },
+    {
+      "method": "tangent",
+      "seed": 50303
+    },
+    {
+      "method": "WE1D",
+      "seed": 50403
+    },
+    {
+      "method": "REVO",
+      "seed": 50503
+    },
+    {
+      "method": "unstratified",
+      "seed": 50003
+    },
+    {
+      "method": "random",
+      "seed": 50103
+    },
+    {
+      "method": "ambient",
+      "seed": 50203
+    },
+    {
+      "method": "WE1D",
+      "seed": 50404
+    },
+    {
+      "method": "REVO",
+      "seed": 50504
+    },
+    {
+      "method": "unstratified",
+      "seed": 50004
+    },
+    {
+      "method": "random",
+      "seed": 50104
+    },
+    {
+      "method": "ambient",
+      "seed": 50204
+    },
+    {
+      "method": "tangent",
+      "seed": 50304
+    },
+    {
+      "method": "REVO",
+      "seed": 50505
+    },
+    {
+      "method": "unstratified",
+      "seed": 50005
+    },
+    {
+      "method": "random",
+      "seed": 50105
+    },
+    {
+      "method": "ambient",
+      "seed": 50205
+    },
+    {
+      "method": "tangent",
+      "seed": 50305
+    },
+    {
+      "method": "WE1D",
+      "seed": 50405
+    },
+    {
+      "method": "unstratified",
+      "seed": 50006
+    },
+    {
+      "method": "random",
+      "seed": 50106
+    },
+    {
+      "method": "ambient",
+      "seed": 50206
+    },
+    {
+      "method": "tangent",
+      "seed": 50306
+    },
+    {
+      "method": "WE1D",
+      "seed": 50406
+    },
+    {
+      "method": "REVO",
+      "seed": 50506
+    },
+    {
+      "method": "random",
+      "seed": 50107
+    },
+    {
+      "method": "ambient",
+      "seed": 50207
+    },
+    {
+      "method": "tangent",
+      "seed": 50307
+    },
+    {
+      "method": "WE1D",
+      "seed": 50407
+    },
+    {
+      "method": "REVO",
+      "seed": 50507
+    },
+    {
+      "method": "unstratified",
+      "seed": 50007
+    },
+    {
+      "method": "ambient",
+      "seed": 50208
+    },
+    {
+      "method": "tangent",
+      "seed": 50308
+    },
+    {
+      "method": "WE1D",
+      "seed": 50408
+    },
+    {
+      "method": "REVO",
+      "seed": 50508
+    },
+    {
+      "method": "unstratified",
+      "seed": 50008
+    },
+    {
+      "method": "random",
+      "seed": 50108
+    },
+    {
+      "method": "tangent",
+      "seed": 50309
+    },
+    {
+      "method": "WE1D",
+      "seed": 50409
+    },
+    {
+      "method": "REVO",
+      "seed": 50509
+    },
+    {
+      "method": "unstratified",
+      "seed": 50009
+    },
+    {
+      "method": "random",
+      "seed": 50109
+    },
+    {
+      "method": "ambient",
+      "seed": 50209
+    },
+    {
+      "method": "WE1D",
+      "seed": 50410
+    },
+    {
+      "method": "REVO",
+      "seed": 50510
+    },
+    {
+      "method": "unstratified",
+      "seed": 50010
+    },
+    {
+      "method": "random",
+      "seed": 50110
+    },
+    {
+      "method": "ambient",
+      "seed": 50210
+    },
+    {
+      "method": "tangent",
+      "seed": 50310
+    },
+    {
+      "method": "REVO",
+      "seed": 50511
+    },
+    {
+      "method": "unstratified",
+      "seed": 50011
+    },
+    {
+      "method": "random",
+      "seed": 50111
+    },
+    {
+      "method": "ambient",
+      "seed": 50211
+    },
+    {
+      "method": "tangent",
+      "seed": 50311
+    },
+    {
+      "method": "WE1D",
+      "seed": 50411
+    },
+    {
+      "method": "unstratified",
+      "seed": 50012
+    },
+    {
+      "method": "random",
+      "seed": 50112
+    },
+    {
+      "method": "ambient",
+      "seed": 50212
+    },
+    {
+      "method": "tangent",
+      "seed": 50312
+    },
+    {
+      "method": "WE1D",
+      "seed": 50412
+    },
+    {
+      "method": "REVO",
+      "seed": 50512
+    },
+    {
+      "method": "random",
+      "seed": 50113
+    },
+    {
+      "method": "ambient",
+      "seed": 50213
+    },
+    {
+      "method": "tangent",
+      "seed": 50313
+    },
+    {
+      "method": "WE1D",
+      "seed": 50413
+    },
+    {
+      "method": "REVO",
+      "seed": 50513
+    },
+    {
+      "method": "unstratified",
+      "seed": 50013
+    },
+    {
+      "method": "ambient",
+      "seed": 50214
+    },
+    {
+      "method": "tangent",
+      "seed": 50314
+    },
+    {
+      "method": "WE1D",
+      "seed": 50414
+    },
+    {
+      "method": "REVO",
+      "seed": 50514
+    },
+    {
+      "method": "unstratified",
+      "seed": 50014
+    },
+    {
+      "method": "random",
+      "seed": 50114
+    },
+    {
+      "method": "tangent",
+      "seed": 50315
+    },
+    {
+      "method": "WE1D",
+      "seed": 50415
+    },
+    {
+      "method": "REVO",
+      "seed": 50515
+    },
+    {
+      "method": "unstratified",
+      "seed": 50015
+    },
+    {
+      "method": "random",
+      "seed": 50115
+    },
+    {
+      "method": "ambient",
+      "seed": 50215
+    },
+    {
+      "method": "WE1D",
+      "seed": 50416
+    },
+    {
+      "method": "REVO",
+      "seed": 50516
+    },
+    {
+      "method": "unstratified",
+      "seed": 50016
+    },
+    {
+      "method": "random",
+      "seed": 50116
+    },
+    {
+      "method": "ambient",
+      "seed": 50216
+    },
+    {
+      "method": "tangent",
+      "seed": 50316
+    },
+    {
+      "method": "REVO",
+      "seed": 50517
+    },
+    {
+      "method": "unstratified",
+      "seed": 50017
+    },
+    {
+      "method": "random",
+      "seed": 50117
+    },
+    {
+      "method": "ambient",
+      "seed": 50217
+    },
+    {
+      "method": "tangent",
+      "seed": 50317
+    },
+    {
+      "method": "WE1D",
+      "seed": 50417
+    },
+    {
+      "method": "unstratified",
+      "seed": 50018
+    },
+    {
+      "method": "random",
+      "seed": 50118
+    },
+    {
+      "method": "ambient",
+      "seed": 50218
+    },
+    {
+      "method": "tangent",
+      "seed": 50318
+    },
+    {
+      "method": "WE1D",
+      "seed": 50418
+    },
+    {
+      "method": "REVO",
+      "seed": 50518
+    },
+    {
+      "method": "random",
+      "seed": 50119
+    },
+    {
+      "method": "ambient",
+      "seed": 50219
+    },
+    {
+      "method": "tangent",
+      "seed": 50319
+    },
+    {
+      "method": "WE1D",
+      "seed": 50419
+    },
+    {
+      "method": "REVO",
+      "seed": 50519
+    },
+    {
+      "method": "unstratified",
+      "seed": 50019
+    },
+    {
+      "method": "ambient",
+      "seed": 50220
+    },
+    {
+      "method": "tangent",
+      "seed": 50320
+    },
+    {
+      "method": "WE1D",
+      "seed": 50420
+    },
+    {
+      "method": "REVO",
+      "seed": 50520
+    },
+    {
+      "method": "unstratified",
+      "seed": 50020
+    },
+    {
+      "method": "random",
+      "seed": 50120
+    },
+    {
+      "method": "tangent",
+      "seed": 50321
+    },
+    {
+      "method": "WE1D",
+      "seed": 50421
+    },
+    {
+      "method": "REVO",
+      "seed": 50521
+    },
+    {
+      "method": "unstratified",
+      "seed": 50021
+    },
+    {
+      "method": "random",
+      "seed": 50121
+    },
+    {
+      "method": "ambient",
+      "seed": 50221
+    },
+    {
+      "method": "WE1D",
+      "seed": 50422
+    },
+    {
+      "method": "REVO",
+      "seed": 50522
+    },
+    {
+      "method": "unstratified",
+      "seed": 50022
+    },
+    {
+      "method": "random",
+      "seed": 50122
+    },
+    {
+      "method": "ambient",
+      "seed": 50222
+    },
+    {
+      "method": "tangent",
+      "seed": 50322
+    },
+    {
+      "method": "REVO",
+      "seed": 50523
+    },
+    {
+      "method": "unstratified",
+      "seed": 50023
+    },
+    {
+      "method": "random",
+      "seed": 50123
+    },
+    {
+      "method": "ambient",
+      "seed": 50223
+    },
+    {
+      "method": "tangent",
+      "seed": 50323
+    },
+    {
+      "method": "WE1D",
+      "seed": 50423
+    },
+    {
+      "method": "unstratified",
+      "seed": 50024
+    },
+    {
+      "method": "random",
+      "seed": 50124
+    },
+    {
+      "method": "ambient",
+      "seed": 50224
+    },
+    {
+      "method": "tangent",
+      "seed": 50324
+    },
+    {
+      "method": "WE1D",
+      "seed": 50424
+    },
+    {
+      "method": "REVO",
+      "seed": 50524
+    },
+    {
+      "method": "random",
+      "seed": 50125
+    },
+    {
+      "method": "ambient",
+      "seed": 50225
+    },
+    {
+      "method": "tangent",
+      "seed": 50325
+    },
+    {
+      "method": "WE1D",
+      "seed": 50425
+    },
+    {
+      "method": "REVO",
+      "seed": 50525
+    },
+    {
+      "method": "unstratified",
+      "seed": 50025
+    },
+    {
+      "method": "ambient",
+      "seed": 50226
+    },
+    {
+      "method": "tangent",
+      "seed": 50326
+    },
+    {
+      "method": "WE1D",
+      "seed": 50426
+    },
+    {
+      "method": "REVO",
+      "seed": 50526
+    },
+    {
+      "method": "unstratified",
+      "seed": 50026
+    },
+    {
+      "method": "random",
+      "seed": 50126
+    },
+    {
+      "method": "tangent",
+      "seed": 50327
+    },
+    {
+      "method": "WE1D",
+      "seed": 50427
+    },
+    {
+      "method": "REVO",
+      "seed": 50527
+    },
+    {
+      "method": "unstratified",
+      "seed": 50027
+    },
+    {
+      "method": "random",
+      "seed": 50127
+    },
+    {
+      "method": "ambient",
+      "seed": 50227
+    },
+    {
+      "method": "WE1D",
+      "seed": 50428
+    },
+    {
+      "method": "REVO",
+      "seed": 50528
+    },
+    {
+      "method": "unstratified",
+      "seed": 50028
+    },
+    {
+      "method": "random",
+      "seed": 50128
+    },
+    {
+      "method": "ambient",
+      "seed": 50228
+    },
+    {
+      "method": "tangent",
+      "seed": 50328
+    },
+    {
+      "method": "REVO",
+      "seed": 50529
+    },
+    {
+      "method": "unstratified",
+      "seed": 50029
+    },
+    {
+      "method": "random",
+      "seed": 50129
+    },
+    {
+      "method": "ambient",
+      "seed": 50229
+    },
+    {
+      "method": "tangent",
+      "seed": 50329
+    },
+    {
+      "method": "WE1D",
+      "seed": 50429
+    },
+    {
+      "method": "unstratified",
+      "seed": 50030
+    },
+    {
+      "method": "random",
+      "seed": 50130
+    },
+    {
+      "method": "ambient",
+      "seed": 50230
+    },
+    {
+      "method": "tangent",
+      "seed": 50330
+    },
+    {
+      "method": "WE1D",
+      "seed": 50430
+    },
+    {
+      "method": "REVO",
+      "seed": 50530
+    },
+    {
+      "method": "random",
+      "seed": 50131
+    },
+    {
+      "method": "ambient",
+      "seed": 50231
+    },
+    {
+      "method": "tangent",
+      "seed": 50331
+    },
+    {
+      "method": "WE1D",
+      "seed": 50431
+    },
+    {
+      "method": "REVO",
+      "seed": 50531
+    },
+    {
+      "method": "unstratified",
+      "seed": 50031
+    },
+    {
+      "method": "ambient",
+      "seed": 50232
+    },
+    {
+      "method": "tangent",
+      "seed": 50332
+    },
+    {
+      "method": "WE1D",
+      "seed": 50432
+    },
+    {
+      "method": "REVO",
+      "seed": 50532
+    },
+    {
+      "method": "unstratified",
+      "seed": 50032
+    },
+    {
+      "method": "random",
+      "seed": 50132
+    },
+    {
+      "method": "tangent",
+      "seed": 50333
+    },
+    {
+      "method": "WE1D",
+      "seed": 50433
+    },
+    {
+      "method": "REVO",
+      "seed": 50533
+    },
+    {
+      "method": "unstratified",
+      "seed": 50033
+    },
+    {
+      "method": "random",
+      "seed": 50133
+    },
+    {
+      "method": "ambient",
+      "seed": 50233
+    },
+    {
+      "method": "WE1D",
+      "seed": 50434
+    },
+    {
+      "method": "REVO",
+      "seed": 50534
+    },
+    {
+      "method": "unstratified",
+      "seed": 50034
+    },
+    {
+      "method": "random",
+      "seed": 50134
+    },
+    {
+      "method": "ambient",
+      "seed": 50234
+    },
+    {
+      "method": "tangent",
+      "seed": 50334
+    },
+    {
+      "method": "REVO",
+      "seed": 50535
+    },
+    {
+      "method": "unstratified",
+      "seed": 50035
+    },
+    {
+      "method": "random",
+      "seed": 50135
+    },
+    {
+      "method": "ambient",
+      "seed": 50235
+    },
+    {
+      "method": "tangent",
+      "seed": 50335
+    },
+    {
+      "method": "WE1D",
+      "seed": 50435
+    },
+    {
+      "method": "unstratified",
+      "seed": 50036
+    },
+    {
+      "method": "random",
+      "seed": 50136
+    },
+    {
+      "method": "ambient",
+      "seed": 50236
+    },
+    {
+      "method": "tangent",
+      "seed": 50336
+    },
+    {
+      "method": "WE1D",
+      "seed": 50436
+    },
+    {
+      "method": "REVO",
+      "seed": 50536
+    },
+    {
+      "method": "random",
+      "seed": 50137
+    },
+    {
+      "method": "ambient",
+      "seed": 50237
+    },
+    {
+      "method": "tangent",
+      "seed": 50337
+    },
+    {
+      "method": "WE1D",
+      "seed": 50437
+    },
+    {
+      "method": "REVO",
+      "seed": 50537
+    },
+    {
+      "method": "unstratified",
+      "seed": 50037
+    },
+    {
+      "method": "ambient",
+      "seed": 50238
+    },
+    {
+      "method": "tangent",
+      "seed": 50338
+    },
+    {
+      "method": "WE1D",
+      "seed": 50438
+    },
+    {
+      "method": "REVO",
+      "seed": 50538
+    },
+    {
+      "method": "unstratified",
+      "seed": 50038
+    },
+    {
+      "method": "random",
+      "seed": 50138
+    },
+    {
+      "method": "tangent",
+      "seed": 50339
+    },
+    {
+      "method": "WE1D",
+      "seed": 50439
+    },
+    {
+      "method": "REVO",
+      "seed": 50539
+    },
+    {
+      "method": "unstratified",
+      "seed": 50039
+    },
+    {
+      "method": "random",
+      "seed": 50139
+    },
+    {
+      "method": "ambient",
+      "seed": 50239
+    },
+    {
+      "method": "WE1D",
+      "seed": 50440
+    },
+    {
+      "method": "REVO",
+      "seed": 50540
+    },
+    {
+      "method": "unstratified",
+      "seed": 50040
+    },
+    {
+      "method": "random",
+      "seed": 50140
+    },
+    {
+      "method": "ambient",
+      "seed": 50240
+    },
+    {
+      "method": "tangent",
+      "seed": 50340
+    },
+    {
+      "method": "REVO",
+      "seed": 50541
+    },
+    {
+      "method": "unstratified",
+      "seed": 50041
+    },
+    {
+      "method": "random",
+      "seed": 50141
+    },
+    {
+      "method": "ambient",
+      "seed": 50241
+    },
+    {
+      "method": "tangent",
+      "seed": 50341
+    },
+    {
+      "method": "WE1D",
+      "seed": 50441
+    },
+    {
+      "method": "unstratified",
+      "seed": 50042
+    },
+    {
+      "method": "random",
+      "seed": 50142
+    },
+    {
+      "method": "ambient",
+      "seed": 50242
+    },
+    {
+      "method": "tangent",
+      "seed": 50342
+    },
+    {
+      "method": "WE1D",
+      "seed": 50442
+    },
+    {
+      "method": "REVO",
+      "seed": 50542
+    },
+    {
+      "method": "random",
+      "seed": 50143
+    },
+    {
+      "method": "ambient",
+      "seed": 50243
+    },
+    {
+      "method": "tangent",
+      "seed": 50343
+    },
+    {
+      "method": "WE1D",
+      "seed": 50443
+    },
+    {
+      "method": "REVO",
+      "seed": 50543
+    },
+    {
+      "method": "unstratified",
+      "seed": 50043
+    },
+    {
+      "method": "ambient",
+      "seed": 50244
+    },
+    {
+      "method": "tangent",
+      "seed": 50344
+    },
+    {
+      "method": "WE1D",
+      "seed": 50444
+    },
+    {
+      "method": "REVO",
+      "seed": 50544
+    },
+    {
+      "method": "unstratified",
+      "seed": 50044
+    },
+    {
+      "method": "random",
+      "seed": 50144
+    },
+    {
+      "method": "tangent",
+      "seed": 50345
+    },
+    {
+      "method": "WE1D",
+      "seed": 50445
+    },
+    {
+      "method": "REVO",
+      "seed": 50545
+    },
+    {
+      "method": "unstratified",
+      "seed": 50045
+    },
+    {
+      "method": "random",
+      "seed": 50145
+    },
+    {
+      "method": "ambient",
+      "seed": 50245
+    },
+    {
+      "method": "WE1D",
+      "seed": 50446
+    },
+    {
+      "method": "REVO",
+      "seed": 50546
+    },
+    {
+      "method": "unstratified",
+      "seed": 50046
+    },
+    {
+      "method": "random",
+      "seed": 50146
+    },
+    {
+      "method": "ambient",
+      "seed": 50246
+    },
+    {
+      "method": "tangent",
+      "seed": 50346
+    },
+    {
+      "method": "REVO",
+      "seed": 50547
+    },
+    {
+      "method": "unstratified",
+      "seed": 50047
+    },
+    {
+      "method": "random",
+      "seed": 50147
+    },
+    {
+      "method": "ambient",
+      "seed": 50247
+    },
+    {
+      "method": "tangent",
+      "seed": 50347
+    },
+    {
+      "method": "WE1D",
+      "seed": 50447
+    },
+    {
+      "method": "unstratified",
+      "seed": 50048
+    },
+    {
+      "method": "random",
+      "seed": 50148
+    },
+    {
+      "method": "ambient",
+      "seed": 50248
+    },
+    {
+      "method": "tangent",
+      "seed": 50348
+    },
+    {
+      "method": "WE1D",
+      "seed": 50448
+    },
+    {
+      "method": "REVO",
+      "seed": 50548
+    },
+    {
+      "method": "random",
+      "seed": 50149
+    },
+    {
+      "method": "ambient",
+      "seed": 50249
+    },
+    {
+      "method": "tangent",
+      "seed": 50349
+    },
+    {
+      "method": "WE1D",
+      "seed": 50449
+    },
+    {
+      "method": "REVO",
+      "seed": 50549
+    },
+    {
+      "method": "unstratified",
+      "seed": 50049
+    },
+    {
+      "method": "ambient",
+      "seed": 50250
+    },
+    {
+      "method": "tangent",
+      "seed": 50350
+    },
+    {
+      "method": "WE1D",
+      "seed": 50450
+    },
+    {
+      "method": "REVO",
+      "seed": 50550
+    },
+    {
+      "method": "unstratified",
+      "seed": 50050
+    },
+    {
+      "method": "random",
+      "seed": 50150
+    },
+    {
+      "method": "tangent",
+      "seed": 50351
+    },
+    {
+      "method": "WE1D",
+      "seed": 50451
+    },
+    {
+      "method": "REVO",
+      "seed": 50551
+    },
+    {
+      "method": "unstratified",
+      "seed": 50051
+    },
+    {
+      "method": "random",
+      "seed": 50151
+    },
+    {
+      "method": "ambient",
+      "seed": 50251
+    },
+    {
+      "method": "WE1D",
+      "seed": 50452
+    },
+    {
+      "method": "REVO",
+      "seed": 50552
+    },
+    {
+      "method": "unstratified",
+      "seed": 50052
+    },
+    {
+      "method": "random",
+      "seed": 50152
+    },
+    {
+      "method": "ambient",
+      "seed": 50252
+    },
+    {
+      "method": "tangent",
+      "seed": 50352
+    },
+    {
+      "method": "REVO",
+      "seed": 50553
+    },
+    {
+      "method": "unstratified",
+      "seed": 50053
+    },
+    {
+      "method": "random",
+      "seed": 50153
+    },
+    {
+      "method": "ambient",
+      "seed": 50253
+    },
+    {
+      "method": "tangent",
+      "seed": 50353
+    },
+    {
+      "method": "WE1D",
+      "seed": 50453
+    },
+    {
+      "method": "unstratified",
+      "seed": 50054
+    },
+    {
+      "method": "random",
+      "seed": 50154
+    },
+    {
+      "method": "ambient",
+      "seed": 50254
+    },
+    {
+      "method": "tangent",
+      "seed": 50354
+    },
+    {
+      "method": "WE1D",
+      "seed": 50454
+    },
+    {
+      "method": "REVO",
+      "seed": 50554
+    },
+    {
+      "method": "random",
+      "seed": 50155
+    },
+    {
+      "method": "ambient",
+      "seed": 50255
+    },
+    {
+      "method": "tangent",
+      "seed": 50355
+    },
+    {
+      "method": "WE1D",
+      "seed": 50455
+    },
+    {
+      "method": "REVO",
+      "seed": 50555
+    },
+    {
+      "method": "unstratified",
+      "seed": 50055
+    },
+    {
+      "method": "ambient",
+      "seed": 50256
+    },
+    {
+      "method": "tangent",
+      "seed": 50356
+    },
+    {
+      "method": "WE1D",
+      "seed": 50456
+    },
+    {
+      "method": "REVO",
+      "seed": 50556
+    },
+    {
+      "method": "unstratified",
+      "seed": 50056
+    },
+    {
+      "method": "random",
+      "seed": 50156
+    },
+    {
+      "method": "tangent",
+      "seed": 50357
+    },
+    {
+      "method": "WE1D",
+      "seed": 50457
+    },
+    {
+      "method": "REVO",
+      "seed": 50557
+    },
+    {
+      "method": "unstratified",
+      "seed": 50057
+    },
+    {
+      "method": "random",
+      "seed": 50157
+    },
+    {
+      "method": "ambient",
+      "seed": 50257
+    },
+    {
+      "method": "WE1D",
+      "seed": 50458
+    },
+    {
+      "method": "REVO",
+      "seed": 50558
+    },
+    {
+      "method": "unstratified",
+      "seed": 50058
+    },
+    {
+      "method": "random",
+      "seed": 50158
+    },
+    {
+      "method": "ambient",
+      "seed": 50258
+    },
+    {
+      "method": "tangent",
+      "seed": 50358
+    },
+    {
+      "method": "REVO",
+      "seed": 50559
+    },
+    {
+      "method": "unstratified",
+      "seed": 50059
+    },
+    {
+      "method": "random",
+      "seed": 50159
+    },
+    {
+      "method": "ambient",
+      "seed": 50259
+    },
+    {
+      "method": "tangent",
+      "seed": 50359
+    },
+    {
+      "method": "WE1D",
+      "seed": 50459
+    },
+    {
+      "method": "unstratified",
+      "seed": 50060
+    },
+    {
+      "method": "random",
+      "seed": 50160
+    },
+    {
+      "method": "ambient",
+      "seed": 50260
+    },
+    {
+      "method": "tangent",
+      "seed": 50360
+    },
+    {
+      "method": "WE1D",
+      "seed": 50460
+    },
+    {
+      "method": "REVO",
+      "seed": 50560
+    },
+    {
+      "method": "random",
+      "seed": 50161
+    },
+    {
+      "method": "ambient",
+      "seed": 50261
+    },
+    {
+      "method": "tangent",
+      "seed": 50361
+    },
+    {
+      "method": "WE1D",
+      "seed": 50461
+    },
+    {
+      "method": "REVO",
+      "seed": 50561
+    },
+    {
+      "method": "unstratified",
+      "seed": 50061
+    },
+    {
+      "method": "ambient",
+      "seed": 50262
+    },
+    {
+      "method": "tangent",
+      "seed": 50362
+    },
+    {
+      "method": "WE1D",
+      "seed": 50462
+    },
+    {
+      "method": "REVO",
+      "seed": 50562
+    },
+    {
+      "method": "unstratified",
+      "seed": 50062
+    },
+    {
+      "method": "random",
+      "seed": 50162
+    },
+    {
+      "method": "tangent",
+      "seed": 50363
+    },
+    {
+      "method": "WE1D",
+      "seed": 50463
+    },
+    {
+      "method": "REVO",
+      "seed": 50563
+    },
+    {
+      "method": "unstratified",
+      "seed": 50063
+    },
+    {
+      "method": "random",
+      "seed": 50163
+    },
+    {
+      "method": "ambient",
+      "seed": 50263
+    }
+  ],
+  "per_row_deadline_control": "Also use an external process timeout; checks between rows.",
+  "max_seconds": 1198.0
+}

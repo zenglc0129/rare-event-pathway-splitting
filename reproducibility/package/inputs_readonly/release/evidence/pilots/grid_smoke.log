@@ -1,0 +1,5 @@
+off-design fixture D=.45 delta=0 x_b=-.43 grid=45 eta=0
+statuses ['launch_identity', 'solved', 'solved', 'solved', 'solved', 'solved', 'solved', 'saturated_identity', 'saturated_identity', 'terminal_identity']
+max normalizer rel. error 1.1102230246251565e-15
+max scaled linear backward residual 1.9963663960834475e-16
+PASS: diagnostic invariance, statuses and adverse-case checks.

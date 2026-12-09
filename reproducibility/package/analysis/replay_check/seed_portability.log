@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "Z:\PRL\prl1\JCP_REVISION_20261208_2018\reproducibility\analysis\t05_seed_audit.py", line 47, in <module>
+    print(json.dumps(audit(Path(__file__).resolve().parents[1]), indent=2))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Z:\PRL\prl1\JCP_REVISION_20261208_2018\reproducibility\analysis\t05_seed_audit.py", line 33, in audit
+    assert receipt["original"]["n_seed_ids"] == reg["historical_seed_fields_distinct"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+rc=1

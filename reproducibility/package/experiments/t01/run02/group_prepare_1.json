@@ -1,0 +1,11 @@
+{
+  "phase": "prepare",
+  "width": 1,
+  "peak_tree_rss_bytes": 725377024,
+  "available_before": 5992435712,
+  "end_to_end_s": 11.328000000001339,
+  "setup_s": 11.328000000001339,
+  "process_exit_codes": [
+    0
+  ]
+}

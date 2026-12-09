@@ -1,0 +1,6 @@
+budget 1 root setup 1 surrogate optimum None
+budget 2 root setup 1 surrogate optimum 1.0
+budget 6 root setup 1 surrogate optimum 5.0
+budget 100 root setup 1 surrogate optimum 22.360679774997898
+budget 100 root setup 0.0001 surrogate optimum 1.0
+coefficient ratio 500 raw Kish threshold 99.8577424517997 attainable real value 99.91044326062922

@@ -1,0 +1,589 @@
+{
+  "time_utc": "2026-12-08T11:28:54.908384+00:00",
+  "documents": {
+    "main_jcp_revised": {
+      "original": [
+        {
+          "name": "IHAIZV+LMRoman12-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3440
+        },
+        {
+          "name": "BZIVMZ+LMRoman10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 10836
+        },
+        {
+          "name": "DDIEWW+CMSY8",
+          "type": "Type1",
+          "embedded_bytes": 1278
+        },
+        {
+          "name": "IXFAWU+LMRoman9-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4670
+        },
+        {
+          "name": "TQTHRL+LMRoman10-Bold-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4849
+        },
+        {
+          "name": "YEUUOC+LMRoman10-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 7854
+        },
+        {
+          "name": "FKPJSN+CMSY6",
+          "type": "Type1",
+          "embedded_bytes": 614
+        },
+        {
+          "name": "AKHCZK+LMRoman9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 8437
+        },
+        {
+          "name": "VDVGTR+LMMono9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 1854
+        },
+        {
+          "name": "PVTTLK+CMMI10",
+          "type": "Type1",
+          "embedded_bytes": 10554
+        },
+        {
+          "name": "JAGKKY+CMR10",
+          "type": "Type1",
+          "embedded_bytes": 5314
+        },
+        {
+          "name": "NOMARO+CMR8",
+          "type": "Type1",
+          "embedded_bytes": 3545
+        },
+        {
+          "name": "KPXLOM+CMSY10",
+          "type": "Type1",
+          "embedded_bytes": 2703
+        },
+        {
+          "name": "UTACNV+MSBM10",
+          "type": "Type1",
+          "embedded_bytes": 939
+        },
+        {
+          "name": "FZDNHS+CMMI8",
+          "type": "Type1",
+          "embedded_bytes": 6377
+        },
+        {
+          "name": "DZGKAF+CMMI6",
+          "type": "Type1",
+          "embedded_bytes": 920
+        },
+        {
+          "name": "GJMHKB+CMEX10",
+          "type": "Type1",
+          "embedded_bytes": 3014
+        },
+        {
+          "name": "NITCSQ+CMBX10",
+          "type": "Type1",
+          "embedded_bytes": 511
+        },
+        {
+          "name": "UBBQTN+CMR6",
+          "type": "Type1",
+          "embedded_bytes": 466
+        },
+        {
+          "name": "HHCSKV+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 41
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 1
+        },
+        {
+          "name": "LPOGEQ+CMR9",
+          "type": "Type1",
+          "embedded_bytes": 1230
+        },
+        {
+          "name": "GQYLQL+CMMI9",
+          "type": "Type1",
+          "embedded_bytes": 1437
+        },
+        {
+          "name": "WXMALW+CMSY9",
+          "type": "Type1",
+          "embedded_bytes": 449
+        },
+        {
+          "name": "XKCNTN+CMR7",
+          "type": "Type1",
+          "embedded_bytes": 350
+        },
+        {
+          "name": "FQKDJB+DejaVuSans-Bold",
+          "type": "Type0",
+          "embedded_bytes": 8932
+        },
+        {
+          "name": "CEVKTA+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 93784
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 53592
+        },
+        {
+          "name": "CAFSZL+LMMono10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4694
+        }
+      ],
+      "rebuilt": [
+        {
+          "name": "IHAIZV+LMRoman12-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3440
+        },
+        {
+          "name": "BZIVMZ+LMRoman10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 10836
+        },
+        {
+          "name": "DDIEWW+CMSY8",
+          "type": "Type1",
+          "embedded_bytes": 1278
+        },
+        {
+          "name": "IXFAWU+LMRoman9-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4670
+        },
+        {
+          "name": "TQTHRL+LMRoman10-Bold-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4849
+        },
+        {
+          "name": "YEUUOC+LMRoman10-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 7854
+        },
+        {
+          "name": "FKPJSN+CMSY6",
+          "type": "Type1",
+          "embedded_bytes": 614
+        },
+        {
+          "name": "AKHCZK+LMRoman9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 8437
+        },
+        {
+          "name": "VDVGTR+LMMono9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 1854
+        },
+        {
+          "name": "PVTTLK+CMMI10",
+          "type": "Type1",
+          "embedded_bytes": 10554
+        },
+        {
+          "name": "JAGKKY+CMR10",
+          "type": "Type1",
+          "embedded_bytes": 5314
+        },
+        {
+          "name": "NOMARO+CMR8",
+          "type": "Type1",
+          "embedded_bytes": 3545
+        },
+        {
+          "name": "KPXLOM+CMSY10",
+          "type": "Type1",
+          "embedded_bytes": 2703
+        },
+        {
+          "name": "UTACNV+MSBM10",
+          "type": "Type1",
+          "embedded_bytes": 939
+        },
+        {
+          "name": "FZDNHS+CMMI8",
+          "type": "Type1",
+          "embedded_bytes": 6377
+        },
+        {
+          "name": "DZGKAF+CMMI6",
+          "type": "Type1",
+          "embedded_bytes": 920
+        },
+        {
+          "name": "GJMHKB+CMEX10",
+          "type": "Type1",
+          "embedded_bytes": 3014
+        },
+        {
+          "name": "NITCSQ+CMBX10",
+          "type": "Type1",
+          "embedded_bytes": 511
+        },
+        {
+          "name": "UBBQTN+CMR6",
+          "type": "Type1",
+          "embedded_bytes": 466
+        },
+        {
+          "name": "HHCSKV+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 41
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 1
+        },
+        {
+          "name": "LPOGEQ+CMR9",
+          "type": "Type1",
+          "embedded_bytes": 1230
+        },
+        {
+          "name": "GQYLQL+CMMI9",
+          "type": "Type1",
+          "embedded_bytes": 1437
+        },
+        {
+          "name": "WXMALW+CMSY9",
+          "type": "Type1",
+          "embedded_bytes": 449
+        },
+        {
+          "name": "XKCNTN+CMR7",
+          "type": "Type1",
+          "embedded_bytes": 350
+        },
+        {
+          "name": "FQKDJB+DejaVuSans-Bold",
+          "type": "Type0",
+          "embedded_bytes": 8932
+        },
+        {
+          "name": "CEVKTA+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 93784
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 53592
+        },
+        {
+          "name": "CAFSZL+LMMono10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4694
+        }
+      ]
+    },
+    "supplement_jcp_revised": {
+      "original": [
+        {
+          "name": "IHAIZV+LMRoman12-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3065
+        },
+        {
+          "name": "BZIVMZ+LMRoman10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 9815
+        },
+        {
+          "name": "IXFAWU+LMRoman9-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4600
+        },
+        {
+          "name": "TQTHRL+LMRoman10-Bold-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4973
+        },
+        {
+          "name": "CAFSZL+CMMI10",
+          "type": "Type1",
+          "embedded_bytes": 11888
+        },
+        {
+          "name": "DDIEWW+CMSY10",
+          "type": "Type1",
+          "embedded_bytes": 2969
+        },
+        {
+          "name": "FKPJSN+CMR10",
+          "type": "Type1",
+          "embedded_bytes": 5678
+        },
+        {
+          "name": "PVTTLK+CMMI8",
+          "type": "Type1",
+          "embedded_bytes": 7454
+        },
+        {
+          "name": "JAGKKY+MSBM10",
+          "type": "Type1",
+          "embedded_bytes": 1010
+        },
+        {
+          "name": "NOMARO+CMEX10",
+          "type": "Type1",
+          "embedded_bytes": 2209
+        },
+        {
+          "name": "KPXLOM+CMBX10",
+          "type": "Type1",
+          "embedded_bytes": 620
+        },
+        {
+          "name": "UTACNV+CMSY8",
+          "type": "Type1",
+          "embedded_bytes": 1823
+        },
+        {
+          "name": "FZDNHS+CMR6",
+          "type": "Type1",
+          "embedded_bytes": 1044
+        },
+        {
+          "name": "DZGKAF+CMMI6",
+          "type": "Type1",
+          "embedded_bytes": 1463
+        },
+        {
+          "name": "GJMHKB+CMR8",
+          "type": "Type1",
+          "embedded_bytes": 4881
+        },
+        {
+          "name": "YEUUOC+LMRoman10-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 7901
+        },
+        {
+          "name": "AKHCZK+LMRoman9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4223
+        },
+        {
+          "name": "NITCSQ+CMMI9",
+          "type": "Type1",
+          "embedded_bytes": 1467
+        },
+        {
+          "name": "UBBQTN+CMR9",
+          "type": "Type1",
+          "embedded_bytes": 1885
+        },
+        {
+          "name": "LPOGEQ+CMSY6",
+          "type": "Type1",
+          "embedded_bytes": 353
+        },
+        {
+          "name": "GQYLQL+CMSY9",
+          "type": "Type1",
+          "embedded_bytes": 323
+        },
+        {
+          "name": "VDVGTR+LMMono10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3089
+        }
+      ],
+      "rebuilt": [
+        {
+          "name": "IHAIZV+LMRoman12-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3065
+        },
+        {
+          "name": "BZIVMZ+LMRoman10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 9815
+        },
+        {
+          "name": "IXFAWU+LMRoman9-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4600
+        },
+        {
+          "name": "TQTHRL+LMRoman10-Bold-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4973
+        },
+        {
+          "name": "CAFSZL+CMMI10",
+          "type": "Type1",
+          "embedded_bytes": 11888
+        },
+        {
+          "name": "DDIEWW+CMSY10",
+          "type": "Type1",
+          "embedded_bytes": 2969
+        },
+        {
+          "name": "FKPJSN+CMR10",
+          "type": "Type1",
+          "embedded_bytes": 5678
+        },
+        {
+          "name": "PVTTLK+CMMI8",
+          "type": "Type1",
+          "embedded_bytes": 7454
+        },
+        {
+          "name": "JAGKKY+MSBM10",
+          "type": "Type1",
+          "embedded_bytes": 1010
+        },
+        {
+          "name": "NOMARO+CMEX10",
+          "type": "Type1",
+          "embedded_bytes": 2209
+        },
+        {
+          "name": "KPXLOM+CMBX10",
+          "type": "Type1",
+          "embedded_bytes": 620
+        },
+        {
+          "name": "UTACNV+CMSY8",
+          "type": "Type1",
+          "embedded_bytes": 1823
+        },
+        {
+          "name": "FZDNHS+CMR6",
+          "type": "Type1",
+          "embedded_bytes": 1044
+        },
+        {
+          "name": "DZGKAF+CMMI6",
+          "type": "Type1",
+          "embedded_bytes": 1463
+        },
+        {
+          "name": "GJMHKB+CMR8",
+          "type": "Type1",
+          "embedded_bytes": 4881
+        },
+        {
+          "name": "YEUUOC+LMRoman10-Italic-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 7901
+        },
+        {
+          "name": "AKHCZK+LMRoman9-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 4223
+        },
+        {
+          "name": "NITCSQ+CMMI9",
+          "type": "Type1",
+          "embedded_bytes": 1467
+        },
+        {
+          "name": "UBBQTN+CMR9",
+          "type": "Type1",
+          "embedded_bytes": 1885
+        },
+        {
+          "name": "LPOGEQ+CMSY6",
+          "type": "Type1",
+          "embedded_bytes": 353
+        },
+        {
+          "name": "GQYLQL+CMSY9",
+          "type": "Type1",
+          "embedded_bytes": 323
+        },
+        {
+          "name": "VDVGTR+LMMono10-Regular-Identity-H",
+          "type": "Type0",
+          "embedded_bytes": 3089
+        }
+      ]
+    },
+    "reference": {
+      "original": [
+        {
+          "name": "HHCSKV+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 41
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 1
+        }
+      ],
+      "rebuilt": [
+        {
+          "name": "HHCSKV+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 41
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type3",
+          "glyph_streams": 1
+        }
+      ]
+    },
+    "confirmed_evidence": {
+      "original": [
+        {
+          "name": "FQKDJB+DejaVuSans-Bold",
+          "type": "Type0",
+          "embedded_bytes": 8932
+        },
+        {
+          "name": "CEVKTA+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 93784
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 53592
+        }
+      ],
+      "rebuilt": [
+        {
+          "name": "FQKDJB+DejaVuSans-Bold",
+          "type": "Type0",
+          "embedded_bytes": 8932
+        },
+        {
+          "name": "CEVKTA+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 93784
+        },
+        {
+          "name": "GXDUII+DejaVuSans",
+          "type": "Type0",
+          "embedded_bytes": 53592
+        }
+      ]
+    }
+  }
+}

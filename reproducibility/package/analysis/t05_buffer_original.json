@@ -1,0 +1,70 @@
+{
+  "variant": "original",
+  "source": "Z:\\PRL\\prl1\\src\\erebus\\algorithms\\base.py",
+  "source_sha256": "57667b4c3eb06b598eaf605c440f37e1473ada1746770011b86d440e9108e0d0",
+  "driver_sha256": "ef4ce2e14ac2205cbdf961ec02d2eca9f1126d5b59180cbd34715c32f27edc72",
+  "jit_disabled": "1",
+  "seed_ids": [
+    1861,
+    1862
+  ],
+  "predecessor": [
+    -0.5541604253220102,
+    -0.19513575163556607
+  ],
+  "after_predecessor": [
+    -0.5531712856476136,
+    -0.19727750635578395
+  ],
+  "fresh": [
+    -0.5419264124430164,
+    -0.1956513589048689
+  ],
+  "fresh_duplicate": [
+    -0.5419264124430164,
+    -0.1956513589048689
+  ],
+  "force_evaluations": 4,
+  "rows": {
+    "AMS_q": {
+      "file_sha256": "c26567090e1646462fd87518b7196830ca8f984f5722999d7286ddd732980e94",
+      "n": 80,
+      "miss": 25,
+      "mean_p": 7.069833988442678e-05,
+      "mean_w": 0.028203124999999996,
+      "mean_j": 2.010142501031427e-06,
+      "mean_force": 3639890.75,
+      "var_w": 0.0013785539458069616
+    },
+    "IOWS_q": {
+      "file_sha256": "aa4cc7b77c6fd8bacf7229404502dac64c5ddd3b100b71d8fb05850dfc98bdd4",
+      "n": 80,
+      "miss": 4,
+      "mean_p": 7.319279864572651e-05,
+      "mean_w": 0.03200184090433077,
+      "mean_j": 2.2830790467024815e-06,
+      "mean_force": 3608191.55,
+      "var_w": 0.0005964196779050467
+    },
+    "AMS_qtilde": {
+      "file_sha256": "a33cebea659d94f037351ad94b00aceded2dc7a7a70eaf9fdacafffcc76ccba9",
+      "n": 80,
+      "miss": 19,
+      "mean_p": 7.237553029480798e-05,
+      "mean_w": 0.030945121951219512,
+      "mean_j": 2.1802470790453655e-06,
+      "mean_force": 3576401.475,
+      "var_w": 0.001071897190490892
+    },
+    "IOWS_qtilde": {
+      "file_sha256": "0f148c0fd33048e189e572750ce233393cdb99152a6d2cfca610140081b9bdf7",
+      "n": 80,
+      "miss": 3,
+      "mean_p": 7.035668753171387e-05,
+      "mean_w": 0.03247425359278433,
+      "mean_j": 2.4600459042027935e-06,
+      "mean_force": 3707854.0375,
+      "var_w": 0.0005622717398571129
+    }
+  }
+}

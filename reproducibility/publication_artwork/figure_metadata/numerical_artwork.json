@@ -1,0 +1,83 @@
+{
+  "matplotlib": "3.11.0",
+  "numpy": "2.4.4",
+  "script_sha256": "899c5ba1171e6b7b0e87d3849057c00d843ccdaccb2af762a94278caec341c34",
+  "figures": {
+    "diffusion_prediction": {
+      "size_inches": [
+        6.1,
+        2.72
+      ],
+      "datasets": {
+        "profiles.csv": "5c5597e9d0d5d97f0bb3cddd338132ba0ac5fdd9d314f56dcc76ea12b69b7d5b",
+        "estimators.csv": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118"
+      },
+      "outputs_sha256": {
+        "diffusion_prediction.pdf": "a28224b9fd15d1168fe204ed5623d01776f54b833fd0907d59cb863c155e838c",
+        "diffusion_prediction.svg": "e3a9c3a5b4fce1d3073b4bae988cec4eb135893e30abca8dea1f42a678b4883b",
+        "diffusion_prediction.png": "90f625505d17dccdc0283eb38e55d7d732be4f6e034e08c3b3062e1abdb2d073"
+      }
+    },
+    "diffusion_budget_grid": {
+      "size_inches": [
+        6.1,
+        2.72
+      ],
+      "datasets": {
+        "estimators.csv": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118",
+        "decisions.csv": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa",
+        "discrete_reference.csv": "3666b29542056678c1db56c95be395f8d5af8e08b6fd006d7ed87e323023129c"
+      },
+      "outputs_sha256": {
+        "diffusion_budget_grid.pdf": "8a158bcdc820cf9d00756c12969f9e59c7576c9898c513ebcfc5151ea097b7ff",
+        "diffusion_budget_grid.svg": "f3355b2d22e9a15bf9887169e8983148affa690a79e48673f691625a1c122fdf",
+        "diffusion_budget_grid.png": "079a4aa1fa0df8de6d54526c020ea9823af6e7f66b314413fdf1ef4cdcd11376"
+      }
+    },
+    "reference": {
+      "size_inches": [
+        6.1,
+        3.12
+      ],
+      "datasets": {
+        "reference_fields.npz": "6680ac1e5a71ddc56a644f3054a2415b60a54e1d23731a89d022f16124359088"
+      },
+      "outputs_sha256": {
+        "reference.pdf": "814e0a0eac0a634699db67561ffa15a3d3c196c6bb709c743b1548edfea1ffd1",
+        "reference.svg": "7971031821c3fccc712f6842d31653efab9249c0aa8ca3c3973b12fa972dc79b",
+        "reference.png": "916d3e12d38b6f452f90370ca813ed52671d80816b067497a690e1e3b7d7ef64"
+      }
+    },
+    "confirmed_evidence": {
+      "size_inches": [
+        6.1,
+        3.72
+      ],
+      "datasets": {
+        "levels.csv": "9b627021a5bf60664bfb992b96b22dd96a44ca010e067fe07556dfc0596a2b03",
+        "arm_summary.json": "6527862c6bc16c0ce609686eb7a6863e8d1e5b82126f8892441f18e01a05a4ca",
+        "e2_8d_summary.json": "d6ae074ca438093ba3a6178a10cfdc8085f44694ef2a35d011701a06461129bf"
+      },
+      "outputs_sha256": {
+        "confirmed_evidence.pdf": "6931fbd0144c8400024a2b868c72821c44fbf669116daaf45749d6d1a69b63d4",
+        "confirmed_evidence.svg": "36d1d1a6c1ffb3c1e1b6e938f604285c6845766443f562f4924e4a3a4df47c51",
+        "confirmed_evidence.png": "57b1fac4140ac207538d17d618c6d96970beabb95cd50e0c5e824ae90a3f2aa9"
+      }
+    },
+    "cost_rmse": {
+      "size_inches": [
+        6.1,
+        2.72
+      ],
+      "datasets": {
+        "cost_rmse.csv": "7d50ebab8c21df3cb304d050d624a79e6f92a5384348f60738293d3ffcc38bd7",
+        "costs.csv": "7075e1bbb97c475772412dd007039ac6c65381367a5b28707946859138f4c383"
+      },
+      "outputs_sha256": {
+        "cost_rmse.pdf": "6b8beabbd28257b1257d2ff75c93d970b9b714f8053f384c7cdbe034182be78e",
+        "cost_rmse.svg": "3a5589b254d5606e2de826eb920297725b78ac16e89fe0121290fe6761f9cb59",
+        "cost_rmse.png": "d12baf55f8a25ea3ff3c44a1d23be16c65ca338905d078964da72b3530901b37"
+      }
+    }
+  }
+}

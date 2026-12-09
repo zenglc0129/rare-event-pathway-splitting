@@ -1,0 +1,84 @@
+{
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "numba": "0.68.1",
+    "torch": "2.11.0+cu130",
+    "psutil": "7.2.2",
+    "matplotlib": "3.11.0"
+  },
+  "tables": {
+    "cells.csv": {
+      "bytes_equal": true,
+      "old_sha256": "5ec0a1339d1aaf13601a7e8ed48f3b8295b43d66120e0c9ca24de883f77fa2cd",
+      "new_sha256": "5ec0a1339d1aaf13601a7e8ed48f3b8295b43d66120e0c9ca24de883f77fa2cd",
+      "rows": 44,
+      "cell_values_exact": true
+    },
+    "decisions.csv": {
+      "bytes_equal": true,
+      "old_sha256": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa",
+      "new_sha256": "cc203ddc1b645387e349f414a340babf92ed0794e812f3752bde8e060459fefa",
+      "rows": 6,
+      "cell_values_exact": true
+    },
+    "estimators.csv": {
+      "bytes_equal": true,
+      "old_sha256": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118",
+      "new_sha256": "82d077793fb366716ac58dba6636a70841d6ae5a50727ff132c13d8637eba118",
+      "rows": 180,
+      "cell_values_exact": true
+    },
+    "grid_steps.csv": {
+      "bytes_equal": false,
+      "old_sha256": "da1a6458c5256798a27664b04aac2bbdea8c5c6d490f15318fa9916e7e5b6d20",
+      "new_sha256": "5f21e2234aee6ed73be716f00d66b77b9a2f37b8fba63ef19c0980862826b264",
+      "rows": 60,
+      "cell_values_exact": true
+    },
+    "incomplete.csv": {
+      "bytes_equal": true,
+      "old_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "new_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "rows": 0,
+      "cell_values_exact": true
+    },
+    "receipt.json": {
+      "bytes_equal": true,
+      "old_sha256": "9bedbc54700fafbafc843aa5723ba3e4e48306051192fd0f02992c9ef58fb3f4",
+      "new_sha256": "9bedbc54700fafbafc843aa5723ba3e4e48306051192fd0f02992c9ef58fb3f4",
+      "json_exact": true
+    }
+  },
+  "figures": {
+    "diffusion_budget_grid.pdf": "69b9cfa203546f180a3dca5617e0f4f0cd0891fb705db0b1cc91256e20739996",
+    "diffusion_budget_grid.png": "9cb7c2dcdfb7112afa87afeb83f3d1ff38693680f5ee66da6542a77701e0964c",
+    "diffusion_prediction.pdf": "7f4fc46117e878936fc893efdca99327003c6e7474001a76e80aa443eedc98cb",
+    "diffusion_prediction.png": "74fe5f892bd68f49dc249eec3c1fbd695880b580312a44496eeb48c517676090"
+  },
+  "buffers": {
+    "original": {
+      "changed_fields": [
+        "source"
+      ],
+      "loaded_from": "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\reproducibility\\historical_original\\src\\erebus\\algorithms\\base.py",
+      "numeric_values_exact": true
+    },
+    "revised": {
+      "changed_fields": [
+        "source"
+      ],
+      "loaded_from": "Z:\\PRL\\prl1\\JCP_REVISION_20261208_2018\\reproducibility\\inputs_readonly\\release\\src\\erebus\\algorithms\\base.py",
+      "numeric_values_exact": true
+    }
+  },
+  "package": {
+    "manifest": "2a03695ca78336ab9788b5bb3fb5d2882bf872b64bbebf4380fae6dc6ad44cd5",
+    "count": 2039,
+    "missing": [],
+    "extra": [],
+    "changed": [
+      "README.md"
+    ]
+  }
+}

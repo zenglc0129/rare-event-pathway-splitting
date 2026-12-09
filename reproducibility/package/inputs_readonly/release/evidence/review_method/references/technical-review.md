@@ -1,0 +1,13 @@
+# Technical review by claim type
+
+| Claim under review | Discriminating question | Minimal useful evidence |
+|---|---|---|
+| New theory | Which result survives after putting the closest theorem under matching assumptions, observable and limit order? | An identified prior result, the additional statement and the proof step that yields it. Check boundary cases, quantifiers, joint limits and equality cases. |
+| Numerical method | Which operations in the implementation realize each hypothesis? | Follow an ordinary caller through preprocessing, updates, rounding, stopping and the reported diagnostic. Mark idealizations. Distinguish exact invariants, expectation identities and finite-precision behavior. |
+| Increased accuracy or efficiency | Are the estimand, horizon, boundaries, error target and charged work comparable? | A matched reference, error versus cost and the measured cost unit. Include setup, discretization and statistical uncertainty where relevant. If the comparator estimates a different quantity, state what can still be concluded. |
+| Verification or validation | Does the test establish numerical correctness, accuracy for the chosen physical problem, or both? | Use an exact or manufactured solution, a refinement study, an independent solver or physical observations according to the claim. Check the norm, resolution, applicable regime and evidence of convergence. |
+| Stochastic result | Could selection, shared randomness or incomplete paths explain the reported difference? | Identify the independent sampling unit, eligible denominator, conditioning and unresolved cases. Examine uncertainty in the effect, seed or pairing policy and treatment of missing or censored data. |
+| Robustness | Is the claimed mechanism distinguishable from parameter changes or numerical artifacts? | One targeted perturbation or ablation with other inputs held fixed, and the hardest documented case. Discuss counterexamples at their actual scope. |
+| Reproducibility | Can another group reconstruct the reported comparison from the available inputs? | Trace a table cell or figure point to parameters, raw observations, aggregation and software version. Report which artifacts were actually executed and what remains inaccessible. |
+
+Choose checks that could change the recommendation. For a proof, a finite simulation can reveal a counterexample or a coding discrepancy. A successful simulation establishes agreement only for the tested setting. For a revision, distinguish a repaired derivation, a withdrawn claim and an unresolved objection. All three require tracing the effect through the paper.

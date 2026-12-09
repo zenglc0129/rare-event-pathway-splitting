@@ -1,0 +1,16 @@
+document,source_file,line,citation_key,present_in_frozen_bib
+main,main_jcp_revised.tex,30,e2006towards,True
+main,main_jcp_revised.tex,30,metzner2009transition,True
+main,main_jcp_revised.tex,30,cerou2007adaptive,True
+main,main_jcp_revised.tex,30,brehier2015analysis,True
+main,main_jcp_revised.tex,30,cerou2019asymptotic,True
+main,main_jcp_revised.tex,32,rolland2015statistical,True
+main,main_jcp_revised.tex,32,cerou2019asymptotic,True
+main,main_jcp_revised.tex,32,lee2018genealogy,True
+main,main_jcp_revised.tex,34,huber1996weighted,True
+main,main_jcp_revised.tex,34,zhang2010weighted,True
+main,main_jcp_revised.tex,34,donyapour2019revo,True
+main,sections/s2_article.tex,119,cerou2019asymptotic,True
+main,sections/s4_article.tex,10,elvira2022rethinking,True
+supplement,sections/s3_supplement.tex,253,spitzer1957wiener,True
+supplement,sections/s3_supplement.tex,253,siegmund1979corrected,True

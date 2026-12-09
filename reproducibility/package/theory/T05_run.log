@@ -1,0 +1,12 @@
+start_utc=2026-12-08T12:35:49.2648478+00:00
+command=jcp_revision/.runtime/Scripts/python.exe -B JCP_REVISION_20261208_2018/theory/strip_reference.py --output JCP_REVISION_20261208_2018/theory/T05_reference
+0.125 0.25 0.0 w 0.5 Np,Nw 35 70 strict bounds True order_shift 9.092726571680032e-14
+Traceback (most recent call last):
+  File "Z:\PRL\prl1\JCP_REVISION_20261208_2018\theory\strip_reference.py", line 181, in <module>
+    main()
+  File "Z:\PRL\prl1\JCP_REVISION_20261208_2018\theory\strip_reference.py", line 160, in main
+    assert change<1e-6
+           ^^^^^^^^^^^
+AssertionError
+exit=1
+end_utc=2026-12-08T12:35:55.0055167+00:00

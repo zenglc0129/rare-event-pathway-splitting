@@ -1,0 +1,37 @@
+{
+  "original": {
+    "n_json": 265,
+    "n_seed_ids": 3697,
+    "input_index_sha256": "fed21c59f596153f5f68c54874482571fc88463c929fbaffda7fc259902fe57d"
+  },
+  "archived": {
+    "n_json": 265,
+    "n_seed_ids": 3697,
+    "input_index_sha256": "fed21c59f596153f5f68c54874482571fc88463c929fbaffda7fc259902fe57d"
+  },
+  "L1": {
+    "min": 58000,
+    "max": 84623,
+    "overlap": []
+  },
+  "L2": {
+    "min": 84624,
+    "max": 98447,
+    "overlap": []
+  },
+  "spare": {
+    "min": 98448,
+    "max": 98999,
+    "overlap": []
+  },
+  "reference": {
+    "min": 99000,
+    "max": 99899,
+    "overlap": []
+  },
+  "analysis": {
+    "min": 99900,
+    "max": 99949,
+    "overlap": []
+  }
+}

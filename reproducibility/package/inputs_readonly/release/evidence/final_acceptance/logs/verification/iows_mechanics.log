@@ -1,0 +1,6 @@
+start 2026-12-08T11:25:58.233711+00:00 numpy 2.4.4
+positive pair covariance 0.24
+default allocation [3, 4, 5] mass range 0.5913147354367226 0.9570655610990092 means mass/channel/ratio 0.75 0.25 0.3332019551630857
+clade, upper/lower clipping, post-clip inflation, infeasible target, absorption, clone/merge labels: pass
+one-step fresh-minus-reused coordinates [[0.0, 0.0]] default-cap returned active/hit 0 0
+end 2026-12-08T11:25:58.766210+00:00

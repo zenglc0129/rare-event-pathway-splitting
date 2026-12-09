@@ -1,0 +1,38 @@
+[
+  {
+    "name": "main_jcp_revised",
+    "command": [
+      "tectonic",
+      "--only-cached",
+      "--keep-logs",
+      "--keep-intermediates",
+      "-Z",
+      "search-path=E:/paper1_20261125_tex/latin-modern",
+      "main_jcp_revised.tex"
+    ],
+    "start_utc": "2026-12-08T11:25:34.174758+00:00",
+    "seconds": 3.062000000005355,
+    "exit_code": 0,
+    "unresolved": [],
+    "verified": true,
+    "pdf_sha256": "6a6eb864e170b3bbea11afa7932c3d628583b70e49e69e8843eb863709b43b90"
+  },
+  {
+    "name": "supplement_jcp_revised",
+    "command": [
+      "tectonic",
+      "--only-cached",
+      "--keep-logs",
+      "--keep-intermediates",
+      "-Z",
+      "search-path=E:/paper1_20261125_tex/latin-modern",
+      "supplement_jcp_revised.tex"
+    ],
+    "start_utc": "2026-12-08T11:25:37.235280+00:00",
+    "seconds": 2.7819999999992433,
+    "exit_code": 0,
+    "unresolved": [],
+    "verified": true,
+    "pdf_sha256": "55b7500275a9b355c1f2e9c665887dffff72e97bdab55a6afcfdc417696aeaf5"
+  }
+]

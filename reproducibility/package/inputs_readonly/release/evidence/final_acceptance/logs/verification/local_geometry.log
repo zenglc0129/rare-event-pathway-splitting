@@ -1,0 +1,11 @@
+UTC 2026-12-08T11:26:05.035224+00:00
+Python 3.12.10 NumPy 2.4.4 SciPy 1.17.1
+D=1e-03 Brownian Lambda*log(L)/L=0.6124564256 launch coefficient=0.398544529 quartic DT^2=0.01192927
+D=1e-08 Brownian Lambda*log(L)/L=0.6145236885 launch coefficient=0.3989422764 quartic DT^2=8.483037e-07
+D=1e-16 Brownian Lambda*log(L)/L=0.6251054935 launch coefficient=0.3989422804 quartic DT^2=3.393215e-14
+D=1e-32 Brownian Lambda*log(L)/L=0.630747321 launch coefficient=0.3989422804 quartic DT^2=1.357286e-29
+mu=0.5 K(z_b=1.2)=1.6430441141 far_scaled=0.999999125004
+mu=1.0 K(z_b=1.2)=2.92143063428 far_scaled=0.99999800001
+mu=2.0 K(z_b=1.2)=11.2039068209 far_scaled=0.999995000037
+uncoupled repeated bath eigenvalue: top rank 2
+PASS deterministic diagnostics; quartic path comparison is analytic.

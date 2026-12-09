@@ -1,0 +1,832 @@
+{"time": "2026-12-08T12:40:43.607658+00:00", "block": 0, "stage": "started", "count": 64, "rss": 108568576, "available": 10705829888}
+{"time": "2026-12-08T12:40:45.638864+00:00", "block": 0, "stage": "finished", "failed": 0, "sha256": "3b60d90ca869e63b1d73646f45a39dba3f35a61987222c35734f108305af3d50"}
+{"time": "2026-12-08T12:40:45.673239+00:00", "block": 64, "stage": "started", "count": 64, "rss": 332283904, "available": 10504495104}
+{"time": "2026-12-08T12:40:45.713858+00:00", "block": 64, "stage": "finished", "failed": 0, "sha256": "73dfb3366c1f57e84ce20357b2c2424fcc18fc54179fcc765d1a7c254b54df3c"}
+{"time": "2026-12-08T12:40:45.757752+00:00", "block": 128, "stage": "started", "count": 64, "rss": 332472320, "available": 10489348096}
+{"time": "2026-12-08T12:40:45.792444+00:00", "block": 128, "stage": "finished", "failed": 0, "sha256": "2ce63aefecede8febaee6292e132c28f39a6d419dfb71f25f138d6d86ee8c1d2"}
+{"time": "2026-12-08T12:40:45.831063+00:00", "block": 192, "stage": "started", "count": 64, "rss": 332578816, "available": 10472419328}
+{"time": "2026-12-08T12:40:45.866075+00:00", "block": 192, "stage": "finished", "failed": 0, "sha256": "e03a44e3fc3233a3e32bc7e64ddf763bebea4d993ce1d53bbf5d7059e054f0eb"}
+{"time": "2026-12-08T12:40:45.901152+00:00", "block": 256, "stage": "started", "count": 64, "rss": 332619776, "available": 10466332672}
+{"time": "2026-12-08T12:40:45.942152+00:00", "block": 256, "stage": "finished", "failed": 0, "sha256": "e3ef96f0bc947e48fe0e1e8abad5506244723734021d83aa8183cee7bcde2856"}
+{"time": "2026-12-08T12:40:45.977152+00:00", "block": 320, "stage": "started", "count": 64, "rss": 332677120, "available": 10468286464}
+{"time": "2026-12-08T12:40:46.010390+00:00", "block": 320, "stage": "finished", "failed": 0, "sha256": "ee36028b8f20db0536a7d0ed7dae0e1fd1aa1c1cc1b9f1419677656111b6a557"}
+{"time": "2026-12-08T12:40:46.056078+00:00", "block": 384, "stage": "started", "count": 64, "rss": 332685312, "available": 10466033664}
+{"time": "2026-12-08T12:40:46.106159+00:00", "block": 384, "stage": "finished", "failed": 0, "sha256": "1ad575e8171cfeb9dda99f10892687a5d8f6495c677c0b73753458df12c67698"}
+{"time": "2026-12-08T12:40:46.141326+00:00", "block": 448, "stage": "started", "count": 64, "rss": 332738560, "available": 10491621376}
+{"time": "2026-12-08T12:40:46.172324+00:00", "block": 448, "stage": "finished", "failed": 0, "sha256": "3ac648fb188a128705cf0e9c40338d6fc34cb7f2c0c6e09e8e5b93bc68222d5d"}
+{"time": "2026-12-08T12:40:46.206325+00:00", "block": 512, "stage": "started", "count": 64, "rss": 332742656, "available": 10498084864}
+{"time": "2026-12-08T12:40:46.250088+00:00", "block": 512, "stage": "finished", "failed": 0, "sha256": "679d37b793f9178220ac22d6e0f8f509bc682e962b96a3e617b06ff1328acc5a"}
+{"time": "2026-12-08T12:40:46.293724+00:00", "block": 576, "stage": "started", "count": 64, "rss": 332746752, "available": 10508091392}
+{"time": "2026-12-08T12:40:46.346843+00:00", "block": 576, "stage": "finished", "failed": 0, "sha256": "9cecde4c9a1914c1af429936c34ae422c266603b2197e8c0fa073d36d615734b"}
+{"time": "2026-12-08T12:40:46.390514+00:00", "block": 640, "stage": "started", "count": 64, "rss": 332763136, "available": 10504863744}
+{"time": "2026-12-08T12:40:46.450125+00:00", "block": 640, "stage": "finished", "failed": 0, "sha256": "9a61fd0a7edf80cd4b9022aa6e68e103fbbe62870c839f575a42e9ec2a22f44c"}
+{"time": "2026-12-08T12:40:46.495298+00:00", "block": 704, "stage": "started", "count": 64, "rss": 332771328, "available": 10559545344}
+{"time": "2026-12-08T12:40:46.546498+00:00", "block": 704, "stage": "finished", "failed": 0, "sha256": "4f7ade7bafaa9283c2488268d9e3201bd7df9c2a2bd0c0c2ccbd32bf72843c6e"}
+{"time": "2026-12-08T12:40:46.584332+00:00", "block": 768, "stage": "started", "count": 64, "rss": 332783616, "available": 10566914048}
+{"time": "2026-12-08T12:40:46.623512+00:00", "block": 768, "stage": "finished", "failed": 0, "sha256": "db6b81c08b24589dbeb9af5c6aaf9974653b94f4ca959630e0e2c01341f02f9f"}
+{"time": "2026-12-08T12:40:46.658048+00:00", "block": 832, "stage": "started", "count": 64, "rss": 332787712, "available": 10609201152}
+{"time": "2026-12-08T12:40:46.700712+00:00", "block": 832, "stage": "finished", "failed": 0, "sha256": "2bcc68f83454be0c4f915894194b1820a64e684fedf1a59371e00d4053cfeb69"}
+{"time": "2026-12-08T12:40:46.744149+00:00", "block": 896, "stage": "started", "count": 64, "rss": 332795904, "available": 10606571520}
+{"time": "2026-12-08T12:40:46.795251+00:00", "block": 896, "stage": "finished", "failed": 0, "sha256": "d45f711ac61a9b38e507319f184fc1b2389dd2ebc5d931f449bfc36dd15cbf34"}
+{"time": "2026-12-08T12:40:46.826250+00:00", "block": 960, "stage": "started", "count": 64, "rss": 332800000, "available": 10596163584}
+{"time": "2026-12-08T12:40:46.866246+00:00", "block": 960, "stage": "finished", "failed": 0, "sha256": "cbfca481b11e74229cf3b1c91708c8801a439cc43fae227d3940ff256ea30adb"}
+{"time": "2026-12-08T12:40:46.904012+00:00", "block": 1024, "stage": "started", "count": 64, "rss": 332808192, "available": 10593599488}
+{"time": "2026-12-08T12:40:46.933011+00:00", "block": 1024, "stage": "finished", "failed": 0, "sha256": "a151b40a02febd3366e66d1fbc671518eed86bc0a8521399e4008de7eccf8710"}
+{"time": "2026-12-08T12:40:46.967571+00:00", "block": 1088, "stage": "started", "count": 64, "rss": 332812288, "available": 10592055296}
+{"time": "2026-12-08T12:40:47.013064+00:00", "block": 1088, "stage": "finished", "failed": 0, "sha256": "baa8d2000fc4cc13e18b3a81e464152ed9ca3e60cc00088f75642f6117d9195b"}
+{"time": "2026-12-08T12:40:47.049217+00:00", "block": 1152, "stage": "started", "count": 64, "rss": 332820480, "available": 10589257728}
+{"time": "2026-12-08T12:40:47.086807+00:00", "block": 1152, "stage": "finished", "failed": 0, "sha256": "c4fbf92dbe0d00a1876af8128cc5ad55b6aeff2b65b681efd87bf1e48e74edc4"}
+{"time": "2026-12-08T12:40:47.122282+00:00", "block": 1216, "stage": "started", "count": 64, "rss": 332820480, "available": 10599419904}
+{"time": "2026-12-08T12:40:47.151684+00:00", "block": 1216, "stage": "finished", "failed": 0, "sha256": "3e1ca26d7a53bbf8f155f0931f5fee058e969dbab6c75a397cb3ffcfb8e372c5"}
+{"time": "2026-12-08T12:40:47.187436+00:00", "block": 1280, "stage": "started", "count": 64, "rss": 332824576, "available": 10595880960}
+{"time": "2026-12-08T12:40:47.216762+00:00", "block": 1280, "stage": "finished", "failed": 0, "sha256": "6ada7280491a3de714506046c5a4dd3ccc7fd07cb11d3e222203532aca9ef414"}
+{"time": "2026-12-08T12:40:47.251990+00:00", "block": 1344, "stage": "started", "count": 64, "rss": 332824576, "available": 10604552192}
+{"time": "2026-12-08T12:40:47.288605+00:00", "block": 1344, "stage": "finished", "failed": 0, "sha256": "4fe0edb1be482706521dfa4a52c79d5ef2c870ed26debd212064bb57fce28e41"}
+{"time": "2026-12-08T12:40:47.321943+00:00", "block": 1408, "stage": "started", "count": 64, "rss": 332824576, "available": 10605142016}
+{"time": "2026-12-08T12:40:47.371329+00:00", "block": 1408, "stage": "finished", "failed": 0, "sha256": "d4fa42e0acb0dd7ee76a308f3a954cc2bf025b74274332eba1084f8b98c6b3c5"}
+{"time": "2026-12-08T12:40:47.406998+00:00", "block": 1472, "stage": "started", "count": 64, "rss": 332832768, "available": 10599346176}
+{"time": "2026-12-08T12:40:47.455751+00:00", "block": 1472, "stage": "finished", "failed": 0, "sha256": "624399284d486ec8ce597ead266e5c201581e3ade49193599e6ac0ebd5a8e79f"}
+{"time": "2026-12-08T12:40:47.488030+00:00", "block": 1536, "stage": "started", "count": 64, "rss": 332832768, "available": 10608066560}
+{"time": "2026-12-08T12:40:47.532994+00:00", "block": 1536, "stage": "finished", "failed": 0, "sha256": "b7ca16a20a802c703606d8800720afd7420cd011adff86ead9255fc0ac1f0b61"}
+{"time": "2026-12-08T12:40:47.566744+00:00", "block": 1600, "stage": "started", "count": 64, "rss": 332840960, "available": 10604077056}
+{"time": "2026-12-08T12:40:47.634954+00:00", "block": 1600, "stage": "finished", "failed": 0, "sha256": "bedad0beef11e741b61705a8d75d946d14906e27f67aa24cb6c7deb701b9bdd1"}
+{"time": "2026-12-08T12:40:47.667957+00:00", "block": 1664, "stage": "started", "count": 64, "rss": 332840960, "available": 10609868800}
+{"time": "2026-12-08T12:40:47.704670+00:00", "block": 1664, "stage": "finished", "failed": 0, "sha256": "01dc91f5508d8e207a3f1d44d77bebdd69fc8afbbbc5c5e24613228d8daa350a"}
+{"time": "2026-12-08T12:40:47.736669+00:00", "block": 1728, "stage": "started", "count": 64, "rss": 332840960, "available": 10604212224}
+{"time": "2026-12-08T12:40:47.815463+00:00", "block": 1728, "stage": "finished", "failed": 0, "sha256": "09f349321be0fe1eb748821b0a0e91f7f3d0b72c3e6d3782752db0c277370a3f"}
+{"time": "2026-12-08T12:40:47.850230+00:00", "block": 1792, "stage": "started", "count": 64, "rss": 332845056, "available": 10639507456}
+{"time": "2026-12-08T12:40:47.900769+00:00", "block": 1792, "stage": "finished", "failed": 0, "sha256": "75a0709428ce96a88bf15d9be2b52b8893ace47628fe3b58c1c17175e4fe1b88"}
+{"time": "2026-12-08T12:40:47.933272+00:00", "block": 1856, "stage": "started", "count": 64, "rss": 332849152, "available": 10631667712}
+{"time": "2026-12-08T12:40:47.978476+00:00", "block": 1856, "stage": "finished", "failed": 0, "sha256": "421f5dbfe74266711281ad77924525986a276ecbdaaa3a16319a677218f9ab51"}
+{"time": "2026-12-08T12:40:48.011944+00:00", "block": 1920, "stage": "started", "count": 64, "rss": 332853248, "available": 10634678272}
+{"time": "2026-12-08T12:40:48.062845+00:00", "block": 1920, "stage": "finished", "failed": 0, "sha256": "252bd2db52f6adb92975c5ecb3be35c9e4de1b2839eb0fc12774b404b05c272b"}
+{"time": "2026-12-08T12:40:48.094845+00:00", "block": 1984, "stage": "started", "count": 64, "rss": 332853248, "available": 10644131840}
+{"time": "2026-12-08T12:40:48.144004+00:00", "block": 1984, "stage": "finished", "failed": 0, "sha256": "8ba7d82f3d8c72ef608fd19072f6fcb85be5a0be760f8eda6c4fd6044fda5464"}
+{"time": "2026-12-08T12:40:48.185299+00:00", "block": 2048, "stage": "started", "count": 64, "rss": 332853248, "available": 10633445376}
+{"time": "2026-12-08T12:40:48.233477+00:00", "block": 2048, "stage": "finished", "failed": 0, "sha256": "9055c6462114ebfc5f25a3e9de1182932e0282a15a5ce4b04559a50438900f90"}
+{"time": "2026-12-08T12:40:48.263476+00:00", "block": 2112, "stage": "started", "count": 64, "rss": 332861440, "available": 10642108416}
+{"time": "2026-12-08T12:40:48.314378+00:00", "block": 2112, "stage": "finished", "failed": 0, "sha256": "2b4cbd4a1e999b58e39c33ab22e2ecf556da39e48139ad8d11cc00530e55f475"}
+{"time": "2026-12-08T12:40:48.347380+00:00", "block": 2176, "stage": "started", "count": 64, "rss": 332869632, "available": 10637398016}
+{"time": "2026-12-08T12:40:48.392381+00:00", "block": 2176, "stage": "finished", "failed": 0, "sha256": "62fe60efa88b67dfb05fbf80cf5efa69a14bad75af8802a105ad4013279b730d"}
+{"time": "2026-12-08T12:40:48.428004+00:00", "block": 2240, "stage": "started", "count": 64, "rss": 332873728, "available": 10644381696}
+{"time": "2026-12-08T12:40:48.468621+00:00", "block": 2240, "stage": "finished", "failed": 0, "sha256": "384de97abe88d34f519a25d8f1c839ea421eab3a0638132f7b8fbee133204677"}
+{"time": "2026-12-08T12:40:48.502166+00:00", "block": 2304, "stage": "started", "count": 64, "rss": 332873728, "available": 10644398080}
+{"time": "2026-12-08T12:40:48.548167+00:00", "block": 2304, "stage": "finished", "failed": 0, "sha256": "e708b3884c16e916c0ea912e2f16dcd691b8922d54bae6053e983dce7a5635f0"}
+{"time": "2026-12-08T12:40:48.589164+00:00", "block": 2368, "stage": "started", "count": 64, "rss": 332873728, "available": 10645774336}
+{"time": "2026-12-08T12:40:48.634709+00:00", "block": 2368, "stage": "finished", "failed": 0, "sha256": "9840b74b4cf518a1bee88d66de6099483c5e77d1fb32218af04fc22a8e1e1b2e"}
+{"time": "2026-12-08T12:40:48.667707+00:00", "block": 2432, "stage": "started", "count": 64, "rss": 332873728, "available": 10643939328}
+{"time": "2026-12-08T12:40:48.716283+00:00", "block": 2432, "stage": "finished", "failed": 0, "sha256": "f16d42e58268701a702a8c6bc7a34bff4a5cf40c8d9d46065afa3d4bae4984fa"}
+{"time": "2026-12-08T12:40:48.750831+00:00", "block": 2496, "stage": "started", "count": 64, "rss": 332873728, "available": 10638077952}
+{"time": "2026-12-08T12:40:48.798022+00:00", "block": 2496, "stage": "finished", "failed": 0, "sha256": "28b7f77e3c31479702376bb19b9739031d2b45c1e644dc6a8f552e82f35b5d95"}
+{"time": "2026-12-08T12:40:48.833025+00:00", "block": 2560, "stage": "started", "count": 64, "rss": 332881920, "available": 10637746176}
+{"time": "2026-12-08T12:40:48.874553+00:00", "block": 2560, "stage": "finished", "failed": 0, "sha256": "88bf0ebef94f4a17f24fea2e43b2efacbbde0e67c8be2272a6a308a1189d4dde"}
+{"time": "2026-12-08T12:40:48.908557+00:00", "block": 2624, "stage": "started", "count": 64, "rss": 332886016, "available": 10628243456}
+{"time": "2026-12-08T12:40:48.948554+00:00", "block": 2624, "stage": "finished", "failed": 0, "sha256": "b4bb6d547c65fb44a4df5879da2d845dc192257efd1e0f03746f8a0a6d3994de"}
+{"time": "2026-12-08T12:40:48.982554+00:00", "block": 2688, "stage": "started", "count": 64, "rss": 332886016, "available": 10634514432}
+{"time": "2026-12-08T12:40:49.033356+00:00", "block": 2688, "stage": "finished", "failed": 0, "sha256": "d2b9aeec3d5273c64fd3c5728fa3287fd05bf91c66e7e526d2899c2ba6548f4a"}
+{"time": "2026-12-08T12:40:49.069083+00:00", "block": 2752, "stage": "started", "count": 64, "rss": 332886016, "available": 10641391616}
+{"time": "2026-12-08T12:40:49.115995+00:00", "block": 2752, "stage": "finished", "failed": 0, "sha256": "7b7923c8c07a5ac240d286db088d77e965c8a41dd6b9d2efe33559cce7d99d0e"}
+{"time": "2026-12-08T12:40:49.149064+00:00", "block": 2816, "stage": "started", "count": 64, "rss": 332886016, "available": 10634743808}
+{"time": "2026-12-08T12:40:49.194225+00:00", "block": 2816, "stage": "finished", "failed": 0, "sha256": "340406e744064b876d427027ddf6d53b6b83f2a6777211472b1e9bdbb6e3b49c"}
+{"time": "2026-12-08T12:40:49.227230+00:00", "block": 2880, "stage": "started", "count": 64, "rss": 332890112, "available": 10633003008}
+{"time": "2026-12-08T12:40:49.268553+00:00", "block": 2880, "stage": "finished", "failed": 0, "sha256": "f6f51c086f1d4956b9a66e059061d685f3f58d3a21aab01a60e49ec3f2bb1518"}
+{"time": "2026-12-08T12:40:49.303559+00:00", "block": 2944, "stage": "started", "count": 64, "rss": 332890112, "available": 10633334784}
+{"time": "2026-12-08T12:40:49.347196+00:00", "block": 2944, "stage": "finished", "failed": 0, "sha256": "24bbb6fa2e2ccc537a9e2a501ef29b7ee76bf27ae09e027b9e9bf6aa54fd18a3"}
+{"time": "2026-12-08T12:40:49.380914+00:00", "block": 3008, "stage": "started", "count": 64, "rss": 332894208, "available": 10629550080}
+{"time": "2026-12-08T12:40:49.413310+00:00", "block": 3008, "stage": "finished", "failed": 0, "sha256": "a11aa710c181d35f13b2b3f41d915aa76d4e05372eb428c96af7257433e828c8"}
+{"time": "2026-12-08T12:40:49.447349+00:00", "block": 3072, "stage": "started", "count": 64, "rss": 332894208, "available": 10633240576}
+{"time": "2026-12-08T12:40:49.496651+00:00", "block": 3072, "stage": "finished", "failed": 0, "sha256": "a4c3c0c9fab64b727c720f31411849fed6e1bf38203e3a2bf9c4e98f4ef25b13"}
+{"time": "2026-12-08T12:40:49.525652+00:00", "block": 3136, "stage": "started", "count": 64, "rss": 332898304, "available": 10631573504}
+{"time": "2026-12-08T12:40:49.564027+00:00", "block": 3136, "stage": "finished", "failed": 0, "sha256": "ed0896ebd91e9662be4a96556cdeb150875adf1cf5582c34c4aaa7578aa0b1fc"}
+{"time": "2026-12-08T12:40:49.595027+00:00", "block": 3200, "stage": "started", "count": 64, "rss": 332902400, "available": 10634108928}
+{"time": "2026-12-08T12:40:49.633699+00:00", "block": 3200, "stage": "finished", "failed": 0, "sha256": "de0fe0726a557a2176fad077fc6b1708374424eb3dcba20c7b84918dc576f8a6"}
+{"time": "2026-12-08T12:40:49.664696+00:00", "block": 3264, "stage": "started", "count": 64, "rss": 332902400, "available": 10630832128}
+{"time": "2026-12-08T12:40:49.693698+00:00", "block": 3264, "stage": "finished", "failed": 0, "sha256": "da0b43048c2d5e38a258b56967e6c21c3c0099e2c2187710543ff14fbfeab5a2"}
+{"time": "2026-12-08T12:40:49.725603+00:00", "block": 3328, "stage": "started", "count": 64, "rss": 332902400, "available": 10632572928}
+{"time": "2026-12-08T12:40:49.769230+00:00", "block": 3328, "stage": "finished", "failed": 0, "sha256": "996c3bd22e414df566287cbdd1aa8470d10a8166fbc5f802f2922d086ef3a0d0"}
+{"time": "2026-12-08T12:40:49.804230+00:00", "block": 3392, "stage": "started", "count": 64, "rss": 332906496, "available": 10612887552}
+{"time": "2026-12-08T12:40:49.843230+00:00", "block": 3392, "stage": "finished", "failed": 0, "sha256": "c9d8afbbfc868ab39badf5aaf442dc254afbb5fcc98e92eaa0716da5b9fe166f"}
+{"time": "2026-12-08T12:40:49.879232+00:00", "block": 3456, "stage": "started", "count": 64, "rss": 332906496, "available": 10617446400}
+{"time": "2026-12-08T12:40:49.928719+00:00", "block": 3456, "stage": "finished", "failed": 0, "sha256": "c5b9819b00918f073991ddb3efb65b46f168d921b3e1579f026e6dca06ee92ff"}
+{"time": "2026-12-08T12:40:49.972735+00:00", "block": 3520, "stage": "started", "count": 64, "rss": 332906496, "available": 10610769920}
+{"time": "2026-12-08T12:40:50.021900+00:00", "block": 3520, "stage": "finished", "failed": 0, "sha256": "94ee1bd815b3e3996c7feafdc70ed1b999a131a3143d3e92c1facd659fed934d"}
+{"time": "2026-12-08T12:40:50.065808+00:00", "block": 3584, "stage": "started", "count": 64, "rss": 332906496, "available": 10616266752}
+{"time": "2026-12-08T12:40:50.133024+00:00", "block": 3584, "stage": "finished", "failed": 0, "sha256": "fe1c71959944763990afc67bc76cf56f3644e507dc9ea736cca32e4aec202a15"}
+{"time": "2026-12-08T12:40:50.171489+00:00", "block": 3648, "stage": "started", "count": 64, "rss": 332910592, "available": 10614317056}
+{"time": "2026-12-08T12:40:50.218806+00:00", "block": 3648, "stage": "finished", "failed": 0, "sha256": "f0503d5d7ca1f63eda9fa21483e9d13a303ac40d1420ab82570b96713119ce04"}
+{"time": "2026-12-08T12:40:50.254490+00:00", "block": 3712, "stage": "started", "count": 64, "rss": 332910592, "available": 10616487936}
+{"time": "2026-12-08T12:40:50.282068+00:00", "block": 3712, "stage": "finished", "failed": 0, "sha256": "787b358f41ff8436957c88e43eb035cab7226bce501607e5048718f1f60c14b0"}
+{"time": "2026-12-08T12:40:50.313068+00:00", "block": 3776, "stage": "started", "count": 64, "rss": 332910592, "available": 10619240448}
+{"time": "2026-12-08T12:40:50.354068+00:00", "block": 3776, "stage": "finished", "failed": 0, "sha256": "adf44d80e1dfad59a6b793d9807ced5636fb51266d9f52e189f391eadf2ef328"}
+{"time": "2026-12-08T12:40:50.384702+00:00", "block": 3840, "stage": "started", "count": 64, "rss": 332914688, "available": 10613788672}
+{"time": "2026-12-08T12:40:50.433266+00:00", "block": 3840, "stage": "finished", "failed": 0, "sha256": "732bd4fce640316221bf08d464a72948f81fa78f7aba74230db73e7222e0c483"}
+{"time": "2026-12-08T12:40:50.472445+00:00", "block": 3904, "stage": "started", "count": 64, "rss": 332918784, "available": 10622504960}
+{"time": "2026-12-08T12:40:50.515136+00:00", "block": 3904, "stage": "finished", "failed": 0, "sha256": "28392742590ea5313cf07b68afd689b704a17e5ce0185c3bb459144f93396695"}
+{"time": "2026-12-08T12:40:50.555940+00:00", "block": 3968, "stage": "started", "count": 64, "rss": 332918784, "available": 10620510208}
+{"time": "2026-12-08T12:40:50.597631+00:00", "block": 3968, "stage": "finished", "failed": 0, "sha256": "6180e88e71e1e25fcf7db70d4076fc04cdcb866ca20135d0b0f3d7729fb9e3eb"}
+{"time": "2026-12-08T12:40:50.634215+00:00", "block": 4032, "stage": "started", "count": 64, "rss": 332918784, "available": 10623664128}
+{"time": "2026-12-08T12:40:50.669894+00:00", "block": 4032, "stage": "finished", "failed": 0, "sha256": "3be5529f7b9e2350ab88077dac2c80ac4d228f907cec126686a6fc8c06ac5c1a"}
+{"time": "2026-12-08T12:40:50.702794+00:00", "block": 4096, "stage": "started", "count": 64, "rss": 332918784, "available": 10618966016}
+{"time": "2026-12-08T12:40:50.734787+00:00", "block": 4096, "stage": "finished", "failed": 0, "sha256": "d90805e09619ae675c53aee63f6ccff30daba3b36744afa17a487b58f7809cda"}
+{"time": "2026-12-08T12:40:50.768667+00:00", "block": 4160, "stage": "started", "count": 64, "rss": 332931072, "available": 10606501888}
+{"time": "2026-12-08T12:40:50.812194+00:00", "block": 4160, "stage": "finished", "failed": 0, "sha256": "4330d75d12990c2f9267c9daeee18bed9b72050c7e522fefe71f399e2dc3b7bb"}
+{"time": "2026-12-08T12:40:50.843768+00:00", "block": 4224, "stage": "started", "count": 64, "rss": 332931072, "available": 10614419456}
+{"time": "2026-12-08T12:40:50.881412+00:00", "block": 4224, "stage": "finished", "failed": 0, "sha256": "af709533d04e9cd57d0f94d12657c01eb3f7f0599f235cd4cf8eba1624e0f3f6"}
+{"time": "2026-12-08T12:40:50.915419+00:00", "block": 4288, "stage": "started", "count": 64, "rss": 332931072, "available": 10606043136}
+{"time": "2026-12-08T12:40:50.962316+00:00", "block": 4288, "stage": "finished", "failed": 0, "sha256": "97c594b895321a44091ede9b714cbb674264a8e038636a801e59de1951c7660e"}
+{"time": "2026-12-08T12:40:50.995844+00:00", "block": 4352, "stage": "started", "count": 64, "rss": 332939264, "available": 10612039680}
+{"time": "2026-12-08T12:40:51.038287+00:00", "block": 4352, "stage": "finished", "failed": 0, "sha256": "a2c6240eeb2c246bc3fb0ec556963204d19f73523b9991a96d58a6c78cfaab44"}
+{"time": "2026-12-08T12:40:51.080284+00:00", "block": 4416, "stage": "started", "count": 64, "rss": 332939264, "available": 10605260800}
+{"time": "2026-12-08T12:40:51.120288+00:00", "block": 4416, "stage": "finished", "failed": 0, "sha256": "9322411e2d4423f4ef27d7ac802dba74ac9996563a3967372360264969d3dc32"}
+{"time": "2026-12-08T12:40:51.155044+00:00", "block": 4480, "stage": "started", "count": 64, "rss": 332939264, "available": 10609975296}
+{"time": "2026-12-08T12:40:51.200698+00:00", "block": 4480, "stage": "finished", "failed": 0, "sha256": "13dcf51eca97d9e6beaa307e77d6f03ca78fd7ee622887fb11fd6913ee6d41e7"}
+{"time": "2026-12-08T12:40:51.234974+00:00", "block": 4544, "stage": "started", "count": 64, "rss": 332939264, "available": 10617008128}
+{"time": "2026-12-08T12:40:51.284966+00:00", "block": 4544, "stage": "finished", "failed": 0, "sha256": "207c762d09e7bd75b53a15ed4ae921e42364b7d775464cc4deedc6b7dfb76c58"}
+{"time": "2026-12-08T12:40:51.318956+00:00", "block": 4608, "stage": "started", "count": 64, "rss": 332939264, "available": 10615111680}
+{"time": "2026-12-08T12:40:51.378051+00:00", "block": 4608, "stage": "finished", "failed": 0, "sha256": "ff49d7a63ca91ceb5f3a1cf27073dd6b897c66cd95f0e8e19e45b0ec199a32cd"}
+{"time": "2026-12-08T12:40:51.411380+00:00", "block": 4672, "stage": "started", "count": 64, "rss": 332943360, "available": 10611281920}
+{"time": "2026-12-08T12:40:51.441626+00:00", "block": 4672, "stage": "finished", "failed": 0, "sha256": "76f7a44fdde52b66b359d6c7fee54a206633226ac1a174153b7f8601d4370c81"}
+{"time": "2026-12-08T12:40:51.475974+00:00", "block": 4736, "stage": "started", "count": 64, "rss": 332943360, "available": 10610909184}
+{"time": "2026-12-08T12:40:51.517114+00:00", "block": 4736, "stage": "finished", "failed": 0, "sha256": "49fa001162b8d99148525221aade51b2d5db3359adc46dfb55246c41ced927c7"}
+{"time": "2026-12-08T12:40:51.549769+00:00", "block": 4800, "stage": "started", "count": 64, "rss": 332943360, "available": 10616438784}
+{"time": "2026-12-08T12:40:51.596765+00:00", "block": 4800, "stage": "finished", "failed": 0, "sha256": "092286058e163a6beeb587b4bde5ee3a9389d695dbfb1255585d49460b48dc6a"}
+{"time": "2026-12-08T12:40:51.629467+00:00", "block": 4864, "stage": "started", "count": 64, "rss": 332943360, "available": 10610008064}
+{"time": "2026-12-08T12:40:51.685218+00:00", "block": 4864, "stage": "finished", "failed": 0, "sha256": "9ee8667d64e10dc2e23c00e5d1e73b8c3073f8bf170cdf3d9b5c7a9502cc9419"}
+{"time": "2026-12-08T12:40:51.720175+00:00", "block": 4928, "stage": "started", "count": 64, "rss": 332947456, "available": 10612559872}
+{"time": "2026-12-08T12:40:51.755080+00:00", "block": 4928, "stage": "finished", "failed": 0, "sha256": "fd7fe00db37c5b22f26f2fc4779386f15b0c200d75b15cdbcb865af0997761be"}
+{"time": "2026-12-08T12:40:51.793740+00:00", "block": 4992, "stage": "started", "count": 64, "rss": 332947456, "available": 10600996864}
+{"time": "2026-12-08T12:40:51.825187+00:00", "block": 4992, "stage": "finished", "failed": 0, "sha256": "275503f6a03796880e17406d867da6f2425381b85518f50691810970349ebbf5"}
+{"time": "2026-12-08T12:40:51.861592+00:00", "block": 5056, "stage": "started", "count": 64, "rss": 332947456, "available": 10639847424}
+{"time": "2026-12-08T12:40:51.894239+00:00", "block": 5056, "stage": "finished", "failed": 0, "sha256": "8faae0c06b45daa9c9cd1204c9921a89726b1edb7ad293af74999423e5772aa1"}
+{"time": "2026-12-08T12:40:51.938297+00:00", "block": 5120, "stage": "started", "count": 64, "rss": 332947456, "available": 10638131200}
+{"time": "2026-12-08T12:40:51.978875+00:00", "block": 5120, "stage": "finished", "failed": 0, "sha256": "c1a3debe87b24d4ba7931fbdbe2337537883960ddc7f7144ddb6f70c53731788"}
+{"time": "2026-12-08T12:40:52.014025+00:00", "block": 5184, "stage": "started", "count": 64, "rss": 332955648, "available": 10642132992}
+{"time": "2026-12-08T12:40:52.048455+00:00", "block": 5184, "stage": "finished", "failed": 0, "sha256": "e8b7eb16b841b46357b3f28965b602fe0a6041181e74b9ea51ea25cd4364c98d"}
+{"time": "2026-12-08T12:40:52.082654+00:00", "block": 5248, "stage": "started", "count": 64, "rss": 332955648, "available": 10647244800}
+{"time": "2026-12-08T12:40:52.128585+00:00", "block": 5248, "stage": "finished", "failed": 0, "sha256": "ef555122fd9458d4696bb18be712fab6e6547bb2744a82e90ad34e9ab6a661e3"}
+{"time": "2026-12-08T12:40:52.161179+00:00", "block": 5312, "stage": "started", "count": 64, "rss": 332955648, "available": 10645344256}
+{"time": "2026-12-08T12:40:52.199757+00:00", "block": 5312, "stage": "finished", "failed": 0, "sha256": "78f9e40f46f6883cc88194eaeb4fa1194dcedeb136ee747961675e6ef66487cc"}
+{"time": "2026-12-08T12:40:52.230444+00:00", "block": 5376, "stage": "started", "count": 64, "rss": 332955648, "available": 10649378816}
+{"time": "2026-12-08T12:40:52.279723+00:00", "block": 5376, "stage": "finished", "failed": 0, "sha256": "6649192d68c47c90244d58fcf382f2dba273adff1a166574b8aa0590e67a9918"}
+{"time": "2026-12-08T12:40:52.311552+00:00", "block": 5440, "stage": "started", "count": 64, "rss": 332955648, "available": 10647736320}
+{"time": "2026-12-08T12:40:52.352643+00:00", "block": 5440, "stage": "finished", "failed": 0, "sha256": "fe5cf4786f3b3f28d4028369d84693d4a437d482ef4e35cea837290601377598"}
+{"time": "2026-12-08T12:40:52.384945+00:00", "block": 5504, "stage": "started", "count": 64, "rss": 332955648, "available": 10645229568}
+{"time": "2026-12-08T12:40:52.428687+00:00", "block": 5504, "stage": "finished", "failed": 0, "sha256": "99cedf632fa781350532e688aa6a6e73625bbc7355a8e364d9b453d2ec947f64"}
+{"time": "2026-12-08T12:40:52.462573+00:00", "block": 5568, "stage": "started", "count": 64, "rss": 332955648, "available": 10643116032}
+{"time": "2026-12-08T12:40:52.489721+00:00", "block": 5568, "stage": "finished", "failed": 0, "sha256": "ecfccaa55c7e30914984b59ca1c4711e969f78bf7309e89ea5316ae208a65399"}
+{"time": "2026-12-08T12:40:52.523751+00:00", "block": 5632, "stage": "started", "count": 64, "rss": 332955648, "available": 10644680704}
+{"time": "2026-12-08T12:40:52.570266+00:00", "block": 5632, "stage": "finished", "failed": 0, "sha256": "d6f601ca19339fb4f02612a4058a78be93220705676b2b260aedc8f66545950d"}
+{"time": "2026-12-08T12:40:52.614249+00:00", "block": 5696, "stage": "started", "count": 64, "rss": 332963840, "available": 10642870272}
+{"time": "2026-12-08T12:40:52.655909+00:00", "block": 5696, "stage": "finished", "failed": 0, "sha256": "525fcbf091205985f75b913c4a54e434ce8a1f4d4a78f0acc120e99ccec35cd2"}
+{"time": "2026-12-08T12:40:52.689844+00:00", "block": 5760, "stage": "started", "count": 64, "rss": 332963840, "available": 10647150592}
+{"time": "2026-12-08T12:40:52.731845+00:00", "block": 5760, "stage": "finished", "failed": 0, "sha256": "527cb885409d472ea193301a457b2819f8a47ecfbab9817c013dd8b09ffe1f6e"}
+{"time": "2026-12-08T12:40:52.765464+00:00", "block": 5824, "stage": "started", "count": 64, "rss": 332963840, "available": 10643845120}
+{"time": "2026-12-08T12:40:52.804679+00:00", "block": 5824, "stage": "finished", "failed": 0, "sha256": "681cb4afd62dec02cdbc265aecf37eed78a23e8f775e6fee15c9d0637638495a"}
+{"time": "2026-12-08T12:40:52.841042+00:00", "block": 5888, "stage": "started", "count": 64, "rss": 332963840, "available": 10642178048}
+{"time": "2026-12-08T12:40:52.887246+00:00", "block": 5888, "stage": "finished", "failed": 0, "sha256": "3fd5e1b180a71dee967668dd18926435bb0e2be641fe5414d81d52477c663042"}
+{"time": "2026-12-08T12:40:52.922400+00:00", "block": 5952, "stage": "started", "count": 64, "rss": 332967936, "available": 10636709888}
+{"time": "2026-12-08T12:40:52.961911+00:00", "block": 5952, "stage": "finished", "failed": 0, "sha256": "4b61259d684a3fb327e9b1be397e95afca45757d408daad09c1d955da6fa378f"}
+{"time": "2026-12-08T12:40:52.994360+00:00", "block": 6016, "stage": "started", "count": 64, "rss": 332967936, "available": 10640633856}
+{"time": "2026-12-08T12:40:53.034363+00:00", "block": 6016, "stage": "finished", "failed": 0, "sha256": "680334e67b5eb83664e327dd63e9b12e5e57cb7634eec51e6d08c954fde3a6c1"}
+{"time": "2026-12-08T12:40:53.068359+00:00", "block": 6080, "stage": "started", "count": 64, "rss": 332967936, "available": 10644602880}
+{"time": "2026-12-08T12:40:53.115115+00:00", "block": 6080, "stage": "finished", "failed": 0, "sha256": "2a3d2bd058652be0983076887dd691520b0ec52358cf29aab47a24303a317dc9"}
+{"time": "2026-12-08T12:40:53.158870+00:00", "block": 6144, "stage": "started", "count": 64, "rss": 333000704, "available": 10641088512}
+{"time": "2026-12-08T12:40:53.201218+00:00", "block": 6144, "stage": "finished", "failed": 0, "sha256": "76f2df7ab0162ad9e3c0fbf0b2efb84859578b9520da985ca4386abe1f53752f"}
+{"time": "2026-12-08T12:40:53.243019+00:00", "block": 6208, "stage": "started", "count": 64, "rss": 333008896, "available": 10654175232}
+{"time": "2026-12-08T12:40:53.293541+00:00", "block": 6208, "stage": "finished", "failed": 0, "sha256": "c1aaa8876b7480dd59564c8abe0aab6f59a6fb41044572b1a33f90d57af85a01"}
+{"time": "2026-12-08T12:40:53.338986+00:00", "block": 6272, "stage": "started", "count": 64, "rss": 333008896, "available": 10646839296}
+{"time": "2026-12-08T12:40:53.364984+00:00", "block": 6272, "stage": "finished", "failed": 0, "sha256": "318650601932163be86b25a2a5f11a0746ccf8363374ec86a9db8359d91a5a1d"}
+{"time": "2026-12-08T12:40:53.400435+00:00", "block": 6336, "stage": "started", "count": 64, "rss": 333008896, "available": 10647531520}
+{"time": "2026-12-08T12:40:53.442934+00:00", "block": 6336, "stage": "finished", "failed": 0, "sha256": "b68f0188d742d5c0d81eb6ce5097fca4c1c4f33a61430be638fe8d9f721abddc"}
+{"time": "2026-12-08T12:40:53.473689+00:00", "block": 6400, "stage": "started", "count": 64, "rss": 333008896, "available": 10652921856}
+{"time": "2026-12-08T12:40:53.523031+00:00", "block": 6400, "stage": "finished", "failed": 0, "sha256": "af9d43eba06150345f6af147d060a479fbb1e910fb6aff1a2355289d7cdeb0f9"}
+{"time": "2026-12-08T12:40:53.552832+00:00", "block": 6464, "stage": "started", "count": 64, "rss": 333008896, "available": 10655019008}
+{"time": "2026-12-08T12:40:53.609484+00:00", "block": 6464, "stage": "finished", "failed": 0, "sha256": "7e875476f00ecf818ffd286e709accf74defaa2dade84dbc905946100bd549ea"}
+{"time": "2026-12-08T12:40:53.643005+00:00", "block": 6528, "stage": "started", "count": 64, "rss": 333008896, "available": 10648727552}
+{"time": "2026-12-08T12:40:53.675124+00:00", "block": 6528, "stage": "finished", "failed": 0, "sha256": "55534c4bafa38a842444f4c449c7c22dddd9b5a05febb79a028d3531a93e0e23"}
+{"time": "2026-12-08T12:40:53.708123+00:00", "block": 6592, "stage": "started", "count": 64, "rss": 333008896, "available": 10655703040}
+{"time": "2026-12-08T12:40:53.740801+00:00", "block": 6592, "stage": "finished", "failed": 0, "sha256": "cc16d5c8e9d409ec763f65d9c977720f66c454b8af9113b6f5796e57d6d6e917"}
+{"time": "2026-12-08T12:40:53.799801+00:00", "block": 6656, "stage": "started", "count": 64, "rss": 333008896, "available": 10640732160}
+{"time": "2026-12-08T12:40:53.837047+00:00", "block": 6656, "stage": "finished", "failed": 0, "sha256": "c94ab98a583bce548904e3ef867b83ed56595a1ed93532f34e7fb493c812918a"}
+{"time": "2026-12-08T12:40:53.876674+00:00", "block": 6720, "stage": "started", "count": 64, "rss": 333012992, "available": 10640887808}
+{"time": "2026-12-08T12:40:53.909455+00:00", "block": 6720, "stage": "finished", "failed": 0, "sha256": "579366c7e6d74790ef72605dc5021f578ea360fc4fcd3d118e6a6a38d892fe97"}
+{"time": "2026-12-08T12:40:53.944258+00:00", "block": 6784, "stage": "started", "count": 64, "rss": 333012992, "available": 10636791808}
+{"time": "2026-12-08T12:40:53.996955+00:00", "block": 6784, "stage": "finished", "failed": 0, "sha256": "6aab32014b0d8644f94a502699b77e5d4fe192d1dbb654e90fcfad19664d0fa1"}
+{"time": "2026-12-08T12:40:54.031460+00:00", "block": 6848, "stage": "started", "count": 64, "rss": 333012992, "available": 10641428480}
+{"time": "2026-12-08T12:40:54.075467+00:00", "block": 6848, "stage": "finished", "failed": 0, "sha256": "6bf01206c1bc2475a61797046ca83a70d6ce47f66e998cea7756abfc1f82f593"}
+{"time": "2026-12-08T12:40:54.108410+00:00", "block": 6912, "stage": "started", "count": 64, "rss": 333012992, "available": 10639745024}
+{"time": "2026-12-08T12:40:54.156802+00:00", "block": 6912, "stage": "finished", "failed": 0, "sha256": "bfbcc23e015e607dc6ff4944e8367b94e3013f7b84ed8b53544995e4dcc4a9fe"}
+{"time": "2026-12-08T12:40:54.193975+00:00", "block": 6976, "stage": "started", "count": 64, "rss": 333017088, "available": 10645823488}
+{"time": "2026-12-08T12:40:54.231972+00:00", "block": 6976, "stage": "finished", "failed": 0, "sha256": "3ca5c604fb9afcf137b6ebb0a0b366dc5f04d084ddc99fe3ac3ffab8fc8f6158"}
+{"time": "2026-12-08T12:40:54.266333+00:00", "block": 7040, "stage": "started", "count": 64, "rss": 333017088, "available": 10634661888}
+{"time": "2026-12-08T12:40:54.308333+00:00", "block": 7040, "stage": "finished", "failed": 0, "sha256": "57200a8acbd938ce81e8f67c1b87b63d65957b1046e1e317c8a6e3152b29dbcd"}
+{"time": "2026-12-08T12:40:54.342216+00:00", "block": 7104, "stage": "started", "count": 64, "rss": 333017088, "available": 10636783616}
+{"time": "2026-12-08T12:40:54.382842+00:00", "block": 7104, "stage": "finished", "failed": 0, "sha256": "5f4f98d8dfa217ed1fcedb9cc7c5eadc8b60b4c2711f8b6ea8674398ffa99f66"}
+{"time": "2026-12-08T12:40:54.418416+00:00", "block": 7168, "stage": "started", "count": 64, "rss": 333017088, "available": 10641174528}
+{"time": "2026-12-08T12:40:54.461321+00:00", "block": 7168, "stage": "finished", "failed": 0, "sha256": "f6ecaabd639d1da234f09b2244401aa976a16ce5072a57f5ae57de75d99bcbb2"}
+{"time": "2026-12-08T12:40:54.618069+00:00", "block": 7232, "stage": "started", "count": 64, "rss": 333025280, "available": 10627026944}
+{"time": "2026-12-08T12:40:54.646168+00:00", "block": 7232, "stage": "finished", "failed": 0, "sha256": "11ea03d98a870bc1712316319ec517d522d5e222b4926414da405be7c567ca0b"}
+{"time": "2026-12-08T12:40:54.792959+00:00", "block": 7296, "stage": "started", "count": 64, "rss": 333025280, "available": 10575679488}
+{"time": "2026-12-08T12:40:54.831177+00:00", "block": 7296, "stage": "finished", "failed": 0, "sha256": "c42c7189e22584564fd752a1828640f70b11d0b76f2efe9741be99d0c2b876d1"}
+{"time": "2026-12-08T12:40:54.879827+00:00", "block": 7360, "stage": "started", "count": 64, "rss": 333025280, "available": 10500448256}
+{"time": "2026-12-08T12:40:54.924200+00:00", "block": 7360, "stage": "finished", "failed": 0, "sha256": "83e88b611a77da905898670e822b4bbef48be54b206901a1b75f8683407422c4"}
+{"time": "2026-12-08T12:40:54.957204+00:00", "block": 7424, "stage": "started", "count": 64, "rss": 333025280, "available": 10496077824}
+{"time": "2026-12-08T12:40:55.003300+00:00", "block": 7424, "stage": "finished", "failed": 0, "sha256": "32dca5eec4ac714ec4abd18174094fde7a32772381174ea9d7144e1927846e46"}
+{"time": "2026-12-08T12:40:55.034950+00:00", "block": 7488, "stage": "started", "count": 64, "rss": 333025280, "available": 10492542976}
+{"time": "2026-12-08T12:40:55.079923+00:00", "block": 7488, "stage": "finished", "failed": 0, "sha256": "1b9f52286ed4d8aa4de598cdd1e4523b195f0d5061ef6d1a31060199088a430a"}
+{"time": "2026-12-08T12:40:55.117164+00:00", "block": 7552, "stage": "started", "count": 64, "rss": 333025280, "available": 10486059008}
+{"time": "2026-12-08T12:40:55.159164+00:00", "block": 7552, "stage": "finished", "failed": 0, "sha256": "b9e32b7e0501124f21546ea9a84cda61cc0e5ce251e49c3a8d10b6e89bf85d1d"}
+{"time": "2026-12-08T12:40:55.201731+00:00", "block": 7616, "stage": "started", "count": 64, "rss": 333029376, "available": 10523746304}
+{"time": "2026-12-08T12:40:55.229750+00:00", "block": 7616, "stage": "finished", "failed": 0, "sha256": "354593dc2b2a71e429b72e02495b4f02afa138f47e8c1264afcfb46dd4c55b74"}
+{"time": "2026-12-08T12:40:55.267979+00:00", "block": 7680, "stage": "started", "count": 64, "rss": 333033472, "available": 10513510400}
+{"time": "2026-12-08T12:40:55.299440+00:00", "block": 7680, "stage": "finished", "failed": 0, "sha256": "7e77fe2ee7c46ec6580a365b0b19ea4eea8a67a685d19911502a42ffd9db87ec"}
+{"time": "2026-12-08T12:40:55.335594+00:00", "block": 7744, "stage": "started", "count": 64, "rss": 333037568, "available": 10519175168}
+{"time": "2026-12-08T12:40:55.380500+00:00", "block": 7744, "stage": "finished", "failed": 0, "sha256": "9129ffb419d7058d9150486109e85b6f2c608153d58b8c07d7fb3041663be142"}
+{"time": "2026-12-08T12:40:55.417596+00:00", "block": 7808, "stage": "started", "count": 64, "rss": 333037568, "available": 10573737984}
+{"time": "2026-12-08T12:40:55.444599+00:00", "block": 7808, "stage": "finished", "failed": 0, "sha256": "91a28fcba651039859d5bf4b822fc3301415367ff2ba8063dc6027c08f8e6d51"}
+{"time": "2026-12-08T12:40:55.495178+00:00", "block": 7872, "stage": "started", "count": 64, "rss": 333045760, "available": 10608861184}
+{"time": "2026-12-08T12:40:55.527205+00:00", "block": 7872, "stage": "finished", "failed": 0, "sha256": "aded573b57a241ffc842ac87042d3f3d13d8ae6e3fb97b309d90771bebf3b242"}
+{"time": "2026-12-08T12:40:55.562854+00:00", "block": 7936, "stage": "started", "count": 64, "rss": 333045760, "available": 10601185280}
+{"time": "2026-12-08T12:40:55.608837+00:00", "block": 7936, "stage": "finished", "failed": 0, "sha256": "229dd9bba1fa99701f76cc02bc9b453aad6b15f5c401a6304eec710c329c398d"}
+{"time": "2026-12-08T12:40:55.645038+00:00", "block": 8000, "stage": "started", "count": 64, "rss": 333049856, "available": 10606129152}
+{"time": "2026-12-08T12:40:55.686078+00:00", "block": 8000, "stage": "finished", "failed": 0, "sha256": "df6facfcaf3516dc577191847c878a4edfade6b25dee7ff680002348a9f1306b"}
+{"time": "2026-12-08T12:40:55.720107+00:00", "block": 8064, "stage": "started", "count": 64, "rss": 333049856, "available": 10610937856}
+{"time": "2026-12-08T12:40:55.752911+00:00", "block": 8064, "stage": "finished", "failed": 0, "sha256": "ac3aa5b11d7a424496b1f3063f813395927597165c8492a0391132e77401b4a9"}
+{"time": "2026-12-08T12:40:55.787262+00:00", "block": 8128, "stage": "started", "count": 64, "rss": 333049856, "available": 10600058880}
+{"time": "2026-12-08T12:40:55.822979+00:00", "block": 8128, "stage": "finished", "failed": 0, "sha256": "aa20904de45a4819dd82929c0ca00c32ad8e1e64c154bda5a6fb0333236c2fca"}
+{"time": "2026-12-08T12:40:55.857254+00:00", "block": 8192, "stage": "started", "count": 64, "rss": 333049856, "available": 10641911808}
+{"time": "2026-12-08T12:40:55.902193+00:00", "block": 8192, "stage": "finished", "failed": 0, "sha256": "0bf5487d4bf8ae6fd58cab26393181f0e46d871fcce6f16819daca22b5654dc5"}
+{"time": "2026-12-08T12:40:55.938054+00:00", "block": 8256, "stage": "started", "count": 64, "rss": 333058048, "available": 10642202624}
+{"time": "2026-12-08T12:40:55.971805+00:00", "block": 8256, "stage": "finished", "failed": 0, "sha256": "e029535011a471dc9b47477807379945c076ccb5ebc62dd6fa2027615a07dae1"}
+{"time": "2026-12-08T12:40:56.006347+00:00", "block": 8320, "stage": "started", "count": 64, "rss": 333058048, "available": 10638635008}
+{"time": "2026-12-08T12:40:56.046344+00:00", "block": 8320, "stage": "finished", "failed": 0, "sha256": "1e9b1b225556cef4347700b169fcb7fb00a649236b068a650d3392dcf12a9894"}
+{"time": "2026-12-08T12:40:56.080356+00:00", "block": 8384, "stage": "started", "count": 64, "rss": 333058048, "available": 10641555456}
+{"time": "2026-12-08T12:40:56.126952+00:00", "block": 8384, "stage": "finished", "failed": 0, "sha256": "56de29007879c75ea20326435c7da045401b093f0d6703280fb3cc9b077e69f6"}
+{"time": "2026-12-08T12:40:56.160572+00:00", "block": 8448, "stage": "started", "count": 64, "rss": 333062144, "available": 10653782016}
+{"time": "2026-12-08T12:40:56.207216+00:00", "block": 8448, "stage": "finished", "failed": 0, "sha256": "949866b022dddd17de02f71482e176a805a22ce8ebc4c9f4d0b9d6100b8f66c0"}
+{"time": "2026-12-08T12:40:56.237064+00:00", "block": 8512, "stage": "started", "count": 64, "rss": 333062144, "available": 10645397504}
+{"time": "2026-12-08T12:40:56.280433+00:00", "block": 8512, "stage": "finished", "failed": 0, "sha256": "ee442d4e3d48c5cacc005b654b27b0c1a1dbe90cd33d53abbca7d9c15d16e961"}
+{"time": "2026-12-08T12:40:56.341040+00:00", "block": 8576, "stage": "started", "count": 64, "rss": 333062144, "available": 10652106752}
+{"time": "2026-12-08T12:40:56.382902+00:00", "block": 8576, "stage": "finished", "failed": 0, "sha256": "e3135bdc2afa5856fc9c5a280d76ccebb04804ba29f19dfead985c651e310c18"}
+{"time": "2026-12-08T12:40:56.417613+00:00", "block": 8640, "stage": "started", "count": 64, "rss": 333062144, "available": 10642006016}
+{"time": "2026-12-08T12:40:56.452937+00:00", "block": 8640, "stage": "finished", "failed": 0, "sha256": "005a5dd6f3b7ec3a6a1de87bf74307f844d42e134ca2fa854b8576ead77bab14"}
+{"time": "2026-12-08T12:40:56.497809+00:00", "block": 8704, "stage": "started", "count": 64, "rss": 333062144, "available": 10645635072}
+{"time": "2026-12-08T12:40:56.539132+00:00", "block": 8704, "stage": "finished", "failed": 0, "sha256": "9f08d004fe894002cab3aec5d2736108de98c33a2ffc81a9322b0fe2b401697c"}
+{"time": "2026-12-08T12:40:56.574540+00:00", "block": 8768, "stage": "started", "count": 64, "rss": 333070336, "available": 10635472896}
+{"time": "2026-12-08T12:40:56.611565+00:00", "block": 8768, "stage": "finished", "failed": 0, "sha256": "5cc4428b12f0b9f987cddab98ff04df713676cb47a6dd2c57e231edf8eac1f69"}
+{"time": "2026-12-08T12:40:56.649050+00:00", "block": 8832, "stage": "started", "count": 64, "rss": 333070336, "available": 10643447808}
+{"time": "2026-12-08T12:40:56.693426+00:00", "block": 8832, "stage": "finished", "failed": 0, "sha256": "4e75a998949f48b26b6e4f549746e9c5420861f766a44fa3d953445c9bee78ea"}
+{"time": "2026-12-08T12:40:56.738127+00:00", "block": 8896, "stage": "started", "count": 64, "rss": 333070336, "available": 10631946240}
+{"time": "2026-12-08T12:40:56.780411+00:00", "block": 8896, "stage": "finished", "failed": 0, "sha256": "57a867440132035b224155cb72aaf3a48b20c67000694f4a110d39b520b36aa0"}
+{"time": "2026-12-08T12:40:56.815140+00:00", "block": 8960, "stage": "started", "count": 64, "rss": 333070336, "available": 10646908928}
+{"time": "2026-12-08T12:40:56.850886+00:00", "block": 8960, "stage": "finished", "failed": 0, "sha256": "62784cde1e002b605cee30f02b56402ee3290a53428db9dfd7d3acae8fd688ee"}
+{"time": "2026-12-08T12:40:56.917128+00:00", "block": 9024, "stage": "started", "count": 64, "rss": 333074432, "available": 10636386304}
+{"time": "2026-12-08T12:40:56.946974+00:00", "block": 9024, "stage": "finished", "failed": 0, "sha256": "2cc2cf450cb4edc128b0820991f1e63de77fdd010c106ae0a5f0d5372dd33272"}
+{"time": "2026-12-08T12:40:56.998501+00:00", "block": 9088, "stage": "started", "count": 64, "rss": 333074432, "available": 10639409152}
+{"time": "2026-12-08T12:40:57.031970+00:00", "block": 9088, "stage": "finished", "failed": 0, "sha256": "e87bc39de692ac76e14acccbfce618356129d787a2670cdacf0ebd86178dd575"}
+{"time": "2026-12-08T12:40:57.066769+00:00", "block": 9152, "stage": "started", "count": 64, "rss": 333074432, "available": 10628153344}
+{"time": "2026-12-08T12:40:57.095959+00:00", "block": 9152, "stage": "finished", "failed": 0, "sha256": "2938bbd074c2ae11efcf8c4627024d1597ae671c0cb3e44af5188df831d0f98f"}
+{"time": "2026-12-08T12:40:57.145959+00:00", "block": 9216, "stage": "started", "count": 64, "rss": 333074432, "available": 10645114880}
+{"time": "2026-12-08T12:40:57.187880+00:00", "block": 9216, "stage": "finished", "failed": 0, "sha256": "4581c82d7d45b9b1945556860aa9d7f8f460a2cd03012dafdeddc8d57915a022"}
+{"time": "2026-12-08T12:40:57.225512+00:00", "block": 9280, "stage": "started", "count": 64, "rss": 333082624, "available": 10633158656}
+{"time": "2026-12-08T12:40:57.252190+00:00", "block": 9280, "stage": "finished", "failed": 0, "sha256": "395700de2be562aa81c8db0d3874ef31f85874f3f8a2343324a918095039cef8"}
+{"time": "2026-12-08T12:40:57.321191+00:00", "block": 9344, "stage": "started", "count": 64, "rss": 333082624, "available": 10648563712}
+{"time": "2026-12-08T12:40:57.359193+00:00", "block": 9344, "stage": "finished", "failed": 0, "sha256": "7a1f0944406462d4b737327791c33e2420c0161712089d0aadb9b7c8b9104952"}
+{"time": "2026-12-08T12:40:57.458471+00:00", "block": 9408, "stage": "started", "count": 64, "rss": 333082624, "available": 10646679552}
+{"time": "2026-12-08T12:40:57.499242+00:00", "block": 9408, "stage": "finished", "failed": 0, "sha256": "648fb4ba7bba147840031eb3040645c0c358f1797fb9bb859c37920c61e00a0f"}
+{"time": "2026-12-08T12:40:57.543576+00:00", "block": 9472, "stage": "started", "count": 64, "rss": 333082624, "available": 10643480576}
+{"time": "2026-12-08T12:40:57.580244+00:00", "block": 9472, "stage": "finished", "failed": 0, "sha256": "d25c660f89f834fa4c31a032573813a005705ac4a2f8859c675ccde8e3070426"}
+{"time": "2026-12-08T12:40:57.620965+00:00", "block": 9536, "stage": "started", "count": 64, "rss": 333082624, "available": 10647199744}
+{"time": "2026-12-08T12:40:57.656526+00:00", "block": 9536, "stage": "finished", "failed": 0, "sha256": "4fadddca7ef84f03a63f4726128b550486137e0812751da18e4a48b34700a532"}
+{"time": "2026-12-08T12:40:57.691455+00:00", "block": 9600, "stage": "started", "count": 64, "rss": 333082624, "available": 10638880768}
+{"time": "2026-12-08T12:40:57.738455+00:00", "block": 9600, "stage": "finished", "failed": 0, "sha256": "190b576af7baf8d2f276255dc142ebcdef36abf1cd982141e8d4271db4ae9b8e"}
+{"time": "2026-12-08T12:40:57.786304+00:00", "block": 9664, "stage": "started", "count": 64, "rss": 333082624, "available": 10621530112}
+{"time": "2026-12-08T12:40:57.833754+00:00", "block": 9664, "stage": "finished", "failed": 0, "sha256": "389f8fcacaa8a916a564b82a7314d541e1564097b479bc8feca75a719fd337f7"}
+{"time": "2026-12-08T12:40:57.872352+00:00", "block": 9728, "stage": "started", "count": 64, "rss": 333094912, "available": 10629050368}
+{"time": "2026-12-08T12:40:57.918207+00:00", "block": 9728, "stage": "finished", "failed": 0, "sha256": "2b135042133c87bfea5163d02cce90380c51f32a2e654fdaece1639b342694e8"}
+{"time": "2026-12-08T12:40:57.952316+00:00", "block": 9792, "stage": "started", "count": 64, "rss": 333094912, "available": 10618310656}
+{"time": "2026-12-08T12:40:57.999628+00:00", "block": 9792, "stage": "finished", "failed": 0, "sha256": "b640f62a0c7358d6f4dd8b5394104620e03ad2ddb8cd2eba65a26ef30e9390cd"}
+{"time": "2026-12-08T12:40:58.036393+00:00", "block": 9856, "stage": "started", "count": 64, "rss": 333094912, "available": 10635227136}
+{"time": "2026-12-08T12:40:58.067363+00:00", "block": 9856, "stage": "finished", "failed": 0, "sha256": "82980b6b0f546a5f019198419d868a25ee0db8b5f68c2687720c29e39247fb55"}
+{"time": "2026-12-08T12:40:58.101170+00:00", "block": 9920, "stage": "started", "count": 64, "rss": 333094912, "available": 10628083712}
+{"time": "2026-12-08T12:40:58.141430+00:00", "block": 9920, "stage": "finished", "failed": 0, "sha256": "24c2bc31e2c04ee89b7ff005feb3bb24db2ebb6e6227c90889f2c8b14d517973"}
+{"time": "2026-12-08T12:40:58.175245+00:00", "block": 9984, "stage": "started", "count": 64, "rss": 333099008, "available": 10636132352}
+{"time": "2026-12-08T12:40:58.206562+00:00", "block": 9984, "stage": "finished", "failed": 0, "sha256": "0e16b4e04b20d0af96acc3acff954aacdc46732ffadaded14e209ffee0e81b5f"}
+{"time": "2026-12-08T12:40:58.244850+00:00", "block": 10048, "stage": "started", "count": 64, "rss": 333099008, "available": 10625044480}
+{"time": "2026-12-08T12:40:58.291286+00:00", "block": 10048, "stage": "finished", "failed": 0, "sha256": "cf8139575cb95f903b31f77c10fdb6c24cac2234dfd66b02a795c8ab032546b1"}
+{"time": "2026-12-08T12:40:58.333289+00:00", "block": 10112, "stage": "started", "count": 64, "rss": 333099008, "available": 10629799936}
+{"time": "2026-12-08T12:40:58.385732+00:00", "block": 10112, "stage": "finished", "failed": 0, "sha256": "06f9e0d96675af4c34414ae59f37934fd6a6b8f4d320a4f80d4ba8a2b55ae726"}
+{"time": "2026-12-08T12:40:58.420738+00:00", "block": 10176, "stage": "started", "count": 64, "rss": 333099008, "available": 10631868416}
+{"time": "2026-12-08T12:40:58.463051+00:00", "block": 10176, "stage": "finished", "failed": 0, "sha256": "15174e752e57ff7de91c3add5c9215f040942e6d2efe02b3f05f5bd0c094bd3e"}
+{"time": "2026-12-08T12:40:58.499318+00:00", "block": 10240, "stage": "started", "count": 64, "rss": 333103104, "available": 10628739072}
+{"time": "2026-12-08T12:40:58.543028+00:00", "block": 10240, "stage": "finished", "failed": 0, "sha256": "364667a90bdad4c2045aa95b8530fbd977f5f9dd2ea899ec742b6ca242cd7204"}
+{"time": "2026-12-08T12:40:58.577395+00:00", "block": 10304, "stage": "started", "count": 64, "rss": 333107200, "available": 10626101248}
+{"time": "2026-12-08T12:40:58.623105+00:00", "block": 10304, "stage": "finished", "failed": 0, "sha256": "5041e089f1c58445cba492c02e43792fafc23fc21fb75ef69ffaf693a657a9e3"}
+{"time": "2026-12-08T12:40:58.657830+00:00", "block": 10368, "stage": "started", "count": 64, "rss": 333107200, "available": 10626781184}
+{"time": "2026-12-08T12:40:58.703264+00:00", "block": 10368, "stage": "finished", "failed": 0, "sha256": "19135993d1c1dd07010bae40104ac73352452f96fb9c3b283a78dfc4cc0695bd"}
+{"time": "2026-12-08T12:40:58.737270+00:00", "block": 10432, "stage": "started", "count": 64, "rss": 333107200, "available": 10621480960}
+{"time": "2026-12-08T12:40:58.795755+00:00", "block": 10432, "stage": "finished", "failed": 0, "sha256": "c569f1fad1684d91dffd766eb5cb9e94311f51dbacd4452aa21a3fe4031185bf"}
+{"time": "2026-12-08T12:40:58.830685+00:00", "block": 10496, "stage": "started", "count": 64, "rss": 333107200, "available": 10610245632}
+{"time": "2026-12-08T12:40:58.873310+00:00", "block": 10496, "stage": "finished", "failed": 0, "sha256": "f49ae3e9c6a6ead85cc5f1869ad7e9dc22b5fcd2486a0e25fa4732181dced4f1"}
+{"time": "2026-12-08T12:40:58.902314+00:00", "block": 10560, "stage": "started", "count": 64, "rss": 333107200, "available": 10600505344}
+{"time": "2026-12-08T12:40:58.953002+00:00", "block": 10560, "stage": "finished", "failed": 0, "sha256": "d9b251d72873ee54b1976722be23eb6caeeedce12f1348f6eb17ed32ada750b4"}
+{"time": "2026-12-08T12:40:59.015745+00:00", "block": 10624, "stage": "started", "count": 64, "rss": 333111296, "available": 10604539904}
+{"time": "2026-12-08T12:40:59.080214+00:00", "block": 10624, "stage": "finished", "failed": 0, "sha256": "af3b5e54719a17b8c5827ec478769ca96e017bd755a774935d638c7f379ecbda"}
+{"time": "2026-12-08T12:40:59.140096+00:00", "block": 10688, "stage": "started", "count": 64, "rss": 333111296, "available": 10594013184}
+{"time": "2026-12-08T12:40:59.170097+00:00", "block": 10688, "stage": "finished", "failed": 0, "sha256": "c4363bc6cf709077ff436ee81e044ae6c7dec35c264a2c6678608eae0bfa21e8"}
+{"time": "2026-12-08T12:40:59.207398+00:00", "block": 10752, "stage": "started", "count": 64, "rss": 333115392, "available": 10602831872}
+{"time": "2026-12-08T12:40:59.242855+00:00", "block": 10752, "stage": "finished", "failed": 0, "sha256": "3b08419f586e28375457a0e6f395f68618caa6a88eff6876d48c2b5c06ec0e81"}
+{"time": "2026-12-08T12:40:59.277680+00:00", "block": 10816, "stage": "started", "count": 64, "rss": 333115392, "available": 10593570816}
+{"time": "2026-12-08T12:40:59.309293+00:00", "block": 10816, "stage": "finished", "failed": 0, "sha256": "cd434ed7e2a00085900fe8d632463058161aeebddf0bfc2e882b0efe70d220d1"}
+{"time": "2026-12-08T12:40:59.357195+00:00", "block": 10880, "stage": "started", "count": 64, "rss": 333115392, "available": 10584182784}
+{"time": "2026-12-08T12:40:59.393487+00:00", "block": 10880, "stage": "finished", "failed": 0, "sha256": "bff48b59143619f1e6a05b0d60bc5c2db04eef189577bd001e722db0c9989685"}
+{"time": "2026-12-08T12:40:59.427248+00:00", "block": 10944, "stage": "started", "count": 64, "rss": 333115392, "available": 10593198080}
+{"time": "2026-12-08T12:40:59.460249+00:00", "block": 10944, "stage": "finished", "failed": 0, "sha256": "1cfbcd7f04905aa38a2687d9f2c8ed32b13ae4e7d2261d65dbca76078439bebe"}
+{"time": "2026-12-08T12:40:59.495381+00:00", "block": 11008, "stage": "started", "count": 64, "rss": 333119488, "available": 10607321088}
+{"time": "2026-12-08T12:40:59.537236+00:00", "block": 11008, "stage": "finished", "failed": 0, "sha256": "8d8c6a3ba706b652aae17cc5db6de0944982c529a539ce9514bc03c2c2e4f426"}
+{"time": "2026-12-08T12:40:59.571082+00:00", "block": 11072, "stage": "started", "count": 64, "rss": 333119488, "available": 10607063040}
+{"time": "2026-12-08T12:40:59.616684+00:00", "block": 11072, "stage": "finished", "failed": 0, "sha256": "18654194b4f4ab3fcafe6050c01e7f27421afb63ae3ccd3ee977b0e1e7ef3c54"}
+{"time": "2026-12-08T12:40:59.648511+00:00", "block": 11136, "stage": "started", "count": 64, "rss": 333119488, "available": 10604752896}
+{"time": "2026-12-08T12:40:59.697864+00:00", "block": 11136, "stage": "finished", "failed": 0, "sha256": "e48ce7fd33da16c3853913340ff4455ce108948da6248cbf7ef0f41affe3ae39"}
+{"time": "2026-12-08T12:40:59.738865+00:00", "block": 11200, "stage": "started", "count": 64, "rss": 333119488, "available": 10606563328}
+{"time": "2026-12-08T12:40:59.784136+00:00", "block": 11200, "stage": "finished", "failed": 0, "sha256": "4eb2a84cd65993afc904d1114a730ec5f6ebe2e54a4bca0e1a91816cb60000c2"}
+{"time": "2026-12-08T12:40:59.817741+00:00", "block": 11264, "stage": "started", "count": 64, "rss": 333123584, "available": 10586001408}
+{"time": "2026-12-08T12:40:59.858462+00:00", "block": 11264, "stage": "finished", "failed": 0, "sha256": "3888f2266f74c3e725af653663ccb95c6e701c1fde3891690f5233d75361912a"}
+{"time": "2026-12-08T12:40:59.896879+00:00", "block": 11328, "stage": "started", "count": 64, "rss": 333127680, "available": 10631688192}
+{"time": "2026-12-08T12:40:59.925537+00:00", "block": 11328, "stage": "finished", "failed": 0, "sha256": "c806430f8e7ef02b9102b4507056d42a33edfa848361d7d3550059afa59b1f62"}
+{"time": "2026-12-08T12:40:59.961767+00:00", "block": 11392, "stage": "started", "count": 64, "rss": 333127680, "available": 10629816320}
+{"time": "2026-12-08T12:41:00.008375+00:00", "block": 11392, "stage": "finished", "failed": 0, "sha256": "d3b95d640a6757657485cb0baa4ace182fb1ab50d2da3f5b89b918d84cb44a1d"}
+{"time": "2026-12-08T12:41:00.043029+00:00", "block": 11456, "stage": "started", "count": 64, "rss": 333127680, "available": 10634940416}
+{"time": "2026-12-08T12:41:00.073024+00:00", "block": 11456, "stage": "finished", "failed": 0, "sha256": "7b9262b675e0ae68718d8c1b3d8cddd43a2f7b4c80b3097a6c7f0cc8dadace5f"}
+{"time": "2026-12-08T12:41:00.106401+00:00", "block": 11520, "stage": "started", "count": 64, "rss": 333127680, "available": 10636701696}
+{"time": "2026-12-08T12:41:00.151016+00:00", "block": 11520, "stage": "finished", "failed": 0, "sha256": "bc6b567ed60ee56b7e9afaeba605d1ad8cedf539e06aacb8ca02d92179c988bd"}
+{"time": "2026-12-08T12:41:00.185497+00:00", "block": 11584, "stage": "started", "count": 64, "rss": 333127680, "available": 10633117696}
+{"time": "2026-12-08T12:41:00.223495+00:00", "block": 11584, "stage": "finished", "failed": 0, "sha256": "24e6c20c7fe98eb033550fd60c6150db46131a97dadf9172bc26a6f81a8dc2ec"}
+{"time": "2026-12-08T12:41:00.256647+00:00", "block": 11648, "stage": "started", "count": 64, "rss": 333127680, "available": 10641473536}
+{"time": "2026-12-08T12:41:00.309605+00:00", "block": 11648, "stage": "finished", "failed": 0, "sha256": "41082f270a42cf5415aafdeb7e69ac86d3dea68570e2d56311e11fdc4728d32e"}
+{"time": "2026-12-08T12:41:00.345556+00:00", "block": 11712, "stage": "started", "count": 64, "rss": 333127680, "available": 10646462464}
+{"time": "2026-12-08T12:41:00.386968+00:00", "block": 11712, "stage": "finished", "failed": 0, "sha256": "e4e02bc97c8cdbf7a374a2f699782c8a28287566871ff0907f241cbac4f172a4"}
+{"time": "2026-12-08T12:41:00.419673+00:00", "block": 11776, "stage": "started", "count": 64, "rss": 333131776, "available": 10650525696}
+{"time": "2026-12-08T12:41:00.469706+00:00", "block": 11776, "stage": "finished", "failed": 0, "sha256": "da3295912ff13a46d529e77ca36590679f37279b48856175d92badb78e9ac332"}
+{"time": "2026-12-08T12:41:00.509801+00:00", "block": 11840, "stage": "started", "count": 64, "rss": 333131776, "available": 10644221952}
+{"time": "2026-12-08T12:41:00.557211+00:00", "block": 11840, "stage": "finished", "failed": 0, "sha256": "bafc81020b5f1fb2de841a8e4c92dc8294e18bb871d9bdc3ab2ff1f20c8f03de"}
+{"time": "2026-12-08T12:41:00.601490+00:00", "block": 11904, "stage": "started", "count": 64, "rss": 333131776, "available": 10640408576}
+{"time": "2026-12-08T12:41:00.632140+00:00", "block": 11904, "stage": "finished", "failed": 0, "sha256": "d8d61702067b0e04d19e6cb001f524b912117cda0fd51a34abb427e4a72c79bf"}
+{"time": "2026-12-08T12:41:00.682509+00:00", "block": 11968, "stage": "started", "count": 64, "rss": 333131776, "available": 10643574784}
+{"time": "2026-12-08T12:41:00.727177+00:00", "block": 11968, "stage": "finished", "failed": 0, "sha256": "0c2ac95ff85cc443a338f1bc88d8bb5e46cb2c3cf690e52c07539826e913bdcf"}
+{"time": "2026-12-08T12:41:00.767642+00:00", "block": 12032, "stage": "started", "count": 64, "rss": 333135872, "available": 10640015360}
+{"time": "2026-12-08T12:41:00.802620+00:00", "block": 12032, "stage": "finished", "failed": 0, "sha256": "426b9cf9980e5b98c2869e0b84d35714bcd7cf5ff58d81790baa6a778d61ff71"}
+{"time": "2026-12-08T12:41:00.846132+00:00", "block": 12096, "stage": "started", "count": 64, "rss": 333135872, "available": 10647547904}
+{"time": "2026-12-08T12:41:00.875660+00:00", "block": 12096, "stage": "finished", "failed": 0, "sha256": "2cb7aba17a964887cf66c392f5cc270217647db1e598d4e7cab2ca5c50cab0c9"}
+{"time": "2026-12-08T12:41:00.909710+00:00", "block": 12160, "stage": "started", "count": 64, "rss": 333135872, "available": 10637959168}
+{"time": "2026-12-08T12:41:00.957240+00:00", "block": 12160, "stage": "finished", "failed": 0, "sha256": "c55fa428d960471db19cfae4bed164586369fa8cc810af64120a7b201868e0ba"}
+{"time": "2026-12-08T12:41:00.991045+00:00", "block": 12224, "stage": "started", "count": 64, "rss": 333135872, "available": 10644553728}
+{"time": "2026-12-08T12:41:01.038810+00:00", "block": 12224, "stage": "finished", "failed": 0, "sha256": "2f80e452775741933898733bf4df75ca690c2a3c1aa57c823d257651f0ea2167"}
+{"time": "2026-12-08T12:41:01.076063+00:00", "block": 12288, "stage": "started", "count": 64, "rss": 333144064, "available": 10649849856}
+{"time": "2026-12-08T12:41:01.122856+00:00", "block": 12288, "stage": "finished", "failed": 0, "sha256": "3ae20c5789a18b0ff438c789ab992a87b05877618f5d6fa8767649446c06ea08"}
+{"time": "2026-12-08T12:41:01.156838+00:00", "block": 12352, "stage": "started", "count": 64, "rss": 333144064, "available": 10652565504}
+{"time": "2026-12-08T12:41:01.199562+00:00", "block": 12352, "stage": "finished", "failed": 0, "sha256": "a8d81dd571ed6e9760a173760e2bf22929ed29d94fac4038a3490081ba00964a"}
+{"time": "2026-12-08T12:41:01.233247+00:00", "block": 12416, "stage": "started", "count": 64, "rss": 333144064, "available": 10645729280}
+{"time": "2026-12-08T12:41:01.278251+00:00", "block": 12416, "stage": "finished", "failed": 0, "sha256": "30bf0b55a1587098d9948b3c06a8d450e2bf711808f8ac26055c5a2477045309"}
+{"time": "2026-12-08T12:41:01.309594+00:00", "block": 12480, "stage": "started", "count": 64, "rss": 333144064, "available": 10651340800}
+{"time": "2026-12-08T12:41:01.355425+00:00", "block": 12480, "stage": "finished", "failed": 0, "sha256": "b22c13472242940c096254b04f2c0de10766a5c4582a0a39d93a385338984a61"}
+{"time": "2026-12-08T12:41:01.410621+00:00", "block": 12544, "stage": "started", "count": 64, "rss": 333144064, "available": 10649264128}
+{"time": "2026-12-08T12:41:01.441644+00:00", "block": 12544, "stage": "finished", "failed": 0, "sha256": "7af7a65f6e55d7c49e76d33e2e72fca4a49ba00489544678c3d1d3ae3e3a84cf"}
+{"time": "2026-12-08T12:41:01.478938+00:00", "block": 12608, "stage": "started", "count": 64, "rss": 333144064, "available": 10643812352}
+{"time": "2026-12-08T12:41:01.519992+00:00", "block": 12608, "stage": "finished", "failed": 0, "sha256": "f512cf3ac633fd5004393f1b1e98295a22ae30007e01268e7a7b0c7f3b69e991"}
+{"time": "2026-12-08T12:41:01.555293+00:00", "block": 12672, "stage": "started", "count": 64, "rss": 333144064, "available": 10648162304}
+{"time": "2026-12-08T12:41:01.588009+00:00", "block": 12672, "stage": "finished", "failed": 0, "sha256": "b16771376f428186f6afced8c3a265923d284345aa99d57394c87ae269bfc463"}
+{"time": "2026-12-08T12:41:01.624052+00:00", "block": 12736, "stage": "started", "count": 64, "rss": 333144064, "available": 10644389888}
+{"time": "2026-12-08T12:41:01.658053+00:00", "block": 12736, "stage": "finished", "failed": 0, "sha256": "fea2744fb2314f3139059dc5029f07132639f26625c0239cb9cab85f89c9d750"}
+{"time": "2026-12-08T12:41:01.692031+00:00", "block": 12800, "stage": "started", "count": 64, "rss": 333148160, "available": 10647019520}
+{"time": "2026-12-08T12:41:01.738451+00:00", "block": 12800, "stage": "finished", "failed": 0, "sha256": "a66ec95fc23fc6c35588d8939859f65b5e151d724b91005285abdfaec1b43f0e"}
+{"time": "2026-12-08T12:41:01.772879+00:00", "block": 12864, "stage": "started", "count": 64, "rss": 333148160, "available": 10633416704}
+{"time": "2026-12-08T12:41:01.813991+00:00", "block": 12864, "stage": "finished", "failed": 0, "sha256": "4195eba6eb22395764b7c0f37879e3564c1fa7fa8d2c55599ccfa0a7fce08e59"}
+{"time": "2026-12-08T12:41:01.849991+00:00", "block": 12928, "stage": "started", "count": 64, "rss": 333148160, "available": 10624217088}
+{"time": "2026-12-08T12:41:01.883550+00:00", "block": 12928, "stage": "finished", "failed": 0, "sha256": "91721379345fcf208ba6ffff3bffa99a113a5dd1137734cb264fe83df3ca44b3"}
+{"time": "2026-12-08T12:41:01.920245+00:00", "block": 12992, "stage": "started", "count": 64, "rss": 333148160, "available": 10616397824}
+{"time": "2026-12-08T12:41:01.963997+00:00", "block": 12992, "stage": "finished", "failed": 0, "sha256": "fc9eb72c5614bcc44962f42f73d400b3437aee02b2d566c5c63c81cce4c630c4"}
+{"time": "2026-12-08T12:41:02.001709+00:00", "block": 13056, "stage": "started", "count": 64, "rss": 333152256, "available": 10619092992}
+{"time": "2026-12-08T12:41:02.056855+00:00", "block": 13056, "stage": "finished", "failed": 0, "sha256": "9943a8f80d8515ef5aaaab13c2b2e97a6a36b8970ffefc56df8ae9224ce6c2cf"}
+{"time": "2026-12-08T12:41:02.089601+00:00", "block": 13120, "stage": "started", "count": 64, "rss": 333152256, "available": 10626641920}
+{"time": "2026-12-08T12:41:02.143883+00:00", "block": 13120, "stage": "finished", "failed": 0, "sha256": "85a6637dd3b4134af1adc6974ebe43979d092e62ebda58789f5401249567ca9a"}
+{"time": "2026-12-08T12:41:02.188576+00:00", "block": 13184, "stage": "started", "count": 64, "rss": 333152256, "available": 10623201280}
+{"time": "2026-12-08T12:41:02.228579+00:00", "block": 13184, "stage": "finished", "failed": 0, "sha256": "eecca8cb4b349f8376c23e7cbe087fc3aee0763b919636d949697fe45555f8f0"}
+{"time": "2026-12-08T12:41:02.263406+00:00", "block": 13248, "stage": "started", "count": 64, "rss": 333152256, "available": 10624536576}
+{"time": "2026-12-08T12:41:02.305459+00:00", "block": 13248, "stage": "finished", "failed": 0, "sha256": "fb7b6dc4963fce250a419203aaaf0d63165b6606e261b3c6510444ab963458a1"}
+{"time": "2026-12-08T12:41:02.339459+00:00", "block": 13312, "stage": "started", "count": 64, "rss": 333160448, "available": 10627096576}
+{"time": "2026-12-08T12:41:02.381449+00:00", "block": 13312, "stage": "finished", "failed": 0, "sha256": "198aa1d3e0317aa7dd3b068faa62f3af495c440c9ef896827e750bdfebfdb722"}
+{"time": "2026-12-08T12:41:02.421931+00:00", "block": 13376, "stage": "started", "count": 64, "rss": 333160448, "available": 10622828544}
+{"time": "2026-12-08T12:41:02.449824+00:00", "block": 13376, "stage": "finished", "failed": 0, "sha256": "6c0a06666c86048e893ab7367f273a83ddf1091d4b1f27f733a6c4d54811eaba"}
+{"time": "2026-12-08T12:41:02.482978+00:00", "block": 13440, "stage": "started", "count": 64, "rss": 333160448, "available": 10619551744}
+{"time": "2026-12-08T12:41:02.523768+00:00", "block": 13440, "stage": "finished", "failed": 0, "sha256": "f93ef06401408ea47b0c1da1ac0c43b6f7442285904cbdbaae2a0acd5e0bfc4d"}
+{"time": "2026-12-08T12:41:02.556812+00:00", "block": 13504, "stage": "started", "count": 64, "rss": 333160448, "available": 10624196608}
+{"time": "2026-12-08T12:41:02.619066+00:00", "block": 13504, "stage": "finished", "failed": 0, "sha256": "4b76ccf596bca8438314a17c775a2c139403354487e7b352cb3944f0134a11ee"}
+{"time": "2026-12-08T12:41:02.655077+00:00", "block": 13568, "stage": "started", "count": 64, "rss": 333160448, "available": 10621521920}
+{"time": "2026-12-08T12:41:02.705694+00:00", "block": 13568, "stage": "finished", "failed": 0, "sha256": "354f173a644ff6d5909cc71aa51d2b77a56d335e2246c97f85ece4a60b7f4dd1"}
+{"time": "2026-12-08T12:41:02.744094+00:00", "block": 13632, "stage": "started", "count": 64, "rss": 333160448, "available": 10620383232}
+{"time": "2026-12-08T12:41:02.770095+00:00", "block": 13632, "stage": "finished", "failed": 0, "sha256": "2cef76f88b4959f6549f9a3c450339ca34809085f6cc613637f76016ee3f6dff"}
+{"time": "2026-12-08T12:41:02.816611+00:00", "block": 13696, "stage": "started", "count": 64, "rss": 333160448, "available": 10608574464}
+{"time": "2026-12-08T12:41:02.854070+00:00", "block": 13696, "stage": "finished", "failed": 0, "sha256": "83c74aa68871615ad3810fd3e50c62ee1394d1752fb1ca4262c1fa1e2c2fa1e8"}
+{"time": "2026-12-08T12:41:02.889071+00:00", "block": 13760, "stage": "started", "count": 64, "rss": 333168640, "available": 10601861120}
+{"time": "2026-12-08T12:41:02.925071+00:00", "block": 13760, "stage": "finished", "failed": 0, "sha256": "3b71ceb8b7d594fadedc74835d7a769292cdf77caa600a7c91492709f1446ed5"}
+{"time": "2026-12-08T12:41:02.957975+00:00", "block": 13824, "stage": "started", "count": 64, "rss": 333172736, "available": 10605404160}
+{"time": "2026-12-08T12:41:03.003826+00:00", "block": 13824, "stage": "finished", "failed": 0, "sha256": "27a6adfbe358147444ae358fde7c3c124cfb6d48060d039fbabb476ca791a4bc"}
+{"time": "2026-12-08T12:41:03.035837+00:00", "block": 13888, "stage": "started", "count": 64, "rss": 333180928, "available": 10609356800}
+{"time": "2026-12-08T12:41:03.076835+00:00", "block": 13888, "stage": "finished", "failed": 0, "sha256": "0ad9f5b7fc1cdab85e944d538d2adffef57ef726a52bde864357d4689bef4303"}
+{"time": "2026-12-08T12:41:03.108266+00:00", "block": 13952, "stage": "started", "count": 64, "rss": 333180928, "available": 10613444608}
+{"time": "2026-12-08T12:41:03.153803+00:00", "block": 13952, "stage": "finished", "failed": 0, "sha256": "baf99fa0fc10d6b354f8ef813c310021c3593aede2adaea3642e393032175a5c"}
+{"time": "2026-12-08T12:41:03.186803+00:00", "block": 14016, "stage": "started", "count": 64, "rss": 333180928, "available": 10605174784}
+{"time": "2026-12-08T12:41:03.232044+00:00", "block": 14016, "stage": "finished", "failed": 0, "sha256": "fdd1037414137e2a152c0c7988a5fa7f748bb64b4a90a8858f6548d3ba8f5c5a"}
+{"time": "2026-12-08T12:41:03.264240+00:00", "block": 14080, "stage": "started", "count": 64, "rss": 333185024, "available": 10600849408}
+{"time": "2026-12-08T12:41:03.308503+00:00", "block": 14080, "stage": "finished", "failed": 0, "sha256": "b42eae74bfb9589f3ce5d617aa1652eabdbeeb1b9f16e855093f2b7245103119"}
+{"time": "2026-12-08T12:41:03.344129+00:00", "block": 14144, "stage": "started", "count": 64, "rss": 333185024, "available": 10608119808}
+{"time": "2026-12-08T12:41:03.378014+00:00", "block": 14144, "stage": "finished", "failed": 0, "sha256": "ce945d707c3e12f64b5cadf8d1f894ac70b903e1c1b1ab7a438bb94b5f5d5385"}
+{"time": "2026-12-08T12:41:03.414287+00:00", "block": 14208, "stage": "started", "count": 64, "rss": 333185024, "available": 10603728896}
+{"time": "2026-12-08T12:41:03.461020+00:00", "block": 14208, "stage": "finished", "failed": 0, "sha256": "e43b546fa2ac3edefecf336d9bca3bf867d6fac53c8f3c81eed64ac7d0792353"}
+{"time": "2026-12-08T12:41:03.494044+00:00", "block": 14272, "stage": "started", "count": 64, "rss": 333185024, "available": 10617217024}
+{"time": "2026-12-08T12:41:03.540432+00:00", "block": 14272, "stage": "finished", "failed": 0, "sha256": "67211d5d61a1cc4b2a15bb4b06e5e036066f422a38c864c25fdefd6bdc2cb23a"}
+{"time": "2026-12-08T12:41:03.579364+00:00", "block": 14336, "stage": "started", "count": 64, "rss": 333193216, "available": 10608603136}
+{"time": "2026-12-08T12:41:03.624584+00:00", "block": 14336, "stage": "finished", "failed": 0, "sha256": "54458ad21a7e390863f1f64541fe514fee0c77da4d79e0c7c8cd19de1e5152cf"}
+{"time": "2026-12-08T12:41:03.660024+00:00", "block": 14400, "stage": "started", "count": 64, "rss": 333193216, "available": 10612473856}
+{"time": "2026-12-08T12:41:03.706040+00:00", "block": 14400, "stage": "finished", "failed": 0, "sha256": "839bb1797b84303969725630b528a082f725bb52b921deae5028cbc2205920b7"}
+{"time": "2026-12-08T12:41:03.738367+00:00", "block": 14464, "stage": "started", "count": 64, "rss": 333193216, "available": 10602229760}
+{"time": "2026-12-08T12:41:03.779980+00:00", "block": 14464, "stage": "finished", "failed": 0, "sha256": "9c80d5b0b00aeac3c2ac1daf9015532d544920ac94f5ce27e7a5667bbd403d4c"}
+{"time": "2026-12-08T12:41:03.821673+00:00", "block": 14528, "stage": "started", "count": 64, "rss": 333193216, "available": 10637910016}
+{"time": "2026-12-08T12:41:03.885486+00:00", "block": 14528, "stage": "finished", "failed": 0, "sha256": "090936d91d6240f85a583d7b27f9c0b153a6aedbd8e3ce3d004bb2b23709ac9e"}
+{"time": "2026-12-08T12:41:03.922056+00:00", "block": 14592, "stage": "started", "count": 64, "rss": 333197312, "available": 10634608640}
+{"time": "2026-12-08T12:41:03.963247+00:00", "block": 14592, "stage": "finished", "failed": 0, "sha256": "792657b69611ac147008db161aa7793142b511dbf194b962db18ea139e252a9f"}
+{"time": "2026-12-08T12:41:03.998910+00:00", "block": 14656, "stage": "started", "count": 64, "rss": 333197312, "available": 10641260544}
+{"time": "2026-12-08T12:41:04.048374+00:00", "block": 14656, "stage": "finished", "failed": 0, "sha256": "5f365f1be059b1d09d8f5fdb007782b40fb28307e692aa13cdc4a5a1791223aa"}
+{"time": "2026-12-08T12:41:04.081600+00:00", "block": 14720, "stage": "started", "count": 64, "rss": 333197312, "available": 10636615680}
+{"time": "2026-12-08T12:41:04.121717+00:00", "block": 14720, "stage": "finished", "failed": 0, "sha256": "b0a0b8bc22c7f6a0be85e5f2ce42165bb1db7a600a64ba78656cd19929a8ab9a"}
+{"time": "2026-12-08T12:41:04.153816+00:00", "block": 14784, "stage": "started", "count": 64, "rss": 333197312, "available": 10639798272}
+{"time": "2026-12-08T12:41:04.202520+00:00", "block": 14784, "stage": "finished", "failed": 0, "sha256": "8a19eb8bc3964d6d2ddfe74e5ec614c7da90a55a401d440e7337037f380fa572"}
+{"time": "2026-12-08T12:41:04.240403+00:00", "block": 14848, "stage": "started", "count": 64, "rss": 333201408, "available": 10649247744}
+{"time": "2026-12-08T12:41:04.283403+00:00", "block": 14848, "stage": "finished", "failed": 0, "sha256": "dd3ce876b00540819e1a94bbafb2c2cff981480305209bb5250fa19759f18de6"}
+{"time": "2026-12-08T12:41:04.315149+00:00", "block": 14912, "stage": "started", "count": 64, "rss": 333201408, "available": 10644099072}
+{"time": "2026-12-08T12:41:04.349813+00:00", "block": 14912, "stage": "finished", "failed": 0, "sha256": "e736eb0c4eeacd50738c8bd1ebd0260c0859d203becc195f22e668b2e82d731a"}
+{"time": "2026-12-08T12:41:04.381509+00:00", "block": 14976, "stage": "started", "count": 64, "rss": 333201408, "available": 10646454272}
+{"time": "2026-12-08T12:41:04.430297+00:00", "block": 14976, "stage": "finished", "failed": 0, "sha256": "12da2c021f3af3b86250b08018961cecebc55f5afe64b10ca0cd45824456a557"}
+{"time": "2026-12-08T12:41:04.472934+00:00", "block": 15040, "stage": "started", "count": 64, "rss": 333201408, "available": 10651619328}
+{"time": "2026-12-08T12:41:04.519782+00:00", "block": 15040, "stage": "finished", "failed": 0, "sha256": "cbd576b2539d47183111fbcfb939f4e5bc29302d52e5b16151511ce2f2d0c51b"}
+{"time": "2026-12-08T12:41:04.551783+00:00", "block": 15104, "stage": "started", "count": 64, "rss": 333205504, "available": 10647011328}
+{"time": "2026-12-08T12:41:04.593908+00:00", "block": 15104, "stage": "finished", "failed": 0, "sha256": "8ed3d7936b049105cd07b06d4ca1db443344d071811d6366f7d396189096e3d1"}
+{"time": "2026-12-08T12:41:04.634494+00:00", "block": 15168, "stage": "started", "count": 64, "rss": 333205504, "available": 10644127744}
+{"time": "2026-12-08T12:41:04.677495+00:00", "block": 15168, "stage": "finished", "failed": 0, "sha256": "e447d9d24c1e7fdfc7a1b1eedf3c056368bfaa25708e3cae3f259a66c86d9c06"}
+{"time": "2026-12-08T12:41:04.713067+00:00", "block": 15232, "stage": "started", "count": 64, "rss": 333205504, "available": 10649714688}
+{"time": "2026-12-08T12:41:04.756752+00:00", "block": 15232, "stage": "finished", "failed": 0, "sha256": "cde1370e0166328e087374700d435dd5741026fecfae360fc1c7b83e43b0a8f7"}
+{"time": "2026-12-08T12:41:04.794325+00:00", "block": 15296, "stage": "started", "count": 64, "rss": 333205504, "available": 10642833408}
+{"time": "2026-12-08T12:41:04.837443+00:00", "block": 15296, "stage": "finished", "failed": 0, "sha256": "48717f9e115ea34823bd9f439c056dc7abfaa7bd4be2d0c1ed589048d2849409"}
+{"time": "2026-12-08T12:41:04.874555+00:00", "block": 15360, "stage": "started", "count": 64, "rss": 333213696, "available": 10648084480}
+{"time": "2026-12-08T12:41:04.913978+00:00", "block": 15360, "stage": "finished", "failed": 0, "sha256": "44a9df69b25720adc5f8e5b5b4f121dbe4d68990c20cee5191e130b749c93807"}
+{"time": "2026-12-08T12:41:04.947979+00:00", "block": 15424, "stage": "started", "count": 64, "rss": 333213696, "available": 10640207872}
+{"time": "2026-12-08T12:41:04.992125+00:00", "block": 15424, "stage": "finished", "failed": 0, "sha256": "f37edbbc8cf31d94f2682f4303a575651c3d32ebad63eadc89272b24c5c222c9"}
+{"time": "2026-12-08T12:41:05.025376+00:00", "block": 15488, "stage": "started", "count": 64, "rss": 333213696, "available": 10645123072}
+{"time": "2026-12-08T12:41:05.066450+00:00", "block": 15488, "stage": "finished", "failed": 0, "sha256": "dcfd3819e25537ec67f3e90ce0bcc579f8e19cd4eac7a46290ed736731f276d2"}
+{"time": "2026-12-08T12:41:05.100934+00:00", "block": 15552, "stage": "started", "count": 64, "rss": 333213696, "available": 10649767936}
+{"time": "2026-12-08T12:41:05.140560+00:00", "block": 15552, "stage": "finished", "failed": 0, "sha256": "2a14c28342b88122edbf7d30e31cec92984ee51102310afeb3840fa7fcfbdb00"}
+{"time": "2026-12-08T12:41:05.173744+00:00", "block": 15616, "stage": "started", "count": 64, "rss": 333213696, "available": 10634534912}
+{"time": "2026-12-08T12:41:05.222727+00:00", "block": 15616, "stage": "finished", "failed": 0, "sha256": "08557df43e554fa4d7dac4865fb00709ad911650532b4932fdf1dea4c7d02727"}
+{"time": "2026-12-08T12:41:05.260551+00:00", "block": 15680, "stage": "started", "count": 64, "rss": 333213696, "available": 10644676608}
+{"time": "2026-12-08T12:41:05.302551+00:00", "block": 15680, "stage": "finished", "failed": 0, "sha256": "606616fb014da0a068fa54c6574c42de9ec02294805e6cc10717c080dfe25e14"}
+{"time": "2026-12-08T12:41:05.336208+00:00", "block": 15744, "stage": "started", "count": 64, "rss": 333213696, "available": 10636050432}
+{"time": "2026-12-08T12:41:05.373833+00:00", "block": 15744, "stage": "finished", "failed": 0, "sha256": "5b7e210c74b41d5c53b07da636ac9b862a6771443615bdf60ed428b1e042625b"}
+{"time": "2026-12-08T12:41:05.407811+00:00", "block": 15808, "stage": "started", "count": 64, "rss": 333213696, "available": 10637828096}
+{"time": "2026-12-08T12:41:05.448434+00:00", "block": 15808, "stage": "finished", "failed": 0, "sha256": "8edc09c9504ad88a987317815885f0229b6e5dc9a2eb6ceee05befcf51ac426c"}
+{"time": "2026-12-08T12:41:05.482646+00:00", "block": 15872, "stage": "started", "count": 64, "rss": 333217792, "available": 10641244160}
+{"time": "2026-12-08T12:41:05.525745+00:00", "block": 15872, "stage": "finished", "failed": 0, "sha256": "fd81ec61d16ab29f53f2b836c5599521c7b5123e3ba2dbe111c86459f6966cc3"}
+{"time": "2026-12-08T12:41:05.557826+00:00", "block": 15936, "stage": "started", "count": 64, "rss": 333217792, "available": 10635456512}
+{"time": "2026-12-08T12:41:05.595009+00:00", "block": 15936, "stage": "finished", "failed": 0, "sha256": "5c625cb2dbcd8b7a967848906f1adcab45061c88830a4792791ce8e34cf811bd"}
+{"time": "2026-12-08T12:41:05.627254+00:00", "block": 16000, "stage": "started", "count": 64, "rss": 333217792, "available": 10643996672}
+{"time": "2026-12-08T12:41:05.664336+00:00", "block": 16000, "stage": "finished", "failed": 0, "sha256": "1bf42241c8e9590fcf9ceecfa8358a75be489c82099a3bd41bf901360d12c294"}
+{"time": "2026-12-08T12:41:05.697311+00:00", "block": 16064, "stage": "started", "count": 64, "rss": 333217792, "available": 10635468800}
+{"time": "2026-12-08T12:41:05.736718+00:00", "block": 16064, "stage": "finished", "failed": 0, "sha256": "5d3c1b56cdefaf639fdde035cc83ec5e98c90a68e2782b2f2c8936cda3f048b6"}
+{"time": "2026-12-08T12:41:05.766817+00:00", "block": 16128, "stage": "started", "count": 64, "rss": 333217792, "available": 10637893632}
+{"time": "2026-12-08T12:41:05.827788+00:00", "block": 16128, "stage": "finished", "failed": 0, "sha256": "278143fb3bb084ea582796c6c40a521f5cd20445aac969c2ddb6c78b678f1545"}
+{"time": "2026-12-08T12:41:05.865045+00:00", "block": 16192, "stage": "started", "count": 64, "rss": 333217792, "available": 10625040384}
+{"time": "2026-12-08T12:41:05.902646+00:00", "block": 16192, "stage": "finished", "failed": 0, "sha256": "17aa27b9b2017f0d7912533d19a35acb24a122d6c2cf5f6e8451dc95a8eaddf4"}
+{"time": "2026-12-08T12:41:05.937317+00:00", "block": 16256, "stage": "started", "count": 64, "rss": 333217792, "available": 10621976576}
+{"time": "2026-12-08T12:41:05.970684+00:00", "block": 16256, "stage": "finished", "failed": 0, "sha256": "7da2a36c8d0b27ec6b1fbed6b09eb58e799453347b27c627341d62a42501f7c6"}
+{"time": "2026-12-08T12:41:06.003204+00:00", "block": 16320, "stage": "started", "count": 64, "rss": 333217792, "available": 10618363904}
+{"time": "2026-12-08T12:41:06.041224+00:00", "block": 16320, "stage": "finished", "failed": 0, "sha256": "5d81b4f360bcdde90d57e45525f59f21c403b626cf7a58e28ecd7ea03bf668b4"}
+{"time": "2026-12-08T12:41:06.077222+00:00", "block": 16384, "stage": "started", "count": 64, "rss": 333217792, "available": 10621542400}
+{"time": "2026-12-08T12:41:06.111223+00:00", "block": 16384, "stage": "finished", "failed": 0, "sha256": "b0400fa79c74ba0a9f9a5ee4125295f7a2f7accb0cbddcce2b3a0e974ce415f5"}
+{"time": "2026-12-08T12:41:06.145974+00:00", "block": 16448, "stage": "started", "count": 64, "rss": 333217792, "available": 10619113472}
+{"time": "2026-12-08T12:41:06.182655+00:00", "block": 16448, "stage": "finished", "failed": 0, "sha256": "d9076b6a4c2bee844f5fbf9db76a1d26747562eb312a4bf79d2898e1edda448e"}
+{"time": "2026-12-08T12:41:06.215652+00:00", "block": 16512, "stage": "started", "count": 64, "rss": 333217792, "available": 10618990592}
+{"time": "2026-12-08T12:41:06.257105+00:00", "block": 16512, "stage": "finished", "failed": 0, "sha256": "a22b14ffb19c92f798fd5101fec72c32fdd4e2fce28190d02d985861ab30ea01"}
+{"time": "2026-12-08T12:41:06.290835+00:00", "block": 16576, "stage": "started", "count": 64, "rss": 333217792, "available": 10615726080}
+{"time": "2026-12-08T12:41:06.330919+00:00", "block": 16576, "stage": "finished", "failed": 0, "sha256": "c258ecc75fb2258c9c78e131da5483f2196613ea7b17ba2bb56fc38c14ae8a28"}
+{"time": "2026-12-08T12:41:06.365147+00:00", "block": 16640, "stage": "started", "count": 64, "rss": 333217792, "available": 10622103552}
+{"time": "2026-12-08T12:41:06.412099+00:00", "block": 16640, "stage": "finished", "failed": 0, "sha256": "542e57981884c555b7013ddb87fd9a6dc096e027e5183f161474e6177cc13a1a"}
+{"time": "2026-12-08T12:41:06.447948+00:00", "block": 16704, "stage": "started", "count": 64, "rss": 333221888, "available": 10622996480}
+{"time": "2026-12-08T12:41:06.510833+00:00", "block": 16704, "stage": "finished", "failed": 0, "sha256": "bbed6e2e763ee72ded656ffdf21a79cfdc16c37a49cad364c09d933844a4e327"}
+{"time": "2026-12-08T12:41:06.545453+00:00", "block": 16768, "stage": "started", "count": 64, "rss": 333221888, "available": 10620862464}
+{"time": "2026-12-08T12:41:06.590001+00:00", "block": 16768, "stage": "finished", "failed": 0, "sha256": "eb36b767b7935f65c164e043edc0a982f75b919ab0d6b83437998487e1211cd8"}
+{"time": "2026-12-08T12:41:06.631581+00:00", "block": 16832, "stage": "started", "count": 64, "rss": 333221888, "available": 10620272640}
+{"time": "2026-12-08T12:41:06.680432+00:00", "block": 16832, "stage": "finished", "failed": 0, "sha256": "20380ef18894a4a807a09ee200087106bf5a7f540ff27ce111b9d5e629acdf6b"}
+{"time": "2026-12-08T12:41:06.715639+00:00", "block": 16896, "stage": "started", "count": 64, "rss": 333221888, "available": 10620215296}
+{"time": "2026-12-08T12:41:06.759896+00:00", "block": 16896, "stage": "finished", "failed": 0, "sha256": "17f8b84a5142ca189d45149fb3aad190c287e31557ea5a974798f2be7cc1d20e"}
+{"time": "2026-12-08T12:41:06.795665+00:00", "block": 16960, "stage": "started", "count": 64, "rss": 333221888, "available": 10606391296}
+{"time": "2026-12-08T12:41:06.836298+00:00", "block": 16960, "stage": "finished", "failed": 0, "sha256": "f5686912f1323e3dcafa8280957c2f9fb0b63c7863ae7f28ca0727eba288428c"}
+{"time": "2026-12-08T12:41:06.872963+00:00", "block": 17024, "stage": "started", "count": 64, "rss": 333221888, "available": 10610147328}
+{"time": "2026-12-08T12:41:06.913032+00:00", "block": 17024, "stage": "finished", "failed": 0, "sha256": "6ccc063ad22f3582fb7caade6c06e67c01ae05bc8c3f79812a90d6be80c6b435"}
+{"time": "2026-12-08T12:41:06.946713+00:00", "block": 17088, "stage": "started", "count": 64, "rss": 333221888, "available": 10604179456}
+{"time": "2026-12-08T12:41:06.984017+00:00", "block": 17088, "stage": "finished", "failed": 0, "sha256": "09288bccb49884d258ae020239c12e189d75b288cbdbb2e82dd56c20d43d0d27"}
+{"time": "2026-12-08T12:41:07.017973+00:00", "block": 17152, "stage": "started", "count": 64, "rss": 333221888, "available": 10612973568}
+{"time": "2026-12-08T12:41:07.065771+00:00", "block": 17152, "stage": "finished", "failed": 0, "sha256": "fd7b48a041760f6a23715de183dc17682b5c0db6c1fa4a0bc7e1c507d0740e88"}
+{"time": "2026-12-08T12:41:07.099732+00:00", "block": 17216, "stage": "started", "count": 64, "rss": 333221888, "available": 10604679168}
+{"time": "2026-12-08T12:41:07.149469+00:00", "block": 17216, "stage": "finished", "failed": 0, "sha256": "dcf34f68c2871bebed422309e4af1395cb87b8e0748a493a8fabdf4086a8face"}
+{"time": "2026-12-08T12:41:07.186571+00:00", "block": 17280, "stage": "started", "count": 64, "rss": 333221888, "available": 10602872832}
+{"time": "2026-12-08T12:41:07.233833+00:00", "block": 17280, "stage": "finished", "failed": 0, "sha256": "94f79403f23efd6bc9b2f5886f16aec36b50259d1ac6cc834c9ac50083e1b532"}
+{"time": "2026-12-08T12:41:07.267833+00:00", "block": 17344, "stage": "started", "count": 64, "rss": 333221888, "available": 10597175296}
+{"time": "2026-12-08T12:41:07.318308+00:00", "block": 17344, "stage": "finished", "failed": 0, "sha256": "71102273e5c68fa3018720b864beb0a5fde9f1dea08817d4c26ba89309280fef"}
+{"time": "2026-12-08T12:41:07.359717+00:00", "block": 17408, "stage": "started", "count": 64, "rss": 333221888, "available": 10599968768}
+{"time": "2026-12-08T12:41:07.398234+00:00", "block": 17408, "stage": "finished", "failed": 0, "sha256": "6e9683ec7eb7ea8f3619ab5a0ba221e7ce19648ead5a9940bf425f475cbce1a3"}
+{"time": "2026-12-08T12:41:07.434572+00:00", "block": 17472, "stage": "started", "count": 64, "rss": 333221888, "available": 10594250752}
+{"time": "2026-12-08T12:41:07.473979+00:00", "block": 17472, "stage": "finished", "failed": 0, "sha256": "b24beea62cf48a8c92eb73babea49256222adc12d20d0aedca82f2d27000d6d9"}
+{"time": "2026-12-08T12:41:07.509238+00:00", "block": 17536, "stage": "started", "count": 64, "rss": 333221888, "available": 10589114368}
+{"time": "2026-12-08T12:41:07.549963+00:00", "block": 17536, "stage": "finished", "failed": 0, "sha256": "9cbf21994ee34b2c44c3584eb762fc8f07c442c1b68b456cdda145f7ad898f24"}
+{"time": "2026-12-08T12:41:07.582775+00:00", "block": 17600, "stage": "started", "count": 64, "rss": 333221888, "available": 10606186496}
+{"time": "2026-12-08T12:41:07.618740+00:00", "block": 17600, "stage": "finished", "failed": 0, "sha256": "7077788ea6baba53d4737df8c313da82a49590cc288ae6a3e97f1010e6e4e6e1"}
+{"time": "2026-12-08T12:41:07.654608+00:00", "block": 17664, "stage": "started", "count": 64, "rss": 333221888, "available": 10601693184}
+{"time": "2026-12-08T12:41:07.683269+00:00", "block": 17664, "stage": "finished", "failed": 0, "sha256": "a812f1f560d756b5f4d8931a3af09be51abde3e229eb2383110ba5d0f32ca626"}
+{"time": "2026-12-08T12:41:07.716649+00:00", "block": 17728, "stage": "started", "count": 64, "rss": 333221888, "available": 10604695552}
+{"time": "2026-12-08T12:41:07.760310+00:00", "block": 17728, "stage": "finished", "failed": 0, "sha256": "bc105ffa88b3723e7fa08693ee3225a41949be66738d5bc410fcb8bae79c52f3"}
+{"time": "2026-12-08T12:41:07.806828+00:00", "block": 17792, "stage": "started", "count": 64, "rss": 333221888, "available": 10612367360}
+{"time": "2026-12-08T12:41:07.854008+00:00", "block": 17792, "stage": "finished", "failed": 0, "sha256": "4f0af113754e6c266cef73471268362ecefc83a66dd913d3114abe57fcb95953"}
+{"time": "2026-12-08T12:41:07.891278+00:00", "block": 17856, "stage": "started", "count": 64, "rss": 333221888, "available": 10631081984}
+{"time": "2026-12-08T12:41:07.937620+00:00", "block": 17856, "stage": "finished", "failed": 0, "sha256": "57a096a3c461ca2567183d95a1fcaad876f87f8fdc37b05e41d413d715e7e2ef"}
+{"time": "2026-12-08T12:41:07.975037+00:00", "block": 17920, "stage": "started", "count": 64, "rss": 333221888, "available": 10630000640}
+{"time": "2026-12-08T12:41:08.017554+00:00", "block": 17920, "stage": "finished", "failed": 0, "sha256": "94b5f200b655ee70f6214be5b339e4cb9b7126dfed561ce93a58464bbe2556da"}
+{"time": "2026-12-08T12:41:08.050145+00:00", "block": 17984, "stage": "started", "count": 64, "rss": 333221888, "available": 10635014144}
+{"time": "2026-12-08T12:41:08.101623+00:00", "block": 17984, "stage": "finished", "failed": 0, "sha256": "27771a7b246925e4a26b831049a463ae061f99838e59d5db35238c10af1ea9ed"}
+{"time": "2026-12-08T12:41:08.134980+00:00", "block": 18048, "stage": "started", "count": 64, "rss": 333221888, "available": 10638626816}
+{"time": "2026-12-08T12:41:08.182761+00:00", "block": 18048, "stage": "finished", "failed": 0, "sha256": "4e683ea4b0864341aef4ac5aca44225a2c069a1b6b36910899f785e894409a1a"}
+{"time": "2026-12-08T12:41:08.224569+00:00", "block": 18112, "stage": "started", "count": 64, "rss": 333221888, "available": 10629869568}
+{"time": "2026-12-08T12:41:08.266576+00:00", "block": 18112, "stage": "finished", "failed": 0, "sha256": "4c0f3dc06335675c21aa7b32e716bf17c043d6207b4c921b654e46640b1899d2"}
+{"time": "2026-12-08T12:41:08.299695+00:00", "block": 18176, "stage": "started", "count": 64, "rss": 333221888, "available": 10635960320}
+{"time": "2026-12-08T12:41:08.337702+00:00", "block": 18176, "stage": "finished", "failed": 0, "sha256": "325dc8a676fedcce5e1823d0c2dbef22682b752b83345836b8169ed661de6725"}
+{"time": "2026-12-08T12:41:08.371289+00:00", "block": 18240, "stage": "started", "count": 64, "rss": 333221888, "available": 10628759552}
+{"time": "2026-12-08T12:41:08.427947+00:00", "block": 18240, "stage": "finished", "failed": 0, "sha256": "0362da54744aac093432af8db9a37557f98abd62ad905737ec7f0031823b0346"}
+{"time": "2026-12-08T12:41:08.460657+00:00", "block": 18304, "stage": "started", "count": 64, "rss": 333221888, "available": 10632073216}
+{"time": "2026-12-08T12:41:08.512119+00:00", "block": 18304, "stage": "finished", "failed": 0, "sha256": "ea4b042b2a0caac6f0216a8d2ab3c0bbe642dc02de245be382e496ee744f0a22"}
+{"time": "2026-12-08T12:41:08.540904+00:00", "block": 18368, "stage": "started", "count": 64, "rss": 333221888, "available": 10636148736}
+{"time": "2026-12-08T12:41:08.581497+00:00", "block": 18368, "stage": "finished", "failed": 0, "sha256": "c0fa42101000713f60486712883ff8f77b04b86d92d4bdaf8bf19a0612fba7d8"}
+{"time": "2026-12-08T12:41:08.615883+00:00", "block": 18432, "stage": "started", "count": 64, "rss": 333221888, "available": 10633977856}
+{"time": "2026-12-08T12:41:08.664320+00:00", "block": 18432, "stage": "finished", "failed": 0, "sha256": "479c1cb3ebdb9c64fcef6dbafc1f28ef137f2bc5e94f0e906d6f547d996516dc"}
+{"time": "2026-12-08T12:41:08.698576+00:00", "block": 18496, "stage": "started", "count": 64, "rss": 333225984, "available": 10634301440}
+{"time": "2026-12-08T12:41:08.739889+00:00", "block": 18496, "stage": "finished", "failed": 0, "sha256": "9aaf0f93f8dce140e4434a551885c28bdfb6cb95e027654c86b6a087026f3364"}
+{"time": "2026-12-08T12:41:08.774780+00:00", "block": 18560, "stage": "started", "count": 64, "rss": 333225984, "available": 10637672448}
+{"time": "2026-12-08T12:41:08.805586+00:00", "block": 18560, "stage": "finished", "failed": 0, "sha256": "bb61a335e36eba9be48392fc14da33aa129f30a077bee77c3ee9a02d4299d214"}
+{"time": "2026-12-08T12:41:08.838479+00:00", "block": 18624, "stage": "started", "count": 64, "rss": 333225984, "available": 10639220736}
+{"time": "2026-12-08T12:41:08.887216+00:00", "block": 18624, "stage": "finished", "failed": 0, "sha256": "57c775fb51ed742d6da4ce79ab32ae314369b4bd24cec097aaa3ba90698ae596"}
+{"time": "2026-12-08T12:41:08.921662+00:00", "block": 18688, "stage": "started", "count": 64, "rss": 333230080, "available": 10630033408}
+{"time": "2026-12-08T12:41:08.964364+00:00", "block": 18688, "stage": "finished", "failed": 0, "sha256": "d1536812fbdb5780961bffb91914cd81d6daa2356b77014ab1bee03563f2f0a5"}
+{"time": "2026-12-08T12:41:08.997434+00:00", "block": 18752, "stage": "started", "count": 64, "rss": 333230080, "available": 10636779520}
+{"time": "2026-12-08T12:41:09.044493+00:00", "block": 18752, "stage": "finished", "failed": 0, "sha256": "0a67ee7eab5fc24394e86e656c10d479d02c7e131bf85926f8589e852893dec5"}
+{"time": "2026-12-08T12:41:09.089076+00:00", "block": 18816, "stage": "started", "count": 64, "rss": 333230080, "available": 10644353024}
+{"time": "2026-12-08T12:41:09.136710+00:00", "block": 18816, "stage": "finished", "failed": 0, "sha256": "b03953983d1ddbaa020fe3eb7003b55515147daafccfaefa2d9b4faab1b37299"}
+{"time": "2026-12-08T12:41:09.180962+00:00", "block": 18880, "stage": "started", "count": 64, "rss": 333230080, "available": 10638434304}
+{"time": "2026-12-08T12:41:09.229564+00:00", "block": 18880, "stage": "finished", "failed": 0, "sha256": "2bc00290e44bb3f84a8c654efbd1e338ba2efb733e96b16b7173e3bb0559475a"}
+{"time": "2026-12-08T12:41:09.262564+00:00", "block": 18944, "stage": "started", "count": 64, "rss": 333230080, "available": 10641829888}
+{"time": "2026-12-08T12:41:09.308441+00:00", "block": 18944, "stage": "finished", "failed": 0, "sha256": "b42cd512e4c57ee8cb38fbe45e593a9cf71a88134694299e57a7dbe1b6f5f94c"}
+{"time": "2026-12-08T12:41:09.341660+00:00", "block": 19008, "stage": "started", "count": 64, "rss": 333230080, "available": 10640621568}
+{"time": "2026-12-08T12:41:09.391473+00:00", "block": 19008, "stage": "finished", "failed": 0, "sha256": "a980cbec3810b38afb4a65388c44cc74eb6b10758dc730a354d68aa5a874f0f2"}
+{"time": "2026-12-08T12:41:09.425472+00:00", "block": 19072, "stage": "started", "count": 64, "rss": 333230080, "available": 10636697600}
+{"time": "2026-12-08T12:41:09.457472+00:00", "block": 19072, "stage": "finished", "failed": 0, "sha256": "4d7a6b79fe482004618fd2d58b6f2b958b0da5633796a9801506c1d7a75659c0"}
+{"time": "2026-12-08T12:41:09.491477+00:00", "block": 19136, "stage": "started", "count": 64, "rss": 333230080, "available": 10634813440}
+{"time": "2026-12-08T12:41:09.541119+00:00", "block": 19136, "stage": "finished", "failed": 0, "sha256": "fd0ce7b407e912b611a63aeacc7f0421dad4964343ccb5dec6ae615fc04a3008"}
+{"time": "2026-12-08T12:41:09.579234+00:00", "block": 19200, "stage": "started", "count": 64, "rss": 333230080, "available": 10638864384}
+{"time": "2026-12-08T12:41:09.618575+00:00", "block": 19200, "stage": "finished", "failed": 0, "sha256": "9dd5d224afa758914dda7806eb558efb31b30d22056e2f65c4e985ecd7c40ea7"}
+{"time": "2026-12-08T12:41:09.652239+00:00", "block": 19264, "stage": "started", "count": 64, "rss": 333230080, "available": 10632433664}
+{"time": "2026-12-08T12:41:09.698655+00:00", "block": 19264, "stage": "finished", "failed": 0, "sha256": "765a6d469edc2127728bae0c2facf1413d584e7ad1c6ca126c46b4b625640bf9"}
+{"time": "2026-12-08T12:41:09.735656+00:00", "block": 19328, "stage": "started", "count": 64, "rss": 333230080, "available": 10636058624}
+{"time": "2026-12-08T12:41:09.778137+00:00", "block": 19328, "stage": "finished", "failed": 0, "sha256": "3f4752d48a9d6377795929c7b7d8aa6c34bd7a57ea7f85665b446bb14774c026"}
+{"time": "2026-12-08T12:41:09.808294+00:00", "block": 19392, "stage": "started", "count": 64, "rss": 333230080, "available": 10621415424}
+{"time": "2026-12-08T12:41:09.847717+00:00", "block": 19392, "stage": "finished", "failed": 0, "sha256": "cac4b6fba59b8b2b3430f0b78a3a1ce2d6ef26e6d2ca9a556551b59504a5bd8c"}
+{"time": "2026-12-08T12:41:09.883201+00:00", "block": 19456, "stage": "started", "count": 64, "rss": 333230080, "available": 10613530624}
+{"time": "2026-12-08T12:41:09.927153+00:00", "block": 19456, "stage": "finished", "failed": 0, "sha256": "4a481a2443e6ca0d4e2f02c088f1728d3968613e122ed3e648df75cf724489db"}
+{"time": "2026-12-08T12:41:09.963228+00:00", "block": 19520, "stage": "started", "count": 64, "rss": 333230080, "available": 10617032704}
+{"time": "2026-12-08T12:41:10.013772+00:00", "block": 19520, "stage": "finished", "failed": 0, "sha256": "cf94cc28b9b3d23331441294d85e2a378a8a29e123e510271a52e93f40b53d99"}
+{"time": "2026-12-08T12:41:10.048764+00:00", "block": 19584, "stage": "started", "count": 64, "rss": 333230080, "available": 10628947968}
+{"time": "2026-12-08T12:41:10.096715+00:00", "block": 19584, "stage": "finished", "failed": 0, "sha256": "8aa660d7b7f310a85e05e9a0bc7ec4148fc0c496ff6c10faacd431beee1942f5"}
+{"time": "2026-12-08T12:41:10.130339+00:00", "block": 19648, "stage": "started", "count": 64, "rss": 333230080, "available": 10627289088}
+{"time": "2026-12-08T12:41:10.164339+00:00", "block": 19648, "stage": "finished", "failed": 0, "sha256": "fbe8c04e21486260ed6def5c4f370d52cbaa4e9db1da3a57cc61fb28d07289d2"}
+{"time": "2026-12-08T12:41:10.198418+00:00", "block": 19712, "stage": "started", "count": 64, "rss": 333230080, "available": 10636632064}
+{"time": "2026-12-08T12:41:10.246162+00:00", "block": 19712, "stage": "finished", "failed": 0, "sha256": "fc2a1908fd7c2e3ee4fbef8155e54156815cf89237dbaa80be3ea359e87a34f9"}
+{"time": "2026-12-08T12:41:10.278685+00:00", "block": 19776, "stage": "started", "count": 64, "rss": 333230080, "available": 10632720384}
+{"time": "2026-12-08T12:41:10.318811+00:00", "block": 19776, "stage": "finished", "failed": 0, "sha256": "4b2e14f37b942bba73f3bad0feb714badf5cfbb70637d4333e24b3b5bbea71c3"}
+{"time": "2026-12-08T12:41:10.352224+00:00", "block": 19840, "stage": "started", "count": 64, "rss": 333230080, "available": 10635186176}
+{"time": "2026-12-08T12:41:10.406612+00:00", "block": 19840, "stage": "finished", "failed": 0, "sha256": "eba97db622899ebdb630d18dd940f9decd6798cfe9184f6b113624b105aa1867"}
+{"time": "2026-12-08T12:41:10.441336+00:00", "block": 19904, "stage": "started", "count": 64, "rss": 333230080, "available": 10630520832}
+{"time": "2026-12-08T12:41:10.476729+00:00", "block": 19904, "stage": "finished", "failed": 0, "sha256": "48dd1ae870eac8f27dd46a2b364ad150d895a737d0f6350c182c99cf17adc382"}
+{"time": "2026-12-08T12:41:10.506287+00:00", "block": 19968, "stage": "started", "count": 64, "rss": 333230080, "available": 10627379200}
+{"time": "2026-12-08T12:41:10.542988+00:00", "block": 19968, "stage": "finished", "failed": 0, "sha256": "6b49ae35b7686af9afd7b771be99a8989ae4249b7cbb95e823844c4dfc90274b"}
+{"time": "2026-12-08T12:41:10.573987+00:00", "block": 20032, "stage": "started", "count": 64, "rss": 333230080, "available": 10628542464}
+{"time": "2026-12-08T12:41:10.618921+00:00", "block": 20032, "stage": "finished", "failed": 0, "sha256": "f281300dc73a79d8c9140aecab424ac0bda82b3280f933525cd842c5c4cbd1ba"}
+{"time": "2026-12-08T12:41:10.654249+00:00", "block": 20096, "stage": "started", "count": 64, "rss": 333230080, "available": 10624110592}
+{"time": "2026-12-08T12:41:10.689719+00:00", "block": 20096, "stage": "finished", "failed": 0, "sha256": "f3fe56f3e9f6327f00904d29e2897a26b7e032a5ced6f05102f5394169f40937"}
+{"time": "2026-12-08T12:41:10.727587+00:00", "block": 20160, "stage": "started", "count": 64, "rss": 333230080, "available": 10614566912}
+{"time": "2026-12-08T12:41:10.769360+00:00", "block": 20160, "stage": "finished", "failed": 0, "sha256": "e8e2122230fac6a9058da44c489819b4bc6973057cb9f186b0d94074e2879be3"}
+{"time": "2026-12-08T12:41:10.804686+00:00", "block": 20224, "stage": "started", "count": 64, "rss": 333230080, "available": 10606653440}
+{"time": "2026-12-08T12:41:10.842252+00:00", "block": 20224, "stage": "finished", "failed": 0, "sha256": "c23833a2abe3982363910d6fb026105ee38227b81ff114b883d52f3657771188"}
+{"time": "2026-12-08T12:41:10.878706+00:00", "block": 20288, "stage": "started", "count": 64, "rss": 333230080, "available": 10605203456}
+{"time": "2026-12-08T12:41:10.907712+00:00", "block": 20288, "stage": "finished", "failed": 0, "sha256": "a62b8f3a968de7ccfb951a5897862536a75848cf896e24a7e96c1939ad3b4f98"}
+{"time": "2026-12-08T12:41:10.950355+00:00", "block": 20352, "stage": "started", "count": 64, "rss": 333230080, "available": 10599059456}
+{"time": "2026-12-08T12:41:10.999554+00:00", "block": 20352, "stage": "finished", "failed": 0, "sha256": "02a25388308f670ed8ff0b2a2d39739ff207e480b73b5b34bab54b81b4b88811"}
+{"time": "2026-12-08T12:41:11.033634+00:00", "block": 20416, "stage": "started", "count": 64, "rss": 333230080, "available": 10602868736}
+{"time": "2026-12-08T12:41:11.083863+00:00", "block": 20416, "stage": "finished", "failed": 0, "sha256": "a0b23cffda04d8f8752959f0d8f5193b25e3a64e56b88b46c91b2f64869ab6f8"}
+{"time": "2026-12-08T12:41:11.117395+00:00", "block": 20480, "stage": "started", "count": 64, "rss": 333230080, "available": 10609795072}
+{"time": "2026-12-08T12:41:11.162034+00:00", "block": 20480, "stage": "finished", "failed": 0, "sha256": "0977dad811f0ca4bf7cad96203ae6785ad1e4ea461cd1a4e65aff1a3e33367bb"}
+{"time": "2026-12-08T12:41:11.191823+00:00", "block": 20544, "stage": "started", "count": 64, "rss": 333230080, "available": 10605813760}
+{"time": "2026-12-08T12:41:11.238312+00:00", "block": 20544, "stage": "finished", "failed": 0, "sha256": "5d7c50afd2c59c1f191d8d154fffa92076ac841ef7782b5303be2352f2aaf02e"}
+{"time": "2026-12-08T12:41:11.269313+00:00", "block": 20608, "stage": "started", "count": 64, "rss": 333230080, "available": 10606297088}
+{"time": "2026-12-08T12:41:11.316028+00:00", "block": 20608, "stage": "finished", "failed": 0, "sha256": "3fc0175612d5702519bcc67e081785ac6ca7821e901a173b7602838113003cb4"}
+{"time": "2026-12-08T12:41:11.350019+00:00", "block": 20672, "stage": "started", "count": 64, "rss": 333230080, "available": 10599497728}
+{"time": "2026-12-08T12:41:11.397149+00:00", "block": 20672, "stage": "finished", "failed": 0, "sha256": "bceb7ef680fe630d63c7a8f9766a7286e7391c5c053ced70009d5bb078b96d61"}
+{"time": "2026-12-08T12:41:11.430731+00:00", "block": 20736, "stage": "started", "count": 64, "rss": 333230080, "available": 10604417024}
+{"time": "2026-12-08T12:41:11.476957+00:00", "block": 20736, "stage": "finished", "failed": 0, "sha256": "50b3f8f047724ae5fccb533d59ed5861bfbe950cdd7238e1b385762ccac71b59"}
+{"time": "2026-12-08T12:41:11.510386+00:00", "block": 20800, "stage": "started", "count": 64, "rss": 333230080, "available": 10598215680}
+{"time": "2026-12-08T12:41:11.563753+00:00", "block": 20800, "stage": "finished", "failed": 0, "sha256": "df5d5249b5d619d30ff236d26a8864bf0e54cc83f5d164d9faf8aae88dbd930c"}
+{"time": "2026-12-08T12:41:11.604380+00:00", "block": 20864, "stage": "started", "count": 64, "rss": 333230080, "available": 10602266624}
+{"time": "2026-12-08T12:41:11.656646+00:00", "block": 20864, "stage": "finished", "failed": 0, "sha256": "495178e8ef1925916bdf2807c3d64c63f480809b2e46b496bbc8c09ace293af4"}
+{"time": "2026-12-08T12:41:11.697710+00:00", "block": 20928, "stage": "started", "count": 64, "rss": 333230080, "available": 10595467264}
+{"time": "2026-12-08T12:41:11.738651+00:00", "block": 20928, "stage": "finished", "failed": 0, "sha256": "15f328943bf02cdd9c4ab5dd1fd9c3c4a67faf8700ed68849a3ab792f743dc53"}
+{"time": "2026-12-08T12:41:11.783279+00:00", "block": 20992, "stage": "started", "count": 64, "rss": 333230080, "available": 10585649152}
+{"time": "2026-12-08T12:41:11.812774+00:00", "block": 20992, "stage": "finished", "failed": 0, "sha256": "46f03c5bc62e3edcf1f89e7ebed78a8c3dfba0f2bab8ad8daaf9f6b9c1471ecb"}
+{"time": "2026-12-08T12:41:11.848859+00:00", "block": 21056, "stage": "started", "count": 64, "rss": 333230080, "available": 10626523136}
+{"time": "2026-12-08T12:41:11.885759+00:00", "block": 21056, "stage": "finished", "failed": 0, "sha256": "26ba2957b59ed7298c01be07edb176feefadd9401420cbe0b8d106c053acf54c"}
+{"time": "2026-12-08T12:41:11.920684+00:00", "block": 21120, "stage": "started", "count": 64, "rss": 333230080, "available": 10619736064}
+{"time": "2026-12-08T12:41:11.964522+00:00", "block": 21120, "stage": "finished", "failed": 0, "sha256": "f81f0a5bb030ff4a7864f2efc5f171029648594ea5321c09ac4556c280a12f34"}
+{"time": "2026-12-08T12:41:11.996473+00:00", "block": 21184, "stage": "started", "count": 64, "rss": 333230080, "available": 10631618560}
+{"time": "2026-12-08T12:41:12.030531+00:00", "block": 21184, "stage": "finished", "failed": 0, "sha256": "0ccedc02a8902a0ceff109fe19cf5bff95be1b0f0d3768e2461bac6b01510e2b"}
+{"time": "2026-12-08T12:41:12.065674+00:00", "block": 21248, "stage": "started", "count": 64, "rss": 333230080, "available": 10638602240}
+{"time": "2026-12-08T12:41:12.108040+00:00", "block": 21248, "stage": "finished", "failed": 0, "sha256": "8597b30b76da57694dbe2aeb52481cfc5e84a1517feca4d6f66f6b1646a5e81e"}
+{"time": "2026-12-08T12:41:12.141831+00:00", "block": 21312, "stage": "started", "count": 64, "rss": 333234176, "available": 10626400256}
+{"time": "2026-12-08T12:41:12.187932+00:00", "block": 21312, "stage": "finished", "failed": 0, "sha256": "45bf3e8030937c9458375b3d9df2dc4a391c22246553b9f1a2b5d9bb4994b4b9"}
+{"time": "2026-12-08T12:41:12.221664+00:00", "block": 21376, "stage": "started", "count": 64, "rss": 333234176, "available": 10627858432}
+{"time": "2026-12-08T12:41:12.267107+00:00", "block": 21376, "stage": "finished", "failed": 0, "sha256": "8d7b611dd81f8f00f7f8eb67db928c80bfd67b9567fdbea501478074eb3f3f3d"}
+{"time": "2026-12-08T12:41:12.301881+00:00", "block": 21440, "stage": "started", "count": 64, "rss": 333221888, "available": 10638372864}
+{"time": "2026-12-08T12:41:12.347352+00:00", "block": 21440, "stage": "finished", "failed": 0, "sha256": "06c5f7417a59670d63c12a30824c8c0f452921c6a5ca389e47ddec970f6f10da"}
+{"time": "2026-12-08T12:41:12.381209+00:00", "block": 21504, "stage": "started", "count": 64, "rss": 333221888, "available": 10632241152}
+{"time": "2026-12-08T12:41:12.432255+00:00", "block": 21504, "stage": "finished", "failed": 0, "sha256": "25aac6b5f2dbb5864e4480f1eb082e8d93aa6826c42d565345ce9eb15248931d"}
+{"time": "2026-12-08T12:41:12.474065+00:00", "block": 21568, "stage": "started", "count": 64, "rss": 333221888, "available": 10636185600}
+{"time": "2026-12-08T12:41:12.524988+00:00", "block": 21568, "stage": "finished", "failed": 0, "sha256": "0f8125927ee3e3895058925725661b3f767c5b21b21034fc0636f7b6be06dd2a"}
+{"time": "2026-12-08T12:41:12.556648+00:00", "block": 21632, "stage": "started", "count": 64, "rss": 333221888, "available": 10639376384}
+{"time": "2026-12-08T12:41:12.598652+00:00", "block": 21632, "stage": "finished", "failed": 0, "sha256": "d086d91cd8c60f93daa10d3d73c19b5bfdf6cc6060dfc82f03ac1c010d15bc47"}
+{"time": "2026-12-08T12:41:12.630406+00:00", "block": 21696, "stage": "started", "count": 64, "rss": 333221888, "available": 10635694080}
+{"time": "2026-12-08T12:41:12.667799+00:00", "block": 21696, "stage": "finished", "failed": 0, "sha256": "158d90d91dc4d6b208fe22221489c3d2ae3075166efa14bcd02d1e713c61ab1d"}
+{"time": "2026-12-08T12:41:12.713739+00:00", "block": 21760, "stage": "started", "count": 64, "rss": 333221888, "available": 10636353536}
+{"time": "2026-12-08T12:41:12.748462+00:00", "block": 21760, "stage": "finished", "failed": 0, "sha256": "e5b4b83c73cd89cec84b8e736af90ada57c216f31932dc530485da60e12b5f53"}
+{"time": "2026-12-08T12:41:12.789227+00:00", "block": 21824, "stage": "started", "count": 64, "rss": 333221888, "available": 10626834432}
+{"time": "2026-12-08T12:41:12.817229+00:00", "block": 21824, "stage": "finished", "failed": 0, "sha256": "76c7305a4584948d9f9d78c43e2f83943371aabadbcad1d89f8eb8d7d4357f59"}
+{"time": "2026-12-08T12:41:12.862424+00:00", "block": 21888, "stage": "started", "count": 64, "rss": 333221888, "available": 10633121792}
+{"time": "2026-12-08T12:41:12.891761+00:00", "block": 21888, "stage": "finished", "failed": 0, "sha256": "15d0c75ea28964a8ca9d1286ab8633068827b05058111f88e924961af9613a56"}
+{"time": "2026-12-08T12:41:12.929498+00:00", "block": 21952, "stage": "started", "count": 64, "rss": 333221888, "available": 10625658880}
+{"time": "2026-12-08T12:41:12.959990+00:00", "block": 21952, "stage": "finished", "failed": 0, "sha256": "bbfdb18823428804944ffb438597903e00fa8847b0ef6ebf07e59d2c189c0de2"}
+{"time": "2026-12-08T12:41:12.994507+00:00", "block": 22016, "stage": "started", "count": 64, "rss": 333221888, "available": 10632568832}
+{"time": "2026-12-08T12:41:13.047983+00:00", "block": 22016, "stage": "finished", "failed": 0, "sha256": "32e50fa583b18ec76efc6c240cdec5cfa7b11609f9ef93215cc86444503d0e25"}
+{"time": "2026-12-08T12:41:13.086816+00:00", "block": 22080, "stage": "started", "count": 64, "rss": 333221888, "available": 10642014208}
+{"time": "2026-12-08T12:41:13.145845+00:00", "block": 22080, "stage": "finished", "failed": 0, "sha256": "1fff8373fbb7e7b1748d0155cad9f583631be8358c9bd6dd8779b14dbe153ed4"}
+{"time": "2026-12-08T12:41:13.179887+00:00", "block": 22144, "stage": "started", "count": 64, "rss": 333221888, "available": 10631311360}
+{"time": "2026-12-08T12:41:13.229682+00:00", "block": 22144, "stage": "finished", "failed": 0, "sha256": "7d8d5348479ab42f29ada16a88c4b65c470d40ad4854f2ff81fd3f7f0dd37eea"}
+{"time": "2026-12-08T12:41:13.269088+00:00", "block": 22208, "stage": "started", "count": 64, "rss": 333221888, "available": 10638819328}
+{"time": "2026-12-08T12:41:13.313863+00:00", "block": 22208, "stage": "finished", "failed": 0, "sha256": "2a6ba52a5a5a1c7a6352454b4f8ee3d54e4a6a8dc7f86d538a1114b9f25958eb"}
+{"time": "2026-12-08T12:41:13.346483+00:00", "block": 22272, "stage": "started", "count": 64, "rss": 333221888, "available": 10638454784}
+{"time": "2026-12-08T12:41:13.390387+00:00", "block": 22272, "stage": "finished", "failed": 0, "sha256": "ed62a2086b73ac85747203a2087a6f80ecf6ea5d25de3a934e2e6a4f090c6680"}
+{"time": "2026-12-08T12:41:13.424191+00:00", "block": 22336, "stage": "started", "count": 64, "rss": 333221888, "available": 10641137664}
+{"time": "2026-12-08T12:41:13.473847+00:00", "block": 22336, "stage": "finished", "failed": 0, "sha256": "46bf096ec4faff48f7bf5c13f3d80063180ed8f422657dbac9b246d5acc417dd"}
+{"time": "2026-12-08T12:41:13.514612+00:00", "block": 22400, "stage": "started", "count": 64, "rss": 333221888, "available": 10638327808}
+{"time": "2026-12-08T12:41:13.564034+00:00", "block": 22400, "stage": "finished", "failed": 0, "sha256": "0073aa0f454ec71dc42dbe0475eba1c38e1f2060f48023d94f506300c4c47ec2"}
+{"time": "2026-12-08T12:41:13.599636+00:00", "block": 22464, "stage": "started", "count": 64, "rss": 333221888, "available": 10635763712}
+{"time": "2026-12-08T12:41:13.641851+00:00", "block": 22464, "stage": "finished", "failed": 0, "sha256": "ef715209c8cfa1b1e7940277754bafe1140c642475723e39490f0e9a7e72d89f"}
+{"time": "2026-12-08T12:41:13.675519+00:00", "block": 22528, "stage": "started", "count": 64, "rss": 333221888, "available": 10638163968}
+{"time": "2026-12-08T12:41:13.724689+00:00", "block": 22528, "stage": "finished", "failed": 0, "sha256": "9b787e3b27259d7f2080fe7b482e7310e616266cd0b45bda839d71ac01e31c40"}
+{"time": "2026-12-08T12:41:13.758343+00:00", "block": 22592, "stage": "started", "count": 64, "rss": 333221888, "available": 10628501504}
+{"time": "2026-12-08T12:41:13.802965+00:00", "block": 22592, "stage": "finished", "failed": 0, "sha256": "e34f6a0555d80da52fbd1df54a77afa5d2481051f6e76861bc677f225c69b7ac"}
+{"time": "2026-12-08T12:41:13.833795+00:00", "block": 22656, "stage": "started", "count": 64, "rss": 333221888, "available": 10623479808}
+{"time": "2026-12-08T12:41:13.873996+00:00", "block": 22656, "stage": "finished", "failed": 0, "sha256": "b69b55c629199d94ca8bed57e9b4add09b7cf7b2cecd7d9f0175b068ca470654"}
+{"time": "2026-12-08T12:41:13.905060+00:00", "block": 22720, "stage": "started", "count": 64, "rss": 333221888, "available": 10616561664}
+{"time": "2026-12-08T12:41:13.947832+00:00", "block": 22720, "stage": "finished", "failed": 0, "sha256": "a9101438bfd2a7c26bd9fc15d6b2c1195b7fb806b94b5ec5d59c847be7a68f92"}
+{"time": "2026-12-08T12:41:13.980352+00:00", "block": 22784, "stage": "started", "count": 64, "rss": 333201408, "available": 10622930944}
+{"time": "2026-12-08T12:41:14.026726+00:00", "block": 22784, "stage": "finished", "failed": 0, "sha256": "a07189909032884c7d41885915aa784e8a683e61bf3ab35f6db2b8948ef58c4e"}
+{"time": "2026-12-08T12:41:14.058470+00:00", "block": 22848, "stage": "started", "count": 64, "rss": 333201408, "available": 10622664704}
+{"time": "2026-12-08T12:41:14.086899+00:00", "block": 22848, "stage": "finished", "failed": 0, "sha256": "070cf3e4db2618068ddf2a0a1fcffd3df4456fa872d86757b5f19b51e22ca977"}
+{"time": "2026-12-08T12:41:14.121738+00:00", "block": 22912, "stage": "started", "count": 64, "rss": 333201408, "available": 10618990592}
+{"time": "2026-12-08T12:41:14.166738+00:00", "block": 22912, "stage": "finished", "failed": 0, "sha256": "1ac7198c9f1985a4310f7d50348e76e81bfeca923494453d19d605961cf53dfe"}
+{"time": "2026-12-08T12:41:14.200384+00:00", "block": 22976, "stage": "started", "count": 64, "rss": 333205504, "available": 10618953728}
+{"time": "2026-12-08T12:41:14.238157+00:00", "block": 22976, "stage": "finished", "failed": 0, "sha256": "aa313ed83121bd3a302c6a7b6a22c807ec456a290d688bedcc7392e0a583ea37"}
+{"time": "2026-12-08T12:41:14.271310+00:00", "block": 23040, "stage": "started", "count": 64, "rss": 333205504, "available": 10624086016}
+{"time": "2026-12-08T12:41:14.314327+00:00", "block": 23040, "stage": "finished", "failed": 0, "sha256": "c78fd2614f36633479db02c7cccd8d93567de68abd49d172ad12efa21ff22bde"}
+{"time": "2026-12-08T12:41:14.346328+00:00", "block": 23104, "stage": "started", "count": 64, "rss": 333205504, "available": 10619301888}
+{"time": "2026-12-08T12:41:14.397327+00:00", "block": 23104, "stage": "finished", "failed": 0, "sha256": "608f0a4ce6fbeee9d691be0f47eeefbbeb791e2d7e33a4dea48a74311f3ee34b"}
+{"time": "2026-12-08T12:41:14.430970+00:00", "block": 23168, "stage": "started", "count": 64, "rss": 333205504, "available": 10621599744}
+{"time": "2026-12-08T12:41:14.471433+00:00", "block": 23168, "stage": "finished", "failed": 0, "sha256": "83f9ff1fc0a517f5f35a6166805f2e6976dbe925c81e7bb550289e46749e6f2c"}
+{"time": "2026-12-08T12:41:14.504451+00:00", "block": 23232, "stage": "started", "count": 64, "rss": 333205504, "available": 10625073152}
+{"time": "2026-12-08T12:41:14.553414+00:00", "block": 23232, "stage": "finished", "failed": 0, "sha256": "3a672b68453e3faf5643183dc9d0cb49fdd67c3af8a7a99f9f5967e2b3de9167"}
+{"time": "2026-12-08T12:41:14.588372+00:00", "block": 23296, "stage": "started", "count": 64, "rss": 333205504, "available": 10624499712}
+{"time": "2026-12-08T12:41:14.641268+00:00", "block": 23296, "stage": "finished", "failed": 0, "sha256": "d30213e9eddb1db634571485c61d30509ef6184f1965d8b9acf60b024f8779db"}
+{"time": "2026-12-08T12:41:14.682653+00:00", "block": 23360, "stage": "started", "count": 64, "rss": 333205504, "available": 10618089472}
+{"time": "2026-12-08T12:41:14.719648+00:00", "block": 23360, "stage": "finished", "failed": 0, "sha256": "52df13ce2dac6fb5b5c58396ab2c1a1c3344c492873fac46d8e655a1ccc56cfc"}
+{"time": "2026-12-08T12:41:14.754261+00:00", "block": 23424, "stage": "started", "count": 64, "rss": 333205504, "available": 10610667520}
+{"time": "2026-12-08T12:41:14.795338+00:00", "block": 23424, "stage": "finished", "failed": 0, "sha256": "60750199e3e8b8598c453610326058622ee437cc4b5f897a152b4d200c0036b2"}
+{"time": "2026-12-08T12:41:14.829345+00:00", "block": 23488, "stage": "started", "count": 64, "rss": 333205504, "available": 10602409984}
+{"time": "2026-12-08T12:41:14.861951+00:00", "block": 23488, "stage": "finished", "failed": 0, "sha256": "b0fa04d57962774572fbb91ca1134480d24374bf15196ecd99ac4d6f444ac069"}
+{"time": "2026-12-08T12:41:14.896463+00:00", "block": 23552, "stage": "started", "count": 64, "rss": 333205504, "available": 10605805568}
+{"time": "2026-12-08T12:41:14.935789+00:00", "block": 23552, "stage": "finished", "failed": 0, "sha256": "50f2269ce12920e0b06a5847201dd0535af6b5af720127ee6eabf14ef6468a57"}
+{"time": "2026-12-08T12:41:14.971081+00:00", "block": 23616, "stage": "started", "count": 64, "rss": 333205504, "available": 10607390720}
+{"time": "2026-12-08T12:41:15.020681+00:00", "block": 23616, "stage": "finished", "failed": 0, "sha256": "3b7b4e47a40d5ade7432e8e24123895a1c98508d2e9dcd5f25063ca3118c742b"}
+{"time": "2026-12-08T12:41:15.056221+00:00", "block": 23680, "stage": "started", "count": 64, "rss": 333205504, "available": 10610929664}
+{"time": "2026-12-08T12:41:15.097219+00:00", "block": 23680, "stage": "finished", "failed": 0, "sha256": "8b557be80b9e929b821ea6252f06cfbdabe31199365f0aa9fcf820884676b27a"}
+{"time": "2026-12-08T12:41:15.131577+00:00", "block": 23744, "stage": "started", "count": 64, "rss": 333205504, "available": 10602786816}
+{"time": "2026-12-08T12:41:15.175321+00:00", "block": 23744, "stage": "finished", "failed": 0, "sha256": "814c00ab7917e451c87fd4ecf6ff2e64f3fffab601ba804f825815af3e62bae5"}
+{"time": "2026-12-08T12:41:15.206764+00:00", "block": 23808, "stage": "started", "count": 64, "rss": 333205504, "available": 10606522368}
+{"time": "2026-12-08T12:41:15.252721+00:00", "block": 23808, "stage": "finished", "failed": 0, "sha256": "f6e2868dbf8f1d275974ff8de775485550482fe82e8aecef4dfb3a69614eeee9"}
+{"time": "2026-12-08T12:41:15.283835+00:00", "block": 23872, "stage": "started", "count": 64, "rss": 333205504, "available": 10607362048}
+{"time": "2026-12-08T12:41:15.325907+00:00", "block": 23872, "stage": "finished", "failed": 0, "sha256": "060cec7250bc7d91de09331d8ac73599f48a02a5dba8ba4d26dd400750f42ce2"}
+{"time": "2026-12-08T12:41:15.357906+00:00", "block": 23936, "stage": "started", "count": 64, "rss": 333205504, "available": 10604146688}
+{"time": "2026-12-08T12:41:15.399940+00:00", "block": 23936, "stage": "finished", "failed": 0, "sha256": "14736f7d5a305e5fcf2dafc7aa043714bcca043f14e10fa71869fb8addaed676"}
+{"time": "2026-12-08T12:41:15.433882+00:00", "block": 24000, "stage": "started", "count": 64, "rss": 333205504, "available": 10609356800}
+{"time": "2026-12-08T12:41:15.477831+00:00", "block": 24000, "stage": "finished", "failed": 0, "sha256": "f1d3c8e34ebac34797f537b2d7a13dc8cb6b597cef57b9d8081640965683c9c6"}
+{"time": "2026-12-08T12:41:15.512976+00:00", "block": 24064, "stage": "started", "count": 64, "rss": 333205504, "available": 10606030848}
+{"time": "2026-12-08T12:41:15.545728+00:00", "block": 24064, "stage": "finished", "failed": 0, "sha256": "1ce7c68fecfcb0bd24ef003cc5174a9af753b45e35ae1465d1d346a3aa03d0db"}
+{"time": "2026-12-08T12:41:15.585000+00:00", "block": 24128, "stage": "started", "count": 64, "rss": 333205504, "available": 10600927232}
+{"time": "2026-12-08T12:41:15.633337+00:00", "block": 24128, "stage": "finished", "failed": 0, "sha256": "aec7202a573b3f473ade20b22c96c606c2eff1863a8ef2e612623b2f1a9ae58e"}
+{"time": "2026-12-08T12:41:15.667990+00:00", "block": 24192, "stage": "started", "count": 64, "rss": 333205504, "available": 10608578560}
+{"time": "2026-12-08T12:41:15.709852+00:00", "block": 24192, "stage": "finished", "failed": 0, "sha256": "d3fd0d833f3a6dba021a8e5573e89b3293a118341f4e2ab835e36fbb6d4a95a8"}
+{"time": "2026-12-08T12:41:15.745854+00:00", "block": 24256, "stage": "started", "count": 64, "rss": 333205504, "available": 10598375424}
+{"time": "2026-12-08T12:41:15.792079+00:00", "block": 24256, "stage": "finished", "failed": 0, "sha256": "0783ddf6d778f49e9bca6399d0c853b9793486cf14001afc5a2fcb6da039d28b"}
+{"time": "2026-12-08T12:41:15.826343+00:00", "block": 24320, "stage": "started", "count": 64, "rss": 333205504, "available": 10639052800}
+{"time": "2026-12-08T12:41:15.893745+00:00", "block": 24320, "stage": "finished", "failed": 0, "sha256": "3304bf7dd646ff9891dbdf13b6abd63fb1c045a67825e9bcf754ce95f26bd2f3"}
+{"time": "2026-12-08T12:41:15.929297+00:00", "block": 24384, "stage": "started", "count": 64, "rss": 333205504, "available": 10643554304}
+{"time": "2026-12-08T12:41:15.959921+00:00", "block": 24384, "stage": "finished", "failed": 0, "sha256": "056f3f66665f3235fb216cb39f642b02c92206231231c5d2dc6073ca47554216"}
+{"time": "2026-12-08T12:41:16.006477+00:00", "block": 24448, "stage": "started", "count": 64, "rss": 333205504, "available": 10642137088}
+{"time": "2026-12-08T12:41:16.051923+00:00", "block": 24448, "stage": "finished", "failed": 0, "sha256": "2ec0b33712a770cdd8eb41f0fa4036b3422371f8ef9e94e43657f0a30a45088d"}
+{"time": "2026-12-08T12:41:16.085923+00:00", "block": 24512, "stage": "started", "count": 64, "rss": 333205504, "available": 10616086528}
+{"time": "2026-12-08T12:41:16.128923+00:00", "block": 24512, "stage": "finished", "failed": 0, "sha256": "eed2c56e35b2df8ecfb5be5ef1f40bbd5f8a3710a03d4222601a6053d4bd5f05"}
+{"time": "2026-12-08T12:41:16.163319+00:00", "block": 24576, "stage": "started", "count": 64, "rss": 333205504, "available": 10616143872}
+{"time": "2026-12-08T12:41:16.214466+00:00", "block": 24576, "stage": "finished", "failed": 0, "sha256": "5bb9311558201c1c65c7b62a98027a6e5ce9675c0592126f8211feb4b6d20b9c"}
+{"time": "2026-12-08T12:41:16.250056+00:00", "block": 24640, "stage": "started", "count": 64, "rss": 333205504, "available": 10606284800}
+{"time": "2026-12-08T12:41:16.291786+00:00", "block": 24640, "stage": "finished", "failed": 0, "sha256": "4fdfa0fb1a4063b9b63ee2ae10be694bd4481aa49232070f379320cf0c8c10cf"}
+{"time": "2026-12-08T12:41:16.337064+00:00", "block": 24704, "stage": "started", "count": 64, "rss": 333205504, "available": 10615644160}
+{"time": "2026-12-08T12:41:16.383835+00:00", "block": 24704, "stage": "finished", "failed": 0, "sha256": "3fed5577706f981ee62f5e45d6ac66d0e2ae0946b9d79d77f6538d71d51ff57b"}
+{"time": "2026-12-08T12:41:16.418225+00:00", "block": 24768, "stage": "started", "count": 64, "rss": 333205504, "available": 10607144960}
+{"time": "2026-12-08T12:41:16.465303+00:00", "block": 24768, "stage": "finished", "failed": 0, "sha256": "2897f18001b00ececd3216176bbff89f482eb1985b216dbb0af69e517d444c00"}
+{"time": "2026-12-08T12:41:16.500638+00:00", "block": 24832, "stage": "started", "count": 64, "rss": 333205504, "available": 10607091712}
+{"time": "2026-12-08T12:41:16.542163+00:00", "block": 24832, "stage": "finished", "failed": 0, "sha256": "f4b5ba569e9980060465053af76201951ef6e20846d74a601cfbe38bd2de7e09"}
+{"time": "2026-12-08T12:41:16.576313+00:00", "block": 24896, "stage": "started", "count": 64, "rss": 333205504, "available": 10609221632}
+{"time": "2026-12-08T12:41:16.626509+00:00", "block": 24896, "stage": "finished", "failed": 0, "sha256": "2d63972bcbf217271a883139c5daa3668883454ed84036987b4d0dd92e3b6060"}
+{"time": "2026-12-08T12:41:16.670796+00:00", "block": 24960, "stage": "started", "count": 64, "rss": 333205504, "available": 10612633600}
+{"time": "2026-12-08T12:41:16.724963+00:00", "block": 24960, "stage": "finished", "failed": 0, "sha256": "8c2e3cd009e2df101fc05ffde0968bd94b2bb91a84105e29d56a84600e629b19"}
+{"time": "2026-12-08T12:41:16.755303+00:00", "block": 25024, "stage": "started", "count": 64, "rss": 333205504, "available": 10611130368}
+{"time": "2026-12-08T12:41:16.805171+00:00", "block": 25024, "stage": "finished", "failed": 0, "sha256": "7aa7acea564b99ab85a443ae83401a24b1069efe1d2a7169f0dc8fd11c4fe7b3"}
+{"time": "2026-12-08T12:41:16.837368+00:00", "block": 25088, "stage": "started", "count": 64, "rss": 333205504, "available": 10612338688}
+{"time": "2026-12-08T12:41:16.881728+00:00", "block": 25088, "stage": "finished", "failed": 0, "sha256": "562fa7986ea89b37901dd29ae8dac44fdd4283ea2157bd97be16a7b07b5c8874"}
+{"time": "2026-12-08T12:41:16.918525+00:00", "block": 25152, "stage": "started", "count": 64, "rss": 333205504, "available": 10608697344}
+{"time": "2026-12-08T12:41:16.965049+00:00", "block": 25152, "stage": "finished", "failed": 0, "sha256": "b397529c7726f41ea4ec9a2f50bea9ffbc0507727c3b4ed3c242493c32ee0d2c"}
+{"time": "2026-12-08T12:41:17.005614+00:00", "block": 25216, "stage": "started", "count": 64, "rss": 333205504, "available": 10612416512}
+{"time": "2026-12-08T12:41:17.052607+00:00", "block": 25216, "stage": "finished", "failed": 0, "sha256": "bd466ee4d033d5ee6ab383769ff476c2b6b680495796a6efd8be898303c5779e"}
+{"time": "2026-12-08T12:41:17.087669+00:00", "block": 25280, "stage": "started", "count": 64, "rss": 333205504, "available": 10611814400}
+{"time": "2026-12-08T12:41:17.123850+00:00", "block": 25280, "stage": "finished", "failed": 0, "sha256": "bb33520490782abd8d58a01104d6f561da511f3012ec6a2106d03006b3165e49"}
+{"time": "2026-12-08T12:41:17.153340+00:00", "block": 25344, "stage": "started", "count": 64, "rss": 333205504, "available": 10607276032}
+{"time": "2026-12-08T12:41:17.205641+00:00", "block": 25344, "stage": "finished", "failed": 0, "sha256": "6c15d854594d7d9d7858540988fb795e8b7a5c6fa826c22ab495000e7c4831d8"}
+{"time": "2026-12-08T12:41:17.237494+00:00", "block": 25408, "stage": "started", "count": 64, "rss": 333205504, "available": 10610262016}
+{"time": "2026-12-08T12:41:17.282945+00:00", "block": 25408, "stage": "finished", "failed": 0, "sha256": "779a7c170cd78f7bbb9427e329071949ebf2fc15dfeaae5bd882e59a5be7066e"}
+{"time": "2026-12-08T12:41:17.324741+00:00", "block": 25472, "stage": "started", "count": 64, "rss": 333205504, "available": 10607325184}
+{"time": "2026-12-08T12:41:17.353948+00:00", "block": 25472, "stage": "finished", "failed": 0, "sha256": "33fe69722223f440f8714241ee3b4339b777a77b8811352d12720ef4c4fe76d9"}
+{"time": "2026-12-08T12:41:17.388525+00:00", "block": 25536, "stage": "started", "count": 64, "rss": 333205504, "available": 10603347968}
+{"time": "2026-12-08T12:41:17.416444+00:00", "block": 25536, "stage": "finished", "failed": 0, "sha256": "f35c17fe131ea9bf34261ed60ba0bf3c165a8a46177ffff29bbac861241e50b4"}
+{"time": "2026-12-08T12:41:17.452517+00:00", "block": 25600, "stage": "started", "count": 64, "rss": 333205504, "available": 10609471488}
+{"time": "2026-12-08T12:41:17.494554+00:00", "block": 25600, "stage": "finished", "failed": 0, "sha256": "6f29818e7db01ecf9b894919c9b20e196a220f5056bf51d3dd85e82756b3375a"}
+{"time": "2026-12-08T12:41:17.550549+00:00", "block": 25664, "stage": "started", "count": 64, "rss": 333209600, "available": 10603941888}
+{"time": "2026-12-08T12:41:17.595548+00:00", "block": 25664, "stage": "finished", "failed": 0, "sha256": "b3c63b368ce9df91ddab46e96ccdd7ef3c915224d4967e2326992ef0a7850f74"}
+{"time": "2026-12-08T12:41:17.668404+00:00", "block": 25728, "stage": "started", "count": 64, "rss": 333209600, "available": 10576936960}
+{"time": "2026-12-08T12:41:17.702452+00:00", "block": 25728, "stage": "finished", "failed": 0, "sha256": "4ecf613b858e8ac6cf80167c667e377773c3af3b12374b633f614f82f63566b8"}
+{"time": "2026-12-08T12:41:17.755107+00:00", "block": 25792, "stage": "started", "count": 64, "rss": 333213696, "available": 10551222272}
+{"time": "2026-12-08T12:41:17.783114+00:00", "block": 25792, "stage": "finished", "failed": 0, "sha256": "56a66b66e4eb3412b19da4c6a951e7d023a0bfe201e153ca688ad89a80aa77b1"}
+{"time": "2026-12-08T12:41:17.834127+00:00", "block": 25856, "stage": "started", "count": 64, "rss": 333213696, "available": 10524622848}
+{"time": "2026-12-08T12:41:17.864944+00:00", "block": 25856, "stage": "finished", "failed": 0, "sha256": "f384183f5baa2efd978a557274c8080dcfe62ebc9e1d37a92a9bc06637cad19a"}
+{"time": "2026-12-08T12:41:17.900909+00:00", "block": 25920, "stage": "started", "count": 64, "rss": 333213696, "available": 10501320704}
+{"time": "2026-12-08T12:41:17.943052+00:00", "block": 25920, "stage": "finished", "failed": 0, "sha256": "f07073fe1fa7d7c43055127ec7829b5e194b76935cc668c27e5ed3f49f56bf77"}
+{"time": "2026-12-08T12:41:17.978981+00:00", "block": 25984, "stage": "started", "count": 64, "rss": 333213696, "available": 10505916416}
+{"time": "2026-12-08T12:41:18.027465+00:00", "block": 25984, "stage": "finished", "failed": 0, "sha256": "4b82b91c87a114c9aedddc402ba981fe02a31099979d5d97841b1310fa6dbff6"}
+{"time": "2026-12-08T12:41:18.058670+00:00", "block": 26048, "stage": "started", "count": 64, "rss": 333213696, "available": 10497261568}
+{"time": "2026-12-08T12:41:18.100395+00:00", "block": 26048, "stage": "finished", "failed": 0, "sha256": "38d2f618391ba80b1da0b0930b4c4e2f0b7b2c983b3f8a17e686d7b0c9280a6f"}
+{"time": "2026-12-08T12:41:18.137055+00:00", "block": 26112, "stage": "started", "count": 64, "rss": 333213696, "available": 10499579904}
+{"time": "2026-12-08T12:41:18.177669+00:00", "block": 26112, "stage": "finished", "failed": 0, "sha256": "892cfa36495844386515ed7d0733583d1f6b9b45dfacab77baf00f21beeb0853"}
+{"time": "2026-12-08T12:41:18.223004+00:00", "block": 26176, "stage": "started", "count": 64, "rss": 333213696, "available": 10499321856}
+{"time": "2026-12-08T12:41:18.263803+00:00", "block": 26176, "stage": "finished", "failed": 0, "sha256": "e3629db25cc1026cd7c3c11b3d89fe176512af6a6b38b6504c77c9deae5c262c"}
+{"time": "2026-12-08T12:41:18.304595+00:00", "block": 26240, "stage": "started", "count": 64, "rss": 333213696, "available": 10486476800}
+{"time": "2026-12-08T12:41:18.334169+00:00", "block": 26240, "stage": "finished", "failed": 0, "sha256": "e9cb05b23edcbff5e67e24fad9ab729407068638f7dd4de596bed2e3459577b5"}
+{"time": "2026-12-08T12:41:18.371929+00:00", "block": 26304, "stage": "started", "count": 64, "rss": 333213696, "available": 10467917824}
+{"time": "2026-12-08T12:41:18.405614+00:00", "block": 26304, "stage": "finished", "failed": 0, "sha256": "ba7a4529711f5cc197fd18cdf46c801b9fa5205e7b4155dc91770fb5b85fee7d"}
+{"time": "2026-12-08T12:41:18.446151+00:00", "block": 26368, "stage": "started", "count": 64, "rss": 333213696, "available": 10486353920}
+{"time": "2026-12-08T12:41:18.475842+00:00", "block": 26368, "stage": "finished", "failed": 0, "sha256": "e0e71ed77f07cafd2558a9e9471d4d92f5441a02727b4207954ce8dd2d17ddb3"}
+{"time": "2026-12-08T12:41:18.522639+00:00", "block": 26432, "stage": "started", "count": 64, "rss": 333213696, "available": 10582724608}
+{"time": "2026-12-08T12:41:18.553395+00:00", "block": 26432, "stage": "finished", "failed": 0, "sha256": "7ec20e670f6189e4341d6fd455815eec9f9525f000340279a844ae0206909c14"}
+{"time": "2026-12-08T12:41:18.597712+00:00", "block": 26496, "stage": "started", "count": 64, "rss": 333213696, "available": 10585903104}
+{"time": "2026-12-08T12:41:18.645643+00:00", "block": 26496, "stage": "finished", "failed": 0, "sha256": "136e2b4f2a89d01f0f5e9c9b17c67e3a22be48cfb1a1c4958f47063f5e3cf295"}
+{"time": "2026-12-08T12:41:18.689675+00:00", "block": 26560, "stage": "started", "count": 64, "rss": 333213696, "available": 10587746304}
+{"time": "2026-12-08T12:41:18.737404+00:00", "block": 26560, "stage": "finished", "failed": 0, "sha256": "c7e34512d8878a20e744122336771c37f5aa29b81c4ddfe5ff6f0bf4f293e1cd"}
